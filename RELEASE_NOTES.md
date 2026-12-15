@@ -1,5 +1,10 @@
 # Release notes
 
+## v1.3.1 (2026-12-15)
+
+Corrects the manifest/checksum ordering in v1.3: MANIFEST.md is written before
+checksums.sha256, and the archive verifies 820/820 entries. The 372 run records and all
+experiment files are unchanged from v1.2/v1.3.
 ## v1.3 (2026-12-15)
 
 Revision accompanying the fourth-round response (minor revision). No experiment was
