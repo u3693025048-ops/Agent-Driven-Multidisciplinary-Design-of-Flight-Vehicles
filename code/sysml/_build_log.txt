@@ -1,0 +1,8 @@
+imports ok
+requirements=7
+blocks=7
+constraints=6
+diagram 01 Requirements - coupling factors owner set=True
+diagram 02 Block Definition - system architecture owner set=True
+diagram 03 Parametric - constraint and binding owner set=True
+saved 40390 bytes

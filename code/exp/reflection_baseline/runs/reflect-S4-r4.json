@@ -1,0 +1,94 @@
+{
+ "run": "reflect-S4-r4",
+ "arm": "reflect",
+ "scenario": "S4",
+ "rep": 4,
+ "success": false,
+ "stats": {
+  "proposals": 6,
+  "refusals": 0,
+  "executions": 6,
+  "inspections": 2,
+  "format_errors": 1,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 51724,
+  "completion": 1139
+ },
+ "wall_s": 82.0,
+ "steps": [
+  {
+   "step": 1,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 2,
+   "action": "read",
+   "file": "Autopilot.mo"
+  },
+  {
+   "step": 3,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 2134.31
+   }
+  },
+  {
+   "step": 4,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 342.69
+   }
+  },
+  {
+   "step": 5,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 12,
+    "under10": 0,
+    "best": 1218.41
+   }
+  },
+  {
+   "step": 6,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 342.69
+   }
+  },
+  {
+   "step": 7,
+   "action": "failed",
+   "why": "anchor absent: parameter Real Ka = 0.02 \"acceleration loop gain\";"
+  },
+  {
+   "step": 8,
+   "action": "failed",
+   "why": "anchor absent: parameter Real Ka = 0.02 \"acceleration loop gain\";"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 17,
+   "under10": 0,
+   "best": 342.69
+  },
+  "feasible": false
+ }
+}

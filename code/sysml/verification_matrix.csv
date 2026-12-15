@@ -1,0 +1,8 @@
+requirement,name,constraint,bound,measured,status
+REQ-000,coupling requirements,,,,
+REQ-101,bending frequency vs control bandwidth,C1,f1 >= 4*wc,46.629741554153654,pass
+REQ-102,backlash and dead zone,C2,deadzone <= 0.3 deg; dGM < 3 dB,1.1555479310606414,pass
+REQ-103,inertia and trim authority,C3,delta_trim < 0.7*delta_max,0.8680897518313679,pass
+REQ-104,stability margin,C4,3% <= SM <= 8%; GM >= 6 dB,4.413982147026459,pass
+REQ-105,/ control time-scale separation,C5,wg/wc >= 3,3.6000000000000005,pass
+REQ-106,misalignment disturbance,C6,theta_err(eps_T) < 0.5 deg,0.2526272049688596,pass

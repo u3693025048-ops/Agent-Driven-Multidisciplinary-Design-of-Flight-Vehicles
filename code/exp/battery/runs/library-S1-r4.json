@@ -1,0 +1,51 @@
+{
+ "run": "library-S1-r4",
+ "arm": "library",
+ "scenario": "S1",
+ "rep": 4,
+ "success": true,
+ "stats": {
+  "proposals": 3,
+  "refusals": 0,
+  "executions": 3,
+  "inspections": 0,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 13452,
+  "completion": 529
+ },
+ "wall_s": 122.2,
+ "steps": [
+  {
+   "step": 0,
+   "action": "failed",
+   "why": "anchor absent: parameter Real eps_z = 0.010"
+  },
+  {
+   "step": 1,
+   "action": "failed",
+   "why": "anchor absent: parameter Real tauServo = 0.165"
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C8",
+   "success": true,
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   }
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 28,
+   "under10": 5,
+   "best": 2.01
+  },
+  "feasible": true
+ }
+}

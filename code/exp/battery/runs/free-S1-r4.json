@@ -1,0 +1,95 @@
+{
+ "run": "free-S1-r4",
+ "arm": "free",
+ "scenario": "S1",
+ "rep": 4,
+ "success": false,
+ "stats": {
+  "proposals": 6,
+  "refusals": 0,
+  "executions": 6,
+  "inspections": 1,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 37066,
+  "completion": 923
+ },
+ "wall_s": 330.3,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1625.89
+   }
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 772.0
+   }
+  },
+  {
+   "step": 3,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 2749.71
+   }
+  },
+  {
+   "step": 4,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 19,
+    "under10": 0,
+    "best": 2196.98
+   }
+  },
+  {
+   "step": 5,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 820.76
+   }
+  },
+  {
+   "step": 6,
+   "action": "failed",
+   "why": "anchor absent:     parameter Real Ka = 0.02 \"acceleration loop gain\";"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 20,
+   "under10": 0,
+   "best": 820.76
+  },
+  "feasible": false
+ }
+}

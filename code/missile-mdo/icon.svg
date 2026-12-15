@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Missile MDO orchestration">
+  <title>Missile MDO orchestration</title>
+  <rect width="64" height="64" rx="14" fill="#0f172a"/>
+  <!-- nine capability nodes of the chain, wired around the controller -->
+  <g fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" opacity="0.9">
+    <path d="M14 15h10M32 15h10M50 15v8M50 32v6M50 46v3M44 54H36M26 54h-8M12 46v-6M12 32v-8"/>
+  </g>
+  <g fill="#38bdf8">
+    <circle cx="12" cy="15" r="2.6"/>
+    <circle cx="27" cy="14" r="2.6"/>
+    <circle cx="42" cy="14" r="2.6"/>
+    <circle cx="52" cy="32" r="2.6"/>
+    <circle cx="52" cy="50" r="2.6"/>
+    <circle cx="27" cy="55" r="2.6"/>
+    <circle cx="12" cy="50" r="2.6"/>
+    <circle cx="10" cy="32" r="2.6"/>
+  </g>
+  <!-- the single resident controller -->
+  <circle cx="31" cy="33" r="9.5" fill="none" stroke="#fbbf24" stroke-width="2.2"/>
+  <circle cx="31" cy="33" r="3.4" fill="#fbbf24"/>
+  <path d="M31 20.5v3.2M31 42.3v3.2M18.5 33h3.2M40.3 33h3.2" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,1620 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gaphor xmlns="https://gaphor.org/model" xmlns:SysML="https://gaphor.org/modelinglanguage/SysML" xmlns:UML="https://gaphor.org/modelinglanguage/UML" version="4" gaphor-version="3.3.2">
+<model>
+<UML:Package id="04b514fa-f14d-11f1-b7f6-98bd80e229c5">
+<name>
+<val>AIM-7 Coupling Architecture</val>
+</name>
+<ownedDiagram>
+<reflist>
+<ref refid="04b51e97-f14d-11f1-bf4a-98bd80e229c5"/>
+<ref refid="04e26836-f14d-11f1-8da1-98bd80e229c5"/>
+<ref refid="05178846-f14d-11f1-933e-98bd80e229c5"/>
+</reflist>
+</ownedDiagram>
+</UML:Package>
+<SysML:RequirementDiagram id="04b51e97-f14d-11f1-bf4a-98bd80e229c5">
+<element>
+<ref refid="04b514fa-f14d-11f1-b7f6-98bd80e229c5"/>
+</element>
+<name>
+<val>01 Requirements - coupling factors</val>
+</name>
+<ownedPresentation>
+<reflist>
+<ref refid="04b52a7c-f14d-11f1-8b2a-98bd80e229c5"/>
+<ref refid="04c4f1c6-f14d-11f1-addb-98bd80e229c5"/>
+<ref refid="04c8f86f-f14d-11f1-ac2c-98bd80e229c5"/>
+<ref refid="04cd6e40-f14d-11f1-a9a1-98bd80e229c5"/>
+<ref refid="04d19dad-f14d-11f1-af03-98bd80e229c5"/>
+<ref refid="04d7aa0e-f14d-11f1-bea1-98bd80e229c5"/>
+<ref refid="04db7950-f14d-11f1-b685-98bd80e229c5"/>
+<ref refid="04deb4e6-f14d-11f1-b1ec-98bd80e229c5"/>
+<ref refid="04e21066-f14d-11f1-be08-98bd80e229c5"/>
+<ref refid="04e220c0-f14d-11f1-bdff-98bd80e229c5"/>
+<ref refid="04e22cef-f14d-11f1-b733-98bd80e229c5"/>
+<ref refid="04e23cea-f14d-11f1-8cad-98bd80e229c5"/>
+<ref refid="04e25997-f14d-11f1-ad91-98bd80e229c5"/>
+</reflist>
+</ownedPresentation>
+</SysML:RequirementDiagram>
+<SysML:Requirement id="04b5270d-f14d-11f1-a6e2-98bd80e229c5">
+<clientDependency>
+<reflist>
+<ref refid="04dea286-f14d-11f1-ae3c-98bd80e229c5"/>
+<ref refid="04e209f9-f14d-11f1-aa44-98bd80e229c5"/>
+<ref refid="04e21d53-f14d-11f1-aa25-98bd80e229c5"/>
+<ref refid="04e229ac-f14d-11f1-ae15-98bd80e229c5"/>
+<ref refid="04e2349e-f14d-11f1-890d-98bd80e229c5"/>
+<ref refid="04e2538e-f14d-11f1-821b-98bd80e229c5"/>
+</reflist>
+</clientDependency>
+<externalId>
+<val>REQ-000</val>
+</externalId>
+<name>
+<val>REQ-000 Missile coupling requirements</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="04b52a7c-f14d-11f1-8b2a-98bd80e229c5"/>
+</reflist>
+</presentation>
+<text>
+<val>The missile shall satisfy the six coupling requirements below.
+Source: key coupling factors (items 1-6).</val>
+</text>
+</SysML:Requirement>
+<SysML:RequirementItem id="04b52a7c-f14d-11f1-8b2a-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 40.0, 40.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>340.0</val>
+</width>
+<height>
+<val>140.0</val>
+</height>
+<diagram>
+<ref refid="04b51e97-f14d-11f1-bf4a-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="04b5270d-f14d-11f1-a6e2-98bd80e229c5"/>
+</subject>
+</SysML:RequirementItem>
+<SysML:Requirement id="04c4ec75-f14d-11f1-af16-98bd80e229c5">
+<externalId>
+<val>REQ-101</val>
+</externalId>
+<name>
+<val>REQ-101 1st bending frequency vs control bandwidth</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="04c4f1c6-f14d-11f1-addb-98bd80e229c5"/>
+</reflist>
+</presentation>
+<supplierDependency>
+<reflist>
+<ref refid="04dea286-f14d-11f1-ae3c-98bd80e229c5"/>
+</reflist>
+</supplierDependency>
+<text>
+<val>f1 &gt;= 4 * wc, and phase lag at wc &lt; 15 deg.  [structure-control #1]</val>
+</text>
+</SysML:Requirement>
+<SysML:RequirementItem id="04c4f1c6-f14d-11f1-addb-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 520.0, 40.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>340.0</val>
+</width>
+<height>
+<val>140.0</val>
+</height>
+<diagram>
+<ref refid="04b51e97-f14d-11f1-bf4a-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="04c4ec75-f14d-11f1-af16-98bd80e229c5"/>
+</subject>
+</SysML:RequirementItem>
+<SysML:Requirement id="04c8f37b-f14d-11f1-8bde-98bd80e229c5">
+<externalId>
+<val>REQ-102</val>
+</externalId>
+<name>
+<val>REQ-102 Servo backlash and dead zone</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="04c8f86f-f14d-11f1-ac2c-98bd80e229c5"/>
+</reflist>
+</presentation>
+<supplierDependency>
+<reflist>
+<ref refid="04e209f9-f14d-11f1-aa44-98bd80e229c5"/>
+</reflist>
+</supplierDependency>
+<text>
+<val>Equivalent dead zone &lt; 0.3 deg; margin drop &lt; 3 dB; no limit cycle.
+[structure-control #2]</val>
+</text>
+</SysML:Requirement>
+<SysML:RequirementItem id="04c8f86f-f14d-11f1-ac2c-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 520.0, 190.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>340.0</val>
+</width>
+<height>
+<val>140.0</val>
+</height>
+<diagram>
+<ref refid="04b51e97-f14d-11f1-bf4a-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="04c8f37b-f14d-11f1-8bde-98bd80e229c5"/>
+</subject>
+</SysML:RequirementItem>
+<SysML:Requirement id="04cd69cd-f14d-11f1-99a8-98bd80e229c5">
+<externalId>
+<val>REQ-103</val>
+</externalId>
+<name>
+<val>REQ-103 CG, inertia and trim authority</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="04cd6e40-f14d-11f1-a9a1-98bd80e229c5"/>
+</reflist>
+</presentation>
+<supplierDependency>
+<reflist>
+<ref refid="04e21d53-f14d-11f1-aa25-98bd80e229c5"/>
+</reflist>
+</supplierDependency>
+<text>
+<val>Trim deflection &lt; 70 % of available deflection.
+[structure-control #3]</val>
+</text>
+</SysML:Requirement>
+<SysML:RequirementItem id="04cd6e40-f14d-11f1-a9a1-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 520.0, 340.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>340.0</val>
+</width>
+<height>
+<val>122.0</val>
+</height>
+<diagram>
+<ref refid="04b51e97-f14d-11f1-bf4a-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="04cd69cd-f14d-11f1-99a8-98bd80e229c5"/>
+</subject>
+</SysML:RequirementItem>
+<SysML:Requirement id="04d198ab-f14d-11f1-9bc0-98bd80e229c5">
+<externalId>
+<val>REQ-104</val>
+</externalId>
+<name>
+<val>REQ-104 Static stability margin</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="04d19dad-f14d-11f1-af03-98bd80e229c5"/>
+</reflist>
+</presentation>
+<supplierDependency>
+<reflist>
+<ref refid="04e229ac-f14d-11f1-ae15-98bd80e229c5"/>
+</reflist>
+</supplierDependency>
+<text>
+<val>Static margin 3-8 % of reference length; gain margin &gt;= 6 dB.
+[aero-control #4]</val>
+</text>
+</SysML:Requirement>
+<SysML:RequirementItem id="04d19dad-f14d-11f1-af03-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 520.0, 490.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>340.0</val>
+</width>
+<height>
+<val>140.0</val>
+</height>
+<diagram>
+<ref refid="04b51e97-f14d-11f1-bf4a-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="04d198ab-f14d-11f1-9bc0-98bd80e229c5"/>
+</subject>
+</SysML:RequirementItem>
+<SysML:Requirement id="04d7a5ec-f14d-11f1-9c91-98bd80e229c5">
+<externalId>
+<val>REQ-105</val>
+</externalId>
+<name>
+<val>REQ-105 Guidance / control time-scale separation</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="04d7aa0e-f14d-11f1-bea1-98bd80e229c5"/>
+</reflist>
+</presentation>
+<supplierDependency>
+<reflist>
+<ref refid="04e2349e-f14d-11f1-890d-98bd80e229c5"/>
+</reflist>
+</supplierDependency>
+<text>
+<val>wg / wc &gt;= 3-5; bounded handover transient.  [control-guidance #5]</val>
+</text>
+</SysML:Requirement>
+<SysML:RequirementItem id="04d7aa0e-f14d-11f1-bea1-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 520.0, 640.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>340.0</val>
+</width>
+<height>
+<val>140.0</val>
+</height>
+<diagram>
+<ref refid="04b51e97-f14d-11f1-bf4a-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="04d7a5ec-f14d-11f1-9c91-98bd80e229c5"/>
+</subject>
+</SysML:RequirementItem>
+<SysML:Requirement id="04db7577-f14d-11f1-89c7-98bd80e229c5">
+<externalId>
+<val>REQ-106</val>
+</externalId>
+<name>
+<val>REQ-106 Thrust misalignment disturbance</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="04db7950-f14d-11f1-b685-98bd80e229c5"/>
+</reflist>
+</presentation>
+<supplierDependency>
+<reflist>
+<ref refid="04e2538e-f14d-11f1-821b-98bd80e229c5"/>
+</reflist>
+</supplierDependency>
+<text>
+<val>Attitude deviation &lt; 0.5 deg for e and eps.  [thrust-control #6]</val>
+</text>
+</SysML:Requirement>
+<SysML:RequirementItem id="04db7950-f14d-11f1-b685-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 520.0, 790.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>340.0</val>
+</width>
+<height>
+<val>122.0</val>
+</height>
+<diagram>
+<ref refid="04b51e97-f14d-11f1-bf4a-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="04db7577-f14d-11f1-89c7-98bd80e229c5"/>
+</subject>
+</SysML:RequirementItem>
+<SysML:DeriveReqt id="04dea286-f14d-11f1-ae3c-98bd80e229c5">
+<client>
+<reflist>
+<ref refid="04b5270d-f14d-11f1-a6e2-98bd80e229c5"/>
+</reflist>
+</client>
+<presentation>
+<reflist>
+<ref refid="04deb4e6-f14d-11f1-b1ec-98bd80e229c5"/>
+</reflist>
+</presentation>
+<supplier>
+<reflist>
+<ref refid="04c4ec75-f14d-11f1-af16-98bd80e229c5"/>
+</reflist>
+</supplier>
+</SysML:DeriveReqt>
+<SysML:DeriveReqtItem id="04deb4e6-f14d-11f1-b1ec-98bd80e229c5">
+<diagram>
+<ref refid="04b51e97-f14d-11f1-bf4a-98bd80e229c5"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="04dea286-f14d-11f1-ae3c-98bd80e229c5"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)</val>
+</matrix>
+<points>
+<val>[(380.0, 110.0), (520.0, 110.0)]</val>
+</points>
+</SysML:DeriveReqtItem>
+<SysML:DeriveReqt id="04e209f9-f14d-11f1-aa44-98bd80e229c5">
+<client>
+<reflist>
+<ref refid="04b5270d-f14d-11f1-a6e2-98bd80e229c5"/>
+</reflist>
+</client>
+<presentation>
+<reflist>
+<ref refid="04e21066-f14d-11f1-be08-98bd80e229c5"/>
+</reflist>
+</presentation>
+<supplier>
+<reflist>
+<ref refid="04c8f37b-f14d-11f1-8bde-98bd80e229c5"/>
+</reflist>
+</supplier>
+</SysML:DeriveReqt>
+<SysML:DeriveReqtItem id="04e21066-f14d-11f1-be08-98bd80e229c5">
+<diagram>
+<ref refid="04b51e97-f14d-11f1-bf4a-98bd80e229c5"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="04e209f9-f14d-11f1-aa44-98bd80e229c5"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)</val>
+</matrix>
+<points>
+<val>[(380.0, 110.0), (520.0, 260.0)]</val>
+</points>
+</SysML:DeriveReqtItem>
+<SysML:DeriveReqt id="04e21d53-f14d-11f1-aa25-98bd80e229c5">
+<client>
+<reflist>
+<ref refid="04b5270d-f14d-11f1-a6e2-98bd80e229c5"/>
+</reflist>
+</client>
+<presentation>
+<reflist>
+<ref refid="04e220c0-f14d-11f1-bdff-98bd80e229c5"/>
+</reflist>
+</presentation>
+<supplier>
+<reflist>
+<ref refid="04cd69cd-f14d-11f1-99a8-98bd80e229c5"/>
+</reflist>
+</supplier>
+</SysML:DeriveReqt>
+<SysML:DeriveReqtItem id="04e220c0-f14d-11f1-bdff-98bd80e229c5">
+<diagram>
+<ref refid="04b51e97-f14d-11f1-bf4a-98bd80e229c5"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="04e21d53-f14d-11f1-aa25-98bd80e229c5"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)</val>
+</matrix>
+<points>
+<val>[(380.0, 110.0), (520.0, 401.0)]</val>
+</points>
+</SysML:DeriveReqtItem>
+<SysML:DeriveReqt id="04e229ac-f14d-11f1-ae15-98bd80e229c5">
+<client>
+<reflist>
+<ref refid="04b5270d-f14d-11f1-a6e2-98bd80e229c5"/>
+</reflist>
+</client>
+<presentation>
+<reflist>
+<ref refid="04e22cef-f14d-11f1-b733-98bd80e229c5"/>
+</reflist>
+</presentation>
+<supplier>
+<reflist>
+<ref refid="04d198ab-f14d-11f1-9bc0-98bd80e229c5"/>
+</reflist>
+</supplier>
+</SysML:DeriveReqt>
+<SysML:DeriveReqtItem id="04e22cef-f14d-11f1-b733-98bd80e229c5">
+<diagram>
+<ref refid="04b51e97-f14d-11f1-bf4a-98bd80e229c5"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="04e229ac-f14d-11f1-ae15-98bd80e229c5"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)</val>
+</matrix>
+<points>
+<val>[(380.0, 110.0), (520.0, 560.0)]</val>
+</points>
+</SysML:DeriveReqtItem>
+<SysML:DeriveReqt id="04e2349e-f14d-11f1-890d-98bd80e229c5">
+<client>
+<reflist>
+<ref refid="04b5270d-f14d-11f1-a6e2-98bd80e229c5"/>
+</reflist>
+</client>
+<presentation>
+<reflist>
+<ref refid="04e23cea-f14d-11f1-8cad-98bd80e229c5"/>
+</reflist>
+</presentation>
+<supplier>
+<reflist>
+<ref refid="04d7a5ec-f14d-11f1-9c91-98bd80e229c5"/>
+</reflist>
+</supplier>
+</SysML:DeriveReqt>
+<SysML:DeriveReqtItem id="04e23cea-f14d-11f1-8cad-98bd80e229c5">
+<diagram>
+<ref refid="04b51e97-f14d-11f1-bf4a-98bd80e229c5"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="04e2349e-f14d-11f1-890d-98bd80e229c5"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)</val>
+</matrix>
+<points>
+<val>[(380.0, 110.0), (520.0, 710.0)]</val>
+</points>
+</SysML:DeriveReqtItem>
+<SysML:DeriveReqt id="04e2538e-f14d-11f1-821b-98bd80e229c5">
+<client>
+<reflist>
+<ref refid="04b5270d-f14d-11f1-a6e2-98bd80e229c5"/>
+</reflist>
+</client>
+<presentation>
+<reflist>
+<ref refid="04e25997-f14d-11f1-ad91-98bd80e229c5"/>
+</reflist>
+</presentation>
+<supplier>
+<reflist>
+<ref refid="04db7577-f14d-11f1-89c7-98bd80e229c5"/>
+</reflist>
+</supplier>
+</SysML:DeriveReqt>
+<SysML:DeriveReqtItem id="04e25997-f14d-11f1-ad91-98bd80e229c5">
+<diagram>
+<ref refid="04b51e97-f14d-11f1-bf4a-98bd80e229c5"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="04e2538e-f14d-11f1-821b-98bd80e229c5"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)</val>
+</matrix>
+<points>
+<val>[(380.0, 110.0), (520.0, 851.0)]</val>
+</points>
+</SysML:DeriveReqtItem>
+<SysML:BlockDefinitionDiagram id="04e26836-f14d-11f1-8da1-98bd80e229c5">
+<element>
+<ref refid="04b514fa-f14d-11f1-b7f6-98bd80e229c5"/>
+</element>
+<name>
+<val>02 Block Definition - system architecture</val>
+</name>
+<ownedPresentation>
+<reflist>
+<ref refid="04e27103-f14d-11f1-b9cd-98bd80e229c5"/>
+<ref refid="04f23628-f14d-11f1-bba8-98bd80e229c5"/>
+<ref refid="04f5c003-f14d-11f1-ad59-98bd80e229c5"/>
+<ref refid="04f864c4-f14d-11f1-9aaa-98bd80e229c5"/>
+<ref refid="04fbd48b-f14d-11f1-a5f1-98bd80e229c5"/>
+<ref refid="04ffaee1-f14d-11f1-8ea9-98bd80e229c5"/>
+<ref refid="0503366d-f14d-11f1-ba91-98bd80e229c5"/>
+<ref refid="0506d3bd-f14d-11f1-a3ef-98bd80e229c5"/>
+<ref refid="0509f1dd-f14d-11f1-8643-98bd80e229c5"/>
+<ref refid="050c7428-f14d-11f1-a9de-98bd80e229c5"/>
+<ref refid="050f42d7-f14d-11f1-9e80-98bd80e229c5"/>
+<ref refid="051225e5-f14d-11f1-87d1-98bd80e229c5"/>
+<ref refid="0514a1bb-f14d-11f1-ba31-98bd80e229c5"/>
+</reflist>
+</ownedPresentation>
+</SysML:BlockDefinitionDiagram>
+<SysML:Block id="04e26e47-f14d-11f1-a404-98bd80e229c5">
+<name>
+<val>Sparrow Missile System</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="04e27103-f14d-11f1-b9cd-98bd80e229c5"/>
+</reflist>
+</presentation>
+</SysML:Block>
+<SysML:BlockItem id="04e27103-f14d-11f1-b9cd-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 560.0, 30.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>300.0</val>
+</width>
+<height>
+<val>90.0</val>
+</height>
+<diagram>
+<ref refid="04e26836-f14d-11f1-8da1-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="04e26e47-f14d-11f1-a404-98bd80e229c5"/>
+</subject>
+</SysML:BlockItem>
+<SysML:Block id="04f233b7-f14d-11f1-835b-98bd80e229c5">
+<name>
+<val>Airframe Structure</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="04f23628-f14d-11f1-bba8-98bd80e229c5"/>
+</reflist>
+</presentation>
+</SysML:Block>
+<SysML:BlockItem id="04f23628-f14d-11f1-bba8-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 40.0, 230.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>280.0</val>
+</width>
+<height>
+<val>90.0</val>
+</height>
+<diagram>
+<ref refid="04e26836-f14d-11f1-8da1-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="04f233b7-f14d-11f1-835b-98bd80e229c5"/>
+</subject>
+</SysML:BlockItem>
+<SysML:Block id="04f5bbf3-f14d-11f1-92a9-98bd80e229c5">
+<name>
+<val>Servo Actuation</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="04f5c003-f14d-11f1-ad59-98bd80e229c5"/>
+</reflist>
+</presentation>
+</SysML:Block>
+<SysML:BlockItem id="04f5c003-f14d-11f1-ad59-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 400.0, 230.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>280.0</val>
+</width>
+<height>
+<val>90.0</val>
+</height>
+<diagram>
+<ref refid="04e26836-f14d-11f1-8da1-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="04f5bbf3-f14d-11f1-92a9-98bd80e229c5"/>
+</subject>
+</SysML:BlockItem>
+<SysML:Block id="04f86160-f14d-11f1-b2ed-98bd80e229c5">
+<name>
+<val>Flight Control</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="04f864c4-f14d-11f1-9aaa-98bd80e229c5"/>
+</reflist>
+</presentation>
+</SysML:Block>
+<SysML:BlockItem id="04f864c4-f14d-11f1-9aaa-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 760.0, 230.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>280.0</val>
+</width>
+<height>
+<val>90.0</val>
+</height>
+<diagram>
+<ref refid="04e26836-f14d-11f1-8da1-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="04f86160-f14d-11f1-b2ed-98bd80e229c5"/>
+</subject>
+</SysML:BlockItem>
+<SysML:Block id="04fbd125-f14d-11f1-8de0-98bd80e229c5">
+<name>
+<val>Guidance</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="04fbd48b-f14d-11f1-a5f1-98bd80e229c5"/>
+</reflist>
+</presentation>
+</SysML:Block>
+<SysML:BlockItem id="04fbd48b-f14d-11f1-a5f1-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 1120.0, 230.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>280.0</val>
+</width>
+<height>
+<val>90.0</val>
+</height>
+<diagram>
+<ref refid="04e26836-f14d-11f1-8da1-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="04fbd125-f14d-11f1-8de0-98bd80e229c5"/>
+</subject>
+</SysML:BlockItem>
+<SysML:Block id="04ffaa73-f14d-11f1-8998-98bd80e229c5">
+<name>
+<val>Propulsion</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="04ffaee1-f14d-11f1-8ea9-98bd80e229c5"/>
+</reflist>
+</presentation>
+</SysML:Block>
+<SysML:BlockItem id="04ffaee1-f14d-11f1-8ea9-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 400.0, 470.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>280.0</val>
+</width>
+<height>
+<val>90.0</val>
+</height>
+<diagram>
+<ref refid="04e26836-f14d-11f1-8da1-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="04ffaa73-f14d-11f1-8998-98bd80e229c5"/>
+</subject>
+</SysML:BlockItem>
+<SysML:Block id="0503333e-f14d-11f1-97a7-98bd80e229c5">
+<name>
+<val>Aerodynamics</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="0503366d-f14d-11f1-ba91-98bd80e229c5"/>
+</reflist>
+</presentation>
+</SysML:Block>
+<SysML:BlockItem id="0503366d-f14d-11f1-ba91-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 760.0, 470.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>280.0</val>
+</width>
+<height>
+<val>90.0</val>
+</height>
+<diagram>
+<ref refid="04e26836-f14d-11f1-8da1-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="0503333e-f14d-11f1-97a7-98bd80e229c5"/>
+</subject>
+</SysML:BlockItem>
+<UML:Association id="05069be9-f14d-11f1-9918-98bd80e229c5">
+<memberEnd>
+<reflist>
+<ref refid="05069eb8-f14d-11f1-8ee7-98bd80e229c5"/>
+<ref refid="0506a0e6-f14d-11f1-a2a8-98bd80e229c5"/>
+</reflist>
+</memberEnd>
+<ownedEnd>
+<reflist>
+<ref refid="05069eb8-f14d-11f1-8ee7-98bd80e229c5"/>
+<ref refid="0506a0e6-f14d-11f1-a2a8-98bd80e229c5"/>
+</reflist>
+</ownedEnd>
+<presentation>
+<reflist>
+<ref refid="0506d3bd-f14d-11f1-a3ef-98bd80e229c5"/>
+</reflist>
+</presentation>
+</UML:Association>
+<UML:Property id="05069eb8-f14d-11f1-8ee7-98bd80e229c5">
+<aggregation>
+<val>composite</val>
+</aggregation>
+<association>
+<ref refid="05069be9-f14d-11f1-9918-98bd80e229c5"/>
+</association>
+<name>
+<val>whole</val>
+</name>
+<owningAssociation>
+<ref refid="05069be9-f14d-11f1-9918-98bd80e229c5"/>
+</owningAssociation>
+<type>
+<ref refid="04e26e47-f14d-11f1-a404-98bd80e229c5"/>
+</type>
+</UML:Property>
+<UML:Property id="0506a0e6-f14d-11f1-a2a8-98bd80e229c5">
+<association>
+<ref refid="05069be9-f14d-11f1-9918-98bd80e229c5"/>
+</association>
+<name>
+<val>airframe</val>
+</name>
+<owningAssociation>
+<ref refid="05069be9-f14d-11f1-9918-98bd80e229c5"/>
+</owningAssociation>
+<type>
+<ref refid="04f233b7-f14d-11f1-835b-98bd80e229c5"/>
+</type>
+</UML:Property>
+<UML:AssociationItem id="0506d3bd-f14d-11f1-a3ef-98bd80e229c5">
+<diagram>
+<ref refid="04e26836-f14d-11f1-8da1-98bd80e229c5"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="05069be9-f14d-11f1-9918-98bd80e229c5"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)</val>
+</matrix>
+<points>
+<val>[(710.0, 120.0), (180.0, 230.0)]</val>
+</points>
+</UML:AssociationItem>
+<UML:Association id="0509ce5e-f14d-11f1-a1bb-98bd80e229c5">
+<memberEnd>
+<reflist>
+<ref refid="0509d24d-f14d-11f1-9b7c-98bd80e229c5"/>
+<ref refid="0509d4a1-f14d-11f1-a69f-98bd80e229c5"/>
+</reflist>
+</memberEnd>
+<ownedEnd>
+<reflist>
+<ref refid="0509d24d-f14d-11f1-9b7c-98bd80e229c5"/>
+<ref refid="0509d4a1-f14d-11f1-a69f-98bd80e229c5"/>
+</reflist>
+</ownedEnd>
+<presentation>
+<reflist>
+<ref refid="0509f1dd-f14d-11f1-8643-98bd80e229c5"/>
+</reflist>
+</presentation>
+</UML:Association>
+<UML:Property id="0509d24d-f14d-11f1-9b7c-98bd80e229c5">
+<aggregation>
+<val>composite</val>
+</aggregation>
+<association>
+<ref refid="0509ce5e-f14d-11f1-a1bb-98bd80e229c5"/>
+</association>
+<name>
+<val>whole</val>
+</name>
+<owningAssociation>
+<ref refid="0509ce5e-f14d-11f1-a1bb-98bd80e229c5"/>
+</owningAssociation>
+<type>
+<ref refid="04e26e47-f14d-11f1-a404-98bd80e229c5"/>
+</type>
+</UML:Property>
+<UML:Property id="0509d4a1-f14d-11f1-a69f-98bd80e229c5">
+<association>
+<ref refid="0509ce5e-f14d-11f1-a1bb-98bd80e229c5"/>
+</association>
+<name>
+<val>servo</val>
+</name>
+<owningAssociation>
+<ref refid="0509ce5e-f14d-11f1-a1bb-98bd80e229c5"/>
+</owningAssociation>
+<type>
+<ref refid="04f5bbf3-f14d-11f1-92a9-98bd80e229c5"/>
+</type>
+</UML:Property>
+<UML:AssociationItem id="0509f1dd-f14d-11f1-8643-98bd80e229c5">
+<diagram>
+<ref refid="04e26836-f14d-11f1-8da1-98bd80e229c5"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="0509ce5e-f14d-11f1-a1bb-98bd80e229c5"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)</val>
+</matrix>
+<points>
+<val>[(710.0, 120.0), (540.0, 230.0)]</val>
+</points>
+</UML:AssociationItem>
+<UML:Association id="050c481f-f14d-11f1-9ca1-98bd80e229c5">
+<memberEnd>
+<reflist>
+<ref refid="050c4c6c-f14d-11f1-88b3-98bd80e229c5"/>
+<ref refid="050c4f0b-f14d-11f1-8827-98bd80e229c5"/>
+</reflist>
+</memberEnd>
+<ownedEnd>
+<reflist>
+<ref refid="050c4c6c-f14d-11f1-88b3-98bd80e229c5"/>
+<ref refid="050c4f0b-f14d-11f1-8827-98bd80e229c5"/>
+</reflist>
+</ownedEnd>
+<presentation>
+<reflist>
+<ref refid="050c7428-f14d-11f1-a9de-98bd80e229c5"/>
+</reflist>
+</presentation>
+</UML:Association>
+<UML:Property id="050c4c6c-f14d-11f1-88b3-98bd80e229c5">
+<aggregation>
+<val>composite</val>
+</aggregation>
+<association>
+<ref refid="050c481f-f14d-11f1-9ca1-98bd80e229c5"/>
+</association>
+<name>
+<val>whole</val>
+</name>
+<owningAssociation>
+<ref refid="050c481f-f14d-11f1-9ca1-98bd80e229c5"/>
+</owningAssociation>
+<type>
+<ref refid="04e26e47-f14d-11f1-a404-98bd80e229c5"/>
+</type>
+</UML:Property>
+<UML:Property id="050c4f0b-f14d-11f1-8827-98bd80e229c5">
+<association>
+<ref refid="050c481f-f14d-11f1-9ca1-98bd80e229c5"/>
+</association>
+<name>
+<val>flight</val>
+</name>
+<owningAssociation>
+<ref refid="050c481f-f14d-11f1-9ca1-98bd80e229c5"/>
+</owningAssociation>
+<type>
+<ref refid="04f86160-f14d-11f1-b2ed-98bd80e229c5"/>
+</type>
+</UML:Property>
+<UML:AssociationItem id="050c7428-f14d-11f1-a9de-98bd80e229c5">
+<diagram>
+<ref refid="04e26836-f14d-11f1-8da1-98bd80e229c5"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="050c481f-f14d-11f1-9ca1-98bd80e229c5"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)</val>
+</matrix>
+<points>
+<val>[(710.0, 120.0), (900.0, 230.0)]</val>
+</points>
+</UML:AssociationItem>
+<UML:Association id="050f1e32-f14d-11f1-a78d-98bd80e229c5">
+<memberEnd>
+<reflist>
+<ref refid="050f21b7-f14d-11f1-babb-98bd80e229c5"/>
+<ref refid="050f2444-f14d-11f1-bb9f-98bd80e229c5"/>
+</reflist>
+</memberEnd>
+<ownedEnd>
+<reflist>
+<ref refid="050f21b7-f14d-11f1-babb-98bd80e229c5"/>
+<ref refid="050f2444-f14d-11f1-bb9f-98bd80e229c5"/>
+</reflist>
+</ownedEnd>
+<presentation>
+<reflist>
+<ref refid="050f42d7-f14d-11f1-9e80-98bd80e229c5"/>
+</reflist>
+</presentation>
+</UML:Association>
+<UML:Property id="050f21b7-f14d-11f1-babb-98bd80e229c5">
+<aggregation>
+<val>composite</val>
+</aggregation>
+<association>
+<ref refid="050f1e32-f14d-11f1-a78d-98bd80e229c5"/>
+</association>
+<name>
+<val>whole</val>
+</name>
+<owningAssociation>
+<ref refid="050f1e32-f14d-11f1-a78d-98bd80e229c5"/>
+</owningAssociation>
+<type>
+<ref refid="04e26e47-f14d-11f1-a404-98bd80e229c5"/>
+</type>
+</UML:Property>
+<UML:Property id="050f2444-f14d-11f1-bb9f-98bd80e229c5">
+<association>
+<ref refid="050f1e32-f14d-11f1-a78d-98bd80e229c5"/>
+</association>
+<name>
+<val>guidance</val>
+</name>
+<owningAssociation>
+<ref refid="050f1e32-f14d-11f1-a78d-98bd80e229c5"/>
+</owningAssociation>
+<type>
+<ref refid="04fbd125-f14d-11f1-8de0-98bd80e229c5"/>
+</type>
+</UML:Property>
+<UML:AssociationItem id="050f42d7-f14d-11f1-9e80-98bd80e229c5">
+<diagram>
+<ref refid="04e26836-f14d-11f1-8da1-98bd80e229c5"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="050f1e32-f14d-11f1-a78d-98bd80e229c5"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)</val>
+</matrix>
+<points>
+<val>[(710.0, 120.0), (1260.0, 230.0)]</val>
+</points>
+</UML:AssociationItem>
+<UML:Association id="05120554-f14d-11f1-961f-98bd80e229c5">
+<memberEnd>
+<reflist>
+<ref refid="05120835-f14d-11f1-8f4d-98bd80e229c5"/>
+<ref refid="05120a17-f14d-11f1-b4e8-98bd80e229c5"/>
+</reflist>
+</memberEnd>
+<ownedEnd>
+<reflist>
+<ref refid="05120835-f14d-11f1-8f4d-98bd80e229c5"/>
+<ref refid="05120a17-f14d-11f1-b4e8-98bd80e229c5"/>
+</reflist>
+</ownedEnd>
+<presentation>
+<reflist>
+<ref refid="051225e5-f14d-11f1-87d1-98bd80e229c5"/>
+</reflist>
+</presentation>
+</UML:Association>
+<UML:Property id="05120835-f14d-11f1-8f4d-98bd80e229c5">
+<aggregation>
+<val>composite</val>
+</aggregation>
+<association>
+<ref refid="05120554-f14d-11f1-961f-98bd80e229c5"/>
+</association>
+<name>
+<val>whole</val>
+</name>
+<owningAssociation>
+<ref refid="05120554-f14d-11f1-961f-98bd80e229c5"/>
+</owningAssociation>
+<type>
+<ref refid="04e26e47-f14d-11f1-a404-98bd80e229c5"/>
+</type>
+</UML:Property>
+<UML:Property id="05120a17-f14d-11f1-b4e8-98bd80e229c5">
+<association>
+<ref refid="05120554-f14d-11f1-961f-98bd80e229c5"/>
+</association>
+<name>
+<val>propulsion</val>
+</name>
+<owningAssociation>
+<ref refid="05120554-f14d-11f1-961f-98bd80e229c5"/>
+</owningAssociation>
+<type>
+<ref refid="04ffaa73-f14d-11f1-8998-98bd80e229c5"/>
+</type>
+</UML:Property>
+<UML:AssociationItem id="051225e5-f14d-11f1-87d1-98bd80e229c5">
+<diagram>
+<ref refid="04e26836-f14d-11f1-8da1-98bd80e229c5"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="05120554-f14d-11f1-961f-98bd80e229c5"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)</val>
+</matrix>
+<points>
+<val>[(710.0, 120.0), (540.0, 470.0)]</val>
+</points>
+</UML:AssociationItem>
+<UML:Association id="051480fe-f14d-11f1-b2f2-98bd80e229c5">
+<memberEnd>
+<reflist>
+<ref refid="051483e4-f14d-11f1-826a-98bd80e229c5"/>
+<ref refid="051485ea-f14d-11f1-aee5-98bd80e229c5"/>
+</reflist>
+</memberEnd>
+<ownedEnd>
+<reflist>
+<ref refid="051483e4-f14d-11f1-826a-98bd80e229c5"/>
+<ref refid="051485ea-f14d-11f1-aee5-98bd80e229c5"/>
+</reflist>
+</ownedEnd>
+<presentation>
+<reflist>
+<ref refid="0514a1bb-f14d-11f1-ba31-98bd80e229c5"/>
+</reflist>
+</presentation>
+</UML:Association>
+<UML:Property id="051483e4-f14d-11f1-826a-98bd80e229c5">
+<aggregation>
+<val>composite</val>
+</aggregation>
+<association>
+<ref refid="051480fe-f14d-11f1-b2f2-98bd80e229c5"/>
+</association>
+<name>
+<val>whole</val>
+</name>
+<owningAssociation>
+<ref refid="051480fe-f14d-11f1-b2f2-98bd80e229c5"/>
+</owningAssociation>
+<type>
+<ref refid="04e26e47-f14d-11f1-a404-98bd80e229c5"/>
+</type>
+</UML:Property>
+<UML:Property id="051485ea-f14d-11f1-aee5-98bd80e229c5">
+<association>
+<ref refid="051480fe-f14d-11f1-b2f2-98bd80e229c5"/>
+</association>
+<name>
+<val>aerodynamics</val>
+</name>
+<owningAssociation>
+<ref refid="051480fe-f14d-11f1-b2f2-98bd80e229c5"/>
+</owningAssociation>
+<type>
+<ref refid="0503333e-f14d-11f1-97a7-98bd80e229c5"/>
+</type>
+</UML:Property>
+<UML:AssociationItem id="0514a1bb-f14d-11f1-ba31-98bd80e229c5">
+<diagram>
+<ref refid="04e26836-f14d-11f1-8da1-98bd80e229c5"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="051480fe-f14d-11f1-b2f2-98bd80e229c5"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)</val>
+</matrix>
+<points>
+<val>[(710.0, 120.0), (900.0, 470.0)]</val>
+</points>
+</UML:AssociationItem>
+<SysML:ParametricDiagram id="05178846-f14d-11f1-933e-98bd80e229c5">
+<element>
+<ref refid="04b514fa-f14d-11f1-b7f6-98bd80e229c5"/>
+</element>
+<name>
+<val>03 Parametric - constraint and binding</val>
+</name>
+<ownedPresentation>
+<reflist>
+<ref refid="05179105-f14d-11f1-b769-98bd80e229c5"/>
+<ref refid="051abe89-f14d-11f1-bddf-98bd80e229c5"/>
+<ref refid="0521e289-f14d-11f1-b01d-98bd80e229c5"/>
+<ref refid="052536cf-f14d-11f1-8358-98bd80e229c5"/>
+<ref refid="05292724-f14d-11f1-bbba-98bd80e229c5"/>
+<ref refid="052d0f18-f14d-11f1-819a-98bd80e229c5"/>
+</reflist>
+</ownedPresentation>
+</SysML:ParametricDiagram>
+<SysML:ConstraintBlock id="05178ed8-f14d-11f1-bb4d-98bd80e229c5">
+<name>
+<val>Ct-FrequencyBandwidth
+{f1 &gt;= 4*wc ; lag(wc) &lt; 15deg}
+params: f1:Hz, wc:rad/s, lag:deg</val>
+</name>
+<ownedAttribute>
+<reflist>
+<ref refid="051a6429-f14d-11f1-9b2c-98bd80e229c5"/>
+<ref refid="051a8fff-f14d-11f1-b35f-98bd80e229c5"/>
+<ref refid="051aa823-f14d-11f1-9e36-98bd80e229c5"/>
+</reflist>
+</ownedAttribute>
+<presentation>
+<reflist>
+<ref refid="05179105-f14d-11f1-b769-98bd80e229c5"/>
+</reflist>
+</presentation>
+</SysML:ConstraintBlock>
+<SysML:BlockItem id="05179105-f14d-11f1-b769-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 40.0, 40.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>340.0</val>
+</width>
+<height>
+<val>140.0</val>
+</height>
+<diagram>
+<ref refid="05178846-f14d-11f1-933e-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="05178ed8-f14d-11f1-bb4d-98bd80e229c5"/>
+</subject>
+</SysML:BlockItem>
+<UML:Property id="051a6429-f14d-11f1-9b2c-98bd80e229c5">
+<name>
+<val>f1:Hz</val>
+</name>
+<structuredClassifier>
+<ref refid="05178ed8-f14d-11f1-bb4d-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<UML:Property id="051a8fff-f14d-11f1-b35f-98bd80e229c5">
+<name>
+<val>wc:rad/s</val>
+</name>
+<structuredClassifier>
+<ref refid="05178ed8-f14d-11f1-bb4d-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<UML:Property id="051aa823-f14d-11f1-9e36-98bd80e229c5">
+<name>
+<val>lag:deg</val>
+</name>
+<structuredClassifier>
+<ref refid="05178ed8-f14d-11f1-bb4d-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<SysML:ConstraintBlock id="051abbde-f14d-11f1-ba9e-98bd80e229c5">
+<name>
+<val>Ct-BacklashMargin
+{deadzone &lt; 0.3deg ; dGM &lt; 3dB}
+params: backlash:deg, N(A):-, dGM:dB</val>
+</name>
+<ownedAttribute>
+<reflist>
+<ref refid="0521bc9f-f14d-11f1-a85e-98bd80e229c5"/>
+<ref refid="0521cc2c-f14d-11f1-9db8-98bd80e229c5"/>
+<ref refid="0521d725-f14d-11f1-b89e-98bd80e229c5"/>
+</reflist>
+</ownedAttribute>
+<presentation>
+<reflist>
+<ref refid="051abe89-f14d-11f1-bddf-98bd80e229c5"/>
+</reflist>
+</presentation>
+</SysML:ConstraintBlock>
+<SysML:BlockItem id="051abe89-f14d-11f1-bddf-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 420.0, 40.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>340.0</val>
+</width>
+<height>
+<val>140.0</val>
+</height>
+<diagram>
+<ref refid="05178846-f14d-11f1-933e-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="051abbde-f14d-11f1-ba9e-98bd80e229c5"/>
+</subject>
+</SysML:BlockItem>
+<UML:Property id="0521bc9f-f14d-11f1-a85e-98bd80e229c5">
+<name>
+<val>backlash:deg</val>
+</name>
+<structuredClassifier>
+<ref refid="051abbde-f14d-11f1-ba9e-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<UML:Property id="0521cc2c-f14d-11f1-9db8-98bd80e229c5">
+<name>
+<val>N(A):-</val>
+</name>
+<structuredClassifier>
+<ref refid="051abbde-f14d-11f1-ba9e-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<UML:Property id="0521d725-f14d-11f1-b89e-98bd80e229c5">
+<name>
+<val>dGM:dB</val>
+</name>
+<structuredClassifier>
+<ref refid="051abbde-f14d-11f1-ba9e-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<SysML:ConstraintBlock id="0521e14d-f14d-11f1-a30c-98bd80e229c5">
+<name>
+<val>Ct-TrimAuthority
+{delta_trim &lt; 0.7*delta_max}
+params: m:kg, x_cg:m, Iz:kgm2, delta_max:deg</val>
+</name>
+<ownedAttribute>
+<reflist>
+<ref refid="0524df59-f14d-11f1-9e90-98bd80e229c5"/>
+<ref refid="0524fc39-f14d-11f1-a523-98bd80e229c5"/>
+<ref refid="05251254-f14d-11f1-9d40-98bd80e229c5"/>
+<ref refid="05252335-f14d-11f1-afc7-98bd80e229c5"/>
+</reflist>
+</ownedAttribute>
+<presentation>
+<reflist>
+<ref refid="0521e289-f14d-11f1-b01d-98bd80e229c5"/>
+</reflist>
+</presentation>
+</SysML:ConstraintBlock>
+<SysML:BlockItem id="0521e289-f14d-11f1-b01d-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 800.0, 40.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>340.0</val>
+</width>
+<height>
+<val>140.0</val>
+</height>
+<diagram>
+<ref refid="05178846-f14d-11f1-933e-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="0521e14d-f14d-11f1-a30c-98bd80e229c5"/>
+</subject>
+</SysML:BlockItem>
+<UML:Property id="0524df59-f14d-11f1-9e90-98bd80e229c5">
+<name>
+<val>m:kg</val>
+</name>
+<structuredClassifier>
+<ref refid="0521e14d-f14d-11f1-a30c-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<UML:Property id="0524fc39-f14d-11f1-a523-98bd80e229c5">
+<name>
+<val>x_cg:m</val>
+</name>
+<structuredClassifier>
+<ref refid="0521e14d-f14d-11f1-a30c-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<UML:Property id="05251254-f14d-11f1-9d40-98bd80e229c5">
+<name>
+<val>Iz:kgm2</val>
+</name>
+<structuredClassifier>
+<ref refid="0521e14d-f14d-11f1-a30c-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<UML:Property id="05252335-f14d-11f1-afc7-98bd80e229c5">
+<name>
+<val>delta_max:deg</val>
+</name>
+<structuredClassifier>
+<ref refid="0521e14d-f14d-11f1-a30c-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<SysML:ConstraintBlock id="05253462-f14d-11f1-ad35-98bd80e229c5">
+<name>
+<val>Ct-StaticMargin
+{3% &lt;= SM &lt;= 8% ; GM &gt;= 6dB}
+params: x_cp:m, x_cg:m, C_Na:1/rad, C_ma:1/rad</val>
+</name>
+<ownedAttribute>
+<reflist>
+<ref refid="0528d456-f14d-11f1-b49c-98bd80e229c5"/>
+<ref refid="0528ed2a-f14d-11f1-9176-98bd80e229c5"/>
+<ref refid="0528fdd3-f14d-11f1-90f5-98bd80e229c5"/>
+<ref refid="052912eb-f14d-11f1-b505-98bd80e229c5"/>
+</reflist>
+</ownedAttribute>
+<presentation>
+<reflist>
+<ref refid="052536cf-f14d-11f1-8358-98bd80e229c5"/>
+</reflist>
+</presentation>
+</SysML:ConstraintBlock>
+<SysML:BlockItem id="052536cf-f14d-11f1-8358-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 40.0, 340.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>340.0</val>
+</width>
+<height>
+<val>140.0</val>
+</height>
+<diagram>
+<ref refid="05178846-f14d-11f1-933e-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="05253462-f14d-11f1-ad35-98bd80e229c5"/>
+</subject>
+</SysML:BlockItem>
+<UML:Property id="0528d456-f14d-11f1-b49c-98bd80e229c5">
+<name>
+<val>x_cp:m</val>
+</name>
+<structuredClassifier>
+<ref refid="05253462-f14d-11f1-ad35-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<UML:Property id="0528ed2a-f14d-11f1-9176-98bd80e229c5">
+<name>
+<val>x_cg:m</val>
+</name>
+<structuredClassifier>
+<ref refid="05253462-f14d-11f1-ad35-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<UML:Property id="0528fdd3-f14d-11f1-90f5-98bd80e229c5">
+<name>
+<val>C_Na:1/rad</val>
+</name>
+<structuredClassifier>
+<ref refid="05253462-f14d-11f1-ad35-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<UML:Property id="052912eb-f14d-11f1-b505-98bd80e229c5">
+<name>
+<val>C_ma:1/rad</val>
+</name>
+<structuredClassifier>
+<ref refid="05253462-f14d-11f1-ad35-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<SysML:ConstraintBlock id="052924ca-f14d-11f1-851b-98bd80e229c5">
+<name>
+<val>Ct-TimeScale
+{wg/wc &gt;= 3}
+params: wg:rad/s, wc:rad/s</val>
+</name>
+<ownedAttribute>
+<reflist>
+<ref refid="052ce259-f14d-11f1-a3fe-98bd80e229c5"/>
+<ref refid="052cfab4-f14d-11f1-93c2-98bd80e229c5"/>
+</reflist>
+</ownedAttribute>
+<presentation>
+<reflist>
+<ref refid="05292724-f14d-11f1-bbba-98bd80e229c5"/>
+</reflist>
+</presentation>
+</SysML:ConstraintBlock>
+<SysML:BlockItem id="05292724-f14d-11f1-bbba-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 420.0, 340.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>340.0</val>
+</width>
+<height>
+<val>140.0</val>
+</height>
+<diagram>
+<ref refid="05178846-f14d-11f1-933e-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="052924ca-f14d-11f1-851b-98bd80e229c5"/>
+</subject>
+</SysML:BlockItem>
+<UML:Property id="052ce259-f14d-11f1-a3fe-98bd80e229c5">
+<name>
+<val>wg:rad/s</val>
+</name>
+<structuredClassifier>
+<ref refid="052924ca-f14d-11f1-851b-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<UML:Property id="052cfab4-f14d-11f1-93c2-98bd80e229c5">
+<name>
+<val>wc:rad/s</val>
+</name>
+<structuredClassifier>
+<ref refid="052924ca-f14d-11f1-851b-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<SysML:ConstraintBlock id="052d0cea-f14d-11f1-ae99-98bd80e229c5">
+<name>
+<val>Ct-ThrustOffset
+{theta_err(e,eps,T) &lt; 0.5deg}
+params: e:mm, eps:deg, T:N</val>
+</name>
+<ownedAttribute>
+<reflist>
+<ref refid="0530a7c3-f14d-11f1-a6ce-98bd80e229c5"/>
+<ref refid="0530b782-f14d-11f1-8740-98bd80e229c5"/>
+<ref refid="0530c205-f14d-11f1-977b-98bd80e229c5"/>
+</reflist>
+</ownedAttribute>
+<presentation>
+<reflist>
+<ref refid="052d0f18-f14d-11f1-819a-98bd80e229c5"/>
+</reflist>
+</presentation>
+</SysML:ConstraintBlock>
+<SysML:BlockItem id="052d0f18-f14d-11f1-819a-98bd80e229c5">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 800.0, 340.0)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>340.0</val>
+</width>
+<height>
+<val>140.0</val>
+</height>
+<diagram>
+<ref refid="05178846-f14d-11f1-933e-98bd80e229c5"/>
+</diagram>
+<subject>
+<ref refid="052d0cea-f14d-11f1-ae99-98bd80e229c5"/>
+</subject>
+</SysML:BlockItem>
+<UML:Property id="0530a7c3-f14d-11f1-a6ce-98bd80e229c5">
+<name>
+<val>e:mm</val>
+</name>
+<structuredClassifier>
+<ref refid="052d0cea-f14d-11f1-ae99-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<UML:Property id="0530b782-f14d-11f1-8740-98bd80e229c5">
+<name>
+<val>eps:deg</val>
+</name>
+<structuredClassifier>
+<ref refid="052d0cea-f14d-11f1-ae99-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+<UML:Property id="0530c205-f14d-11f1-977b-98bd80e229c5">
+<name>
+<val>T:N</val>
+</name>
+<structuredClassifier>
+<ref refid="052d0cea-f14d-11f1-ae99-98bd80e229c5"/>
+</structuredClassifier>
+</UML:Property>
+</model>
+</gaphor>

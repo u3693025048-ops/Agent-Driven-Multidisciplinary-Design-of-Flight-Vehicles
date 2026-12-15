@@ -1,0 +1,173 @@
+<?xml version="1.0"?>
+<fdm_config name="AIM7" version="2.0" release="ALPHA">
+  <fileheader>
+    <author>MDO study</author>
+    <filecreationdate>2026-12-06</filecreationdate>
+    <version>0.1</version>
+    <description>AIM-7 Sparrow point-mass/longitudinal flight model</description>
+    <note>
+      Aerodynamics taken from SU2 Euler solutions on the FreeCAD geometry.
+      Mass and inertia from the OpenSeesPy equivalent-beam model.
+      Thrust is applied as an external reaction along the body axis.
+    </note>
+  </fileheader>
+
+  <metrics>
+    <wingarea unit="M2"> 0.032365 </wingarea>
+    <wingspan unit="M"> 1.0190 </wingspan>
+    <chord unit="M"> 0.2030 </chord>
+    <htailarea unit="M2"> 0.0 </htailarea>
+    <htailarm unit="M"> 0.0 </htailarm>
+    <vtailarea unit="M2"> 0.0 </vtailarea>
+    <vtailarm unit="M"> 0.0 </vtailarm>
+    <location name="AERORP" unit="M"><x>0</x><y>0</y><z>0</z></location>
+    <location name="EYEPOINT" unit="M"><x>-1.8</x><y>0</y><z>0</z></location>
+    <location name="VRP" unit="M"><x>0</x><y>0</y><z>0</z></location>
+  </metrics>
+
+  <mass_balance>
+    <ixx unit="KG*M2"> 3.7477 </ixx>
+    <iyy unit="KG*M2"> 207.0022 </iyy>
+    <izz unit="KG*M2"> 207.0022 </izz>
+    <emptywt unit="KG"> 231.341 </emptywt>
+    <location name="CG" unit="M"><x>0</x><y>0</y><z>0</z></location>
+  </mass_balance>
+
+  <ground_reactions/>
+
+  <external_reactions>
+    <property>propulsion/thrust-lbs</property>
+    <force name="thrust" frame="BODY">
+      <function><property>propulsion/thrust-lbs</property></function>
+      <location unit="M"><x>0</x><y>0</y><z>0</z></location>
+      <direction><x>1</x><y>0</y><z>0</z></direction>
+    </force>
+  </external_reactions>
+
+  <propulsion/>
+
+  <flight_control name="FGFCS">
+    <channel name="pitch">
+      <pure_gain name="elevator scale">
+        <input>fcs/elevator-cmd-norm</input>
+        <gain>0.2618</gain>
+        <output>fcs/elevator-pos-rad</output>
+      </pure_gain>
+    </channel>
+  </flight_control>
+
+  <aerodynamics>
+    <axis name="LIFT">
+      <function name="aero/coefficient/CL">
+        <description>Lift coefficient from SU2 table</description>
+        <product>
+          <property>aero/qbar-psf</property>
+          <property>metrics/Sw-sqft</property>
+          <table>
+            <independentVar lookup="row">velocities/mach</independentVar>
+            <independentVar lookup="column">aero/alpha-deg</independentVar>
+            <tableData>
+            -6.00 -4.00 -2.00 -0.00 2.00 4.00 6.00
+            0.600 -2.738382 -1.832291 -0.918275 0.000000 0.918275 1.832291 2.738382
+            0.800 -3.228517 -2.165831 -1.087899 0.000000 1.087899 2.165831 3.228517
+            0.900 -3.703072 -2.483754 -1.242693 0.000000 1.242693 2.483754 3.703072
+            1.100 -3.518666 -2.372016 -1.194635 0.000000 1.194635 2.372016 3.518666
+            1.300 -3.354748 -2.256184 -1.134721 0.000000 1.134721 2.256184 3.354748
+            1.500 -3.076865 -2.041111 -1.015247 0.000000 1.015247 2.041111 3.076865
+            1.900 -2.503866 -1.653980 -0.822352 0.000000 0.822352 1.653980 2.503866
+            2.500 -1.984979 -1.312727 -0.651048 0.000000 0.651048 1.312727 1.984979
+            3.000 -1.690866 -1.108668 -0.548437 0.000000 0.548437 1.108668 1.690866
+            3.500 -1.486083 -0.968704 -0.478338 0.000000 0.478338 0.968704 1.486083
+            4.000 -1.337136 -0.866061 -0.424059 0.000000 0.424059 0.866061 1.337136
+            4.500 -1.229870 -0.791897 -0.388148 0.000000 0.388148 0.791897 1.229870
+            </tableData>
+          </table>
+        </product>
+      </function>
+    </axis>
+
+    <axis name="DRAG">
+      <function name="aero/coefficient/CD">
+        <description>Drag coefficient from SU2 table</description>
+        <product>
+          <property>aero/qbar-psf</property>
+          <property>metrics/Sw-sqft</property>
+          <table>
+            <independentVar lookup="row">velocities/mach</independentVar>
+            <independentVar lookup="column">aero/alpha-deg</independentVar>
+            <tableData>
+            -6.00 -4.00 -2.00 -0.00 2.00 4.00 6.00
+            0.600 0.360623 0.212968 0.125377 0.097754 0.125377 0.212968 0.360623
+            0.800 0.450496 0.269944 0.162299 0.128100 0.162299 0.269944 0.450496
+            0.900 0.616061 0.404093 0.277948 0.238846 0.277948 0.404093 0.616061
+            1.100 1.336324 1.117926 0.984287 0.938661 0.984287 1.117926 1.336324
+            1.300 1.356537 1.134779 0.998662 0.949576 0.998662 1.134779 1.356537
+            1.500 1.127692 0.933964 0.820797 0.781823 0.820797 0.933964 1.127692
+            1.900 0.845274 0.698773 0.611312 0.583739 0.611312 0.698773 0.845274
+            2.500 0.581800 0.464650 0.395982 0.377986 0.395982 0.464650 0.581800
+            3.000 0.454992 0.353085 0.295737 0.279023 0.295737 0.353085 0.454992
+            3.500 0.375384 0.287167 0.236180 0.219655 0.236180 0.287167 0.375384
+            4.000 0.318722 0.238940 0.195098 0.180411 0.195098 0.238940 0.318722
+            4.500 0.279517 0.203511 0.161488 0.148832 0.161488 0.203511 0.279517
+            </tableData>
+          </table>
+        </product>
+      </function>
+    </axis>
+
+    <axis name="PITCH">
+      <function name="aero/coefficient/Cm">
+        <description>Pitching moment from SU2 table</description>
+        <product>
+          <property>aero/qbar-psf</property>
+          <property>metrics/Sw-sqft</property>
+          <property>metrics/cbarw-ft</property>
+          <table>
+            <independentVar lookup="row">velocities/mach</independentVar>
+            <independentVar lookup="column">aero/alpha-deg</independentVar>
+            <tableData>
+            -6.00 -4.00 -2.00 -0.00 2.00 4.00 6.00
+            0.600 -0.033711 -0.038417 -0.025567 0.000000 0.025567 0.038417 0.033711
+            0.800 0.053409 0.015114 -0.001492 0.000000 0.001492 -0.015114 -0.053409
+            0.900 0.124843 0.059175 0.015183 0.000000 -0.015183 -0.059175 -0.124843
+            1.100 0.078047 0.046701 0.018512 0.000000 -0.018512 -0.046701 -0.078047
+            1.300 0.219521 0.133909 0.054987 0.000000 -0.054987 -0.133909 -0.219521
+            1.500 0.282329 0.173946 0.073685 0.000000 -0.073685 -0.173946 -0.282329
+            1.900 0.339577 0.223432 0.107550 0.000000 -0.107550 -0.223432 -0.339577
+            2.500 0.110666 0.052547 0.012621 0.000000 -0.012621 -0.052547 -0.110666
+            3.000 0.093627 0.032744 0.003824 0.000000 -0.003824 -0.032744 -0.093627
+            3.500 0.052300 0.023808 0.004630 0.000000 -0.004630 -0.023808 -0.052300
+            4.000 0.030575 0.016538 -0.000876 0.000000 0.000876 -0.016538 -0.030575
+            4.500 0.027849 0.014551 -0.002936 0.000000 0.002936 -0.014551 -0.027849
+            </tableData>
+          </table>
+        </product>
+      </function>
+      <function name="aero/coefficient/Cmq">
+        <description>Pitch damping</description>
+        <product>
+          <property>aero/qbar-psf</property>
+          <property>metrics/Sw-sqft</property>
+          <property>metrics/cbarw-ft</property>
+          <property>velocities/q-aero-rad_sec</property>
+          <property>metrics/cbarw-ft</property>
+          <quotient>
+            <value>2.0</value>
+            <property>velocities/vt-fps</property>
+          </quotient>
+          <value>-14.0</value>
+        </product>
+      </function>
+      <function name="aero/coefficient/Cmde">
+        <description>Elevator pitch effectiveness</description>
+        <product>
+          <property>aero/qbar-psf</property>
+          <property>metrics/Sw-sqft</property>
+          <property>metrics/cbarw-ft</property>
+          <property>fcs/elevator-pos-rad</property>
+          <value>12.00</value>
+        </product>
+      </function>
+    </axis>
+  </aerodynamics>
+</fdm_config>

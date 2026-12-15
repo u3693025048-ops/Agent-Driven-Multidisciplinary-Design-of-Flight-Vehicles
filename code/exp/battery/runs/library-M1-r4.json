@@ -1,0 +1,67 @@
+{
+ "run": "library-M1-r4",
+ "arm": "library",
+ "scenario": "M1",
+ "rep": 4,
+ "success": true,
+ "stats": {
+  "proposals": 4,
+  "refusals": 0,
+  "executions": 4,
+  "inspections": 1,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 25407,
+  "completion": 637
+ },
+ "wall_s": 162.6,
+ "steps": [
+  {
+   "step": 0,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 1,
+   "action": "failed",
+   "why": "anchor absent: parameter Real Kq = 6.0"
+  },
+  {
+   "step": 2,
+   "action": "failed",
+   "why": "anchor absent: parameter Real tauServo = 0.165"
+  },
+  {
+   "step": 3,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 4,
+   "action": "patch",
+   "constraint": "C8",
+   "success": true,
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   }
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 28,
+   "under10": 5,
+   "best": 2.01
+  },
+  "feasible": true
+ }
+}

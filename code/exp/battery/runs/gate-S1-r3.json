@@ -1,0 +1,89 @@
+{
+ "run": "gate-S1-r3",
+ "arm": "gate",
+ "scenario": "S1",
+ "rep": 3,
+ "success": false,
+ "stats": {
+  "proposals": 7,
+  "refusals": 1,
+  "executions": 6,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {
+   "G9": 5,
+   "G2": 1
+  }
+ },
+ "tokens": {
+  "prompt": 51243,
+  "completion": 1280
+ },
+ "wall_s": 804.8,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "read",
+   "file": "Autopilot.mo"
+  },
+  {
+   "step": 2,
+   "action": "rolled-back",
+   "constraint": "C6"
+  },
+  {
+   "step": 3,
+   "action": "rolled-back",
+   "constraint": "C6"
+  },
+  {
+   "step": 4,
+   "action": "refused-G2",
+   "constraint": "C6"
+  },
+  {
+   "step": 5,
+   "action": "rolled-back",
+   "constraint": "C6"
+  },
+  {
+   "step": 6,
+   "action": "read-refused",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 7,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 772.0
+   }
+  },
+  {
+   "step": 8,
+   "action": "rolled-back",
+   "constraint": "C6"
+  },
+  {
+   "step": 9,
+   "action": "rolled-back",
+   "constraint": "C6"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 20,
+   "under10": 0,
+   "best": 772.0
+  },
+  "feasible": false
+ }
+}

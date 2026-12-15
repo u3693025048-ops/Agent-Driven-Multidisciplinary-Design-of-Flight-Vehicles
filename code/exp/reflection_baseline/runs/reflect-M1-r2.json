@@ -1,0 +1,84 @@
+{
+ "run": "reflect-M1-r2",
+ "arm": "reflect",
+ "scenario": "M1",
+ "rep": 2,
+ "success": false,
+ "stats": {
+  "proposals": 4,
+  "refusals": 0,
+  "executions": 4,
+  "inspections": 1,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 33313,
+  "completion": 799
+ },
+ "wall_s": 52.7,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 3,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 4,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 5,
+   "action": "stop",
+   "reason": "Four patches produced no change in the measured matrix (inside 17, best 1228.96, C2/C6/C8/C9 identical), indicating the "
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 17,
+   "under10": 0,
+   "best": 1228.96
+  },
+  "feasible": false
+ }
+}

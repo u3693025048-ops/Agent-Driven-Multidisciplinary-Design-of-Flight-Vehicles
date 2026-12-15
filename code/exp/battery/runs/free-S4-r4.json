@@ -1,0 +1,82 @@
+{
+ "run": "free-S4-r4",
+ "arm": "free",
+ "scenario": "S4",
+ "rep": 4,
+ "success": false,
+ "stats": {
+  "proposals": 5,
+  "refusals": 0,
+  "executions": 5,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 45324,
+  "completion": 811
+ },
+ "wall_s": 86.2,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 2134.31
+   }
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 2134.31
+   }
+  },
+  {
+   "step": 3,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 4,
+   "action": "failed",
+   "why": "anchor absent: parameter Real eps_z = 0.010;"
+  },
+  {
+   "step": 5,
+   "action": "failed",
+   "why": "anchor absent: parameter Real eps_z = 0.010;"
+  },
+  {
+   "step": 6,
+   "action": "failed",
+   "why": "anchor absent: parameter Real eps_z = 0.010;"
+  },
+  {
+   "step": 7,
+   "action": "stop",
+   "reason": "The eps_z anchor cannot be matched: the source line is 'parameter Real eps_z = 0.010;' but every attempt is refused as a"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 18,
+   "under10": 0,
+   "best": 2134.31
+  },
+  "feasible": false
+ }
+}

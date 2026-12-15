@@ -1,0 +1,100 @@
+{
+ "run": "reflect-S1-r4",
+ "arm": "reflect",
+ "scenario": "S1",
+ "rep": 4,
+ "success": false,
+ "stats": {
+  "proposals": 5,
+  "refusals": 0,
+  "executions": 5,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 47133,
+  "completion": 943
+ },
+ "wall_s": 102.9,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "read",
+   "file": "Autopilot.mo"
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 19,
+    "under10": 0,
+    "best": 736.97
+   }
+  },
+  {
+   "step": 3,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 15,
+    "under10": 0,
+    "best": 2727.63
+   }
+  },
+  {
+   "step": 4,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 19,
+    "under10": 0,
+    "best": 851.25
+   }
+  },
+  {
+   "step": 5,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 2359.33
+   }
+  },
+  {
+   "step": 6,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 19,
+    "under10": 0,
+    "best": 851.25
+   }
+  },
+  {
+   "step": 7,
+   "action": "stop",
+   "reason": "Baseline restored (851 m, 19/28 inside). C2 has phiD=0.0 and g=-0.571, meaning the dominant failing constraint is C2 (a "
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 19,
+   "under10": 0,
+   "best": 851.25
+  },
+  "feasible": false
+ }
+}

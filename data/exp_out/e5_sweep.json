@@ -1,0 +1,257 @@
+{
+ "generatedAt": "2026-12-07T14:12:11.692Z",
+ "budget": 6000,
+ "seeds": 4,
+ "grid": [
+  {
+   "thetaE": 0.4,
+   "thetaP": 0.25,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.4,
+   "thetaP": 0.35,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.4,
+   "thetaP": 0.45,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.4,
+   "thetaP": 0.55,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.4,
+   "thetaP": 0.65,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.5,
+   "thetaP": 0.25,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.5,
+   "thetaP": 0.35,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.5,
+   "thetaP": 0.45,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.5,
+   "thetaP": 0.55,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.5,
+   "thetaP": 0.65,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.6,
+   "thetaP": 0.25,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.6,
+   "thetaP": 0.35,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.6,
+   "thetaP": 0.45,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.6,
+   "thetaP": 0.55,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.6,
+   "thetaP": 0.65,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.7,
+   "thetaP": 0.25,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.7,
+   "thetaP": 0.35,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.7,
+   "thetaP": 0.45,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.7,
+   "thetaP": 0.55,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.7,
+   "thetaP": 0.65,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.8,
+   "thetaP": 0.25,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.8,
+   "thetaP": 0.35,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.8,
+   "thetaP": 0.45,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.8,
+   "thetaP": 0.55,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  },
+  {
+   "thetaE": 0.8,
+   "thetaP": 0.65,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7947044941147932,
+   "reconfigurations": 1,
+   "l2Promotions": 1,
+   "iterations": 127,
+   "patchesTotal": 4
+  }
+ ]
+}

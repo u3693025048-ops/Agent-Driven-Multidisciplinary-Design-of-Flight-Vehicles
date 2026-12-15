@@ -1,0 +1,7028 @@
+{
+ "generatedAt": "2026-12-07T15:08:37.732Z",
+ "arms": [
+  {
+   "arm": "A",
+   "steps": 70,
+   "design": {
+    "ln": 0.5287474067419696,
+    "D": 0.22,
+    "Sf": 0.36006801225812657,
+    "xf": 3.3644278104194063,
+    "lg": 1.9300541070484236,
+    "dt": 0.082,
+    "wc": 19.60272161470974,
+    "kg": 4.032667507661332
+   },
+   "judged": 49,
+   "pass": 29,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.7023173942730658,
+   "p90Miss": 1.4809787297020396,
+   "budgetSpent": 210,
+   "reconfigurations": 0,
+   "solverCalls": 0,
+   "wallSeconds": 0.288,
+   "cacheSize": 164,
+   "topology": {
+    "levels": {
+     "design": "L0",
+     "geometry": "L0",
+     "structure": "L1",
+     "mesh": "L2",
+     "aero": "L1",
+     "propulsion": "L1",
+     "gnc": "L1",
+     "trajectory": "L1"
+    },
+    "checks": {},
+    "cases": {},
+    "resequenced": false
+   },
+   "patches": [],
+   "log": [
+    {
+     "step": 1,
+     "condition": "A-08km",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.6759333001949693,
+     "violation": 0,
+     "cost": 54,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 2,
+     "condition": "A-15km",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.21754015383135292,
+     "violation": 0,
+     "cost": 57,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 3,
+     "condition": "A-22km",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.1964007396436161,
+     "violation": 0,
+     "cost": 60,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 4,
+     "condition": "B-03km",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.0034965356224987,
+     "violation": 0,
+     "cost": 63,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 5,
+     "condition": "B-065km",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.21754015383135292,
+     "violation": 0,
+     "cost": 66,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 6,
+     "condition": "B-11km",
+     "action": "continue",
+     "pd": 0.7372994516389177,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.3057733027013352,
+     "violation": 0,
+     "cost": 69,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 7,
+     "condition": "C-150",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.05365355414449839,
+     "violation": 0,
+     "cost": 72,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 8,
+     "condition": "C-300",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.21754015383135292,
+     "violation": 0,
+     "cost": 75,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 9,
+     "condition": "C-420",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.6114358381777689,
+     "violation": 0,
+     "cost": 78,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 10,
+     "condition": "D-180",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.18283235398009,
+     "violation": 0,
+     "cost": 81,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 11,
+     "condition": "D-210",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.4457185257384875,
+     "violation": 0,
+     "cost": 84,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 12,
+     "condition": "D-240",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 250.9711091465506,
+     "violation": 0,
+     "cost": 87,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 13,
+     "condition": "E-15g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.3823661695654847,
+     "violation": 0,
+     "cost": 90,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 14,
+     "condition": "E-30g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.6480537832723041,
+     "violation": 0,
+     "cost": 93,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 15,
+     "condition": "E-50g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1380.785932208353,
+     "violation": 0,
+     "cost": 96,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 16,
+     "condition": "F-20g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.2517257993348061,
+     "violation": 0,
+     "cost": 99,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 17,
+     "condition": "F-25g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.7298439404459077,
+     "violation": 0,
+     "cost": 102,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 18,
+     "condition": "F-306g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.2938639469919848,
+     "violation": 0,
+     "cost": 105,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 19,
+     "condition": "G-120",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 10.648825478457441,
+     "violation": 0,
+     "cost": 108,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 20,
+     "condition": "G-160",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 7.879028539005697,
+     "violation": 0,
+     "cost": 111,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 21,
+     "condition": "G-200",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.4786607359737034,
+     "violation": 0,
+     "cost": 114,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 22,
+     "condition": "H-06g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.2633837922521886,
+     "violation": 0,
+     "cost": 117,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 23,
+     "condition": "H-10g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.3240023856247948,
+     "violation": 0,
+     "cost": 120,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 24,
+     "condition": "I-3.0-0.7",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.43281747188180986,
+     "violation": 7.964788233201898,
+     "cost": 123,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 25,
+     "condition": "I-3.0-0.9",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.6118594207013547,
+     "violation": 1.7480381762699873,
+     "cost": 126,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 26,
+     "condition": "I-3.0-1.1",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.252146127632534,
+     "violation": 0.30963871085890315,
+     "cost": 129,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 27,
+     "condition": "I-3.0-1.4",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.7023173942730658,
+     "violation": 0.03643320200002777,
+     "cost": 132,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 28,
+     "condition": "I-3.0-1.8",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.611355442397998,
+     "violation": 0,
+     "cost": 135,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 29,
+     "condition": "I-3.0-1.9",
+     "action": "continue",
+     "pd": 0.30000000000000004,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.4809787297020396,
+     "violation": 0,
+     "cost": 138,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 30,
+     "condition": "I-5.0-0.7",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.8001042534482232,
+     "violation": 13.514852154038197,
+     "cost": 141,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 31,
+     "condition": "I-5.0-0.9",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.015,
+     "violation": 3.3701472195811237,
+     "cost": 144,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 32,
+     "condition": "I-5.0-1.1",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.4879407066965025,
+     "violation": 0.7838554451687557,
+     "cost": 147,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 33,
+     "condition": "I-5.0-1.4",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.3973639136658496,
+     "violation": 0.05455334621881701,
+     "cost": 150,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 34,
+     "condition": "I-5.0-1.8",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.04271659293509969,
+     "violation": 0,
+     "cost": 153,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 35,
+     "condition": "I-5.0-1.9",
+     "action": "continue",
+     "pd": 0.30000000000000004,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.2282860908205013,
+     "violation": 0,
+     "cost": 156,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 36,
+     "condition": "I-6.5-0.7",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.463368534567244,
+     "violation": 19.488223270290057,
+     "cost": 159,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 37,
+     "condition": "I-6.5-0.9",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.8801301598113276,
+     "violation": 5.202821861032672,
+     "cost": 162,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 38,
+     "condition": "I-6.5-1.1",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.0842541267062074,
+     "violation": 1.3821117831852396,
+     "cost": 165,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 39,
+     "condition": "I-6.5-1.4",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.290793888263903,
+     "violation": 0.13548038354591158,
+     "cost": 168,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 40,
+     "condition": "I-6.5-1.8",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.4218570018248264,
+     "violation": 0,
+     "cost": 171,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 41,
+     "condition": "I-6.5-1.9",
+     "action": "continue",
+     "pd": 0.30000000000000004,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.2012177805235175,
+     "violation": 0,
+     "cost": 174,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 42,
+     "condition": "I-9.0-0.7",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.4253233352206713,
+     "violation": 40.905722395348405,
+     "cost": 177,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 43,
+     "condition": "I-9.0-0.9",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.369743614556701,
+     "violation": 12.092979432606565,
+     "cost": 180,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 44,
+     "condition": "I-9.0-1.1",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.622768710735357,
+     "violation": 3.688990640835539,
+     "cost": 183,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 45,
+     "condition": "I-9.0-1.4",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.42921604076524267,
+     "violation": 0.5958576807695278,
+     "cost": 186,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 46,
+     "condition": "I-9.0-1.8",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.9542606415343126,
+     "violation": 0,
+     "cost": 189,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 47,
+     "condition": "I-9.0-1.9",
+     "action": "continue",
+     "pd": 0.322416656812862,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.15979164506537039,
+     "violation": 0,
+     "cost": 192,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 48,
+     "condition": "I-11.0-0.7",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.14670004210063756,
+     "violation": 63.86790543433494,
+     "cost": 195,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 49,
+     "condition": "I-11.0-0.9",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.6140678754321585,
+     "violation": 19.73288466457541,
+     "cost": 198,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 50,
+     "condition": "I-11.0-1.1",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.474432156044858,
+     "violation": 6.502013629264475,
+     "cost": 201,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 51,
+     "condition": "I-11.0-1.4",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.0000949274120023,
+     "violation": 1.3698483822653549,
+     "cost": 204,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 52,
+     "condition": "I-11.0-1.8",
+     "action": "continue",
+     "pd": 0.5309286633835245,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.5351902939066487,
+     "violation": 0,
+     "cost": 207,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 53,
+     "condition": "I-11.0-1.9",
+     "action": "continue",
+     "pd": 0.4096070560228754,
+     "pz": 0.6,
+     "J": 104.60492560000002,
+     "miss": 0.309477113118925,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 54,
+     "condition": "A-08km",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.6759333001949693,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 55,
+     "condition": "A-15km",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.21754015383135292,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 56,
+     "condition": "A-22km",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.1964007396436161,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 57,
+     "condition": "B-03km",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.0034965356224987,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 58,
+     "condition": "B-065km",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.21754015383135292,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 59,
+     "condition": "B-11km",
+     "action": "continue",
+     "pd": 0.7372994516389177,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.3057733027013352,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 60,
+     "condition": "C-150",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.05365355414449839,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 61,
+     "condition": "C-300",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.21754015383135292,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 62,
+     "condition": "C-420",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.6114358381777689,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 63,
+     "condition": "D-180",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.18283235398009,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 64,
+     "condition": "D-210",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.4457185257384875,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 65,
+     "condition": "D-240",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 250.9711091465506,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 66,
+     "condition": "E-15g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.3823661695654847,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 67,
+     "condition": "E-30g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.6480537832723041,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 68,
+     "condition": "E-50g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1380.785932208353,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 69,
+     "condition": "F-20g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.2517257993348061,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 70,
+     "condition": "F-25g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.7298439404459077,
+     "violation": 0,
+     "cost": 210,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    }
+   ],
+   "rows": [
+    {
+     "id": "A-08km",
+     "group": "A",
+     "excluded": false,
+     "miss": 0.6759333001949693,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "A-15km",
+     "group": "A",
+     "excluded": false,
+     "miss": 0.21754015383135292,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "A-22km",
+     "group": "A",
+     "excluded": false,
+     "miss": 0.1964007396436161,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "B-03km",
+     "group": "B",
+     "excluded": false,
+     "miss": 1.0034965356224987,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9480721057396091,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.6826521981809355
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "B-065km",
+     "group": "B",
+     "excluded": false,
+     "miss": 0.21754015383135292,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "B-11km",
+     "group": "B",
+     "excluded": false,
+     "miss": 1.3057733027013352,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.8391400738937365,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.016934064481442967
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "C-150",
+     "group": "C",
+     "excluded": false,
+     "miss": 0.05365355414449839,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "C-300",
+     "group": "C",
+     "excluded": false,
+     "miss": 0.21754015383135292,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "C-420",
+     "group": "C",
+     "excluded": false,
+     "miss": 0.6114358381777689,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "D-180",
+     "group": "D",
+     "excluded": false,
+     "miss": 1.18283235398009,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "D-210",
+     "group": "D",
+     "excluded": false,
+     "miss": 1.4457185257384875,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "D-240",
+     "group": "D",
+     "excluded": false,
+     "miss": 250.9711091465506,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "E-15g",
+     "group": "E",
+     "excluded": false,
+     "miss": 1.3823661695654847,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "E-30g",
+     "group": "E",
+     "excluded": false,
+     "miss": 0.6480537832723041,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "E-50g",
+     "group": "E",
+     "excluded": true,
+     "miss": 1380.785932208353,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "F-20g",
+     "group": "F",
+     "excluded": true,
+     "miss": 0.2517257993348061,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "F-25g",
+     "group": "F",
+     "excluded": true,
+     "miss": 0.7298439404459077,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "F-306g",
+     "group": "F",
+     "excluded": true,
+     "miss": 1.2938639469919848,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "G-120",
+     "group": "G",
+     "excluded": false,
+     "miss": 10.648825478457441,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "G-160",
+     "group": "G",
+     "excluded": false,
+     "miss": 7.879028539005697,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "G-200",
+     "group": "G",
+     "excluded": false,
+     "miss": 1.4786607359737034,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "H-06g",
+     "group": "H",
+     "excluded": false,
+     "miss": 0.2633837922521886,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "H-10g",
+     "group": "H",
+     "excluded": false,
+     "miss": 0.3240023856247948,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.9173247855398697,
+      "C4": -0.3149865413936854,
+      "C5": -0.20000000000000018,
+      "C6": -0.4947455900622808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-3.0-0.7",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.43281747188180986,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.8079404779473758,
+      "C4": 0.1908748333333333,
+      "C5": -0.20000000000000018,
+      "C6": 2.81573348014365
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-3.0-0.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.6118594207013547,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.748506998600815,
+      "C2": -0.6148173563131196,
+      "C3": -0.89992904240963,
+      "C4": 0.1908748333333333,
+      "C5": -0.20000000000000018,
+      "C6": 1.3082832163831957
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-3.0-1.1",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.252146127632534,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7481085802387666,
+      "C2": -0.6148634324207092,
+      "C3": -0.9318204182661682,
+      "C4": 0.1908748333333333,
+      "C5": -0.20016226035089058,
+      "C6": 0.5226906435539815
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-3.0-1.4",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.7023173942730658,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.747710246561272,
+      "C2": -0.6149094937307025,
+      "C3": -0.9551096753039859,
+      "C4": 0.1908748333333333,
+      "C5": -0.20032449876736202,
+      "C6": -0.07362006868172566
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-3.0-1.8",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.611355442397998,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7473119975413343,
+      "C2": -0.6149555402505129,
+      "C3": -0.9493300429732288,
+      "C4": -0.3140269870021839,
+      "C5": -0.20048671525830586,
+      "C6": -0.6962755425762519
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-3.0-1.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.4809787297020396,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7469138331519694,
+      "C2": -0.6150015719875501,
+      "C3": -0.9466282161654135,
+      "C4": -0.31370715715612874,
+      "C5": -0.20064890983261097,
+      "C6": -0.7661930516357902
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-5.0-0.7",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.8001042534482232,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7469138331519694,
+      "C2": -0.6150015719875501,
+      "C3": -0.7594270450815135,
+      "C4": 0.1908748333333333,
+      "C5": -0.20064890983261097,
+      "C6": 3.6712966308973414
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-5.0-0.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.015,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7469138331519694,
+      "C2": -0.6150015719875501,
+      "C3": -0.8747823311467402,
+      "C4": 0.1908748333333333,
+      "C5": -0.20064890983261097,
+      "C6": 1.8258461100490084
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-5.0-1.1",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.4879407066965025,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7465157533661975,
+      "C2": -0.615047588949218,
+      "C3": -0.9146557941586981,
+      "C4": 0.1908748333333333,
+      "C5": -0.20081108249915536,
+      "C6": 0.8645358541834618
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-5.0-1.4",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.3973639136658496,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.746117758157064,
+      "C2": -0.615093591142915,
+      "C3": -0.9437697962108351,
+      "C4": 0.1908748333333333,
+      "C5": -0.20097323326681704,
+      "C6": 0.13461108505167485
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-5.0-1.8",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.04271659293509969,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.745719847497614,
+      "C2": -0.6151395785760361,
+      "C3": -0.9363215735815156,
+      "C4": -0.31274773248386967,
+      "C5": -0.20113536214446337,
+      "C6": -0.6279205695595191
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-5.0-1.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.2282860908205013,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7453220213609093,
+      "C2": -0.6151855512559699,
+      "C3": -0.932880125077391,
+      "C4": -0.3124279458847412,
+      "C5": -0.2012974691409577,
+      "C6": -0.7135093044288808
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-6.5-0.7",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.463368534567244,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7453220213609093,
+      "C2": -0.6151855512559699,
+      "C3": -0.7149715025020054,
+      "C4": 0.1908748333333333,
+      "C5": -0.2012974691409577,
+      "C6": 4.410418355245909
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-6.5-0.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.8801301598113276,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7453220213609093,
+      "C2": -0.6151855512559699,
+      "C3": -0.8517943635753172,
+      "C4": 0.1908748333333333,
+      "C5": -0.2012974691409577,
+      "C6": 2.2729691284820928
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-6.5-1.1",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.0842541267062074,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7449242797200193,
+      "C2": -0.6152315091901022,
+      "C3": -0.8989513267286269,
+      "C4": 0.1908748333333333,
+      "C5": -0.20145955426515694,
+      "C6": 1.160033870706029
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-6.5-1.4",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.290793888263903,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7445266225480287,
+      "C2": -0.6152774523858122,
+      "C3": -0.9333783378544674,
+      "C4": 0.1908748333333333,
+      "C5": -0.20162161752591112,
+      "C6": 0.31471762191825836
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-6.5-1.8",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.4218570018248264,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7441467383939653,
+      "C2": -0.615321337533514,
+      "C3": -0.92428627628152,
+      "C4": -0.3114828785050989,
+      "C5": -0.2017764492125409,
+      "C6": -0.5684924168497532
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-6.5-1.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.2012177805235175,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.743999035254945,
+      "C2": -0.6153383993357846,
+      "C3": -0.919755614859105,
+      "C4": -0.3113640723189497,
+      "C5": -0.20183665257261474,
+      "C6": -0.664730147560588
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-9.0-0.7",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.4253233352206713,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.743999035254945,
+      "C2": -0.6153383993357846,
+      "C3": -0.6031858697530554,
+      "C4": 0.1908748333333333,
+      "C5": -0.20183665257261474,
+      "C6": 6.392909290248719
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-9.0-0.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.369743614556701,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.743999035254945,
+      "C2": -0.6153383993357846,
+      "C3": -0.7938403075743934,
+      "C4": 0.1908748333333333,
+      "C5": -0.20183665257261474,
+      "C6": 3.4722537681751513
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-9.0-1.1",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.622768710735357,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7432057850261238,
+      "C2": -0.6154300192195901,
+      "C3": -0.8605991400862337,
+      "C4": 0.1908748333333333,
+      "C5": -0.20216000868277395,
+      "C6": 1.9111665125874069
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-9.0-1.4",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.42921604076524267,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.742412870861832,
+      "C2": -0.6155215805117835,
+      "C3": -0.9087971462886701,
+      "C4": 0.1908748333333333,
+      "C5": -0.20248327784023123,
+      "C6": 0.7479468422083886
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-9.0-1.8",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.9542606415343126,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7416202925485496,
+      "C2": -0.6156130832708206,
+      "C3": -0.8967484953258784,
+      "C4": -0.3094496258792754,
+      "C5": -0.20280646011509562,
+      "C6": -0.4343249185095668
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-9.0-1.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.15979164506537039,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7408280498729387,
+      "C2": -0.6157045275550832,
+      "C3": -0.8917921770453361,
+      "C4": -0.30881156328916726,
+      "C5": -0.2031295555773811,
+      "C6": -0.5701111242495173
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-11.0-0.7",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.14670004210063756,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7408280498729387,
+      "C2": -0.6157045275550832,
+      "C3": -0.4956861538099341,
+      "C4": 0.1908748333333333,
+      "C5": -0.2031295555773811,
+      "C6": 7.989460071389988
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-11.0-0.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.6140678754321585,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7408280498729387,
+      "C2": -0.6157045275550832,
+      "C3": -0.738493169199008,
+      "C4": 0.1908748333333333,
+      "C5": -0.2031295555773811,
+      "C6": 4.438068438248264
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-11.0-1.1",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.474432156044858,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.740036142621846,
+      "C2": -0.6157959134228743,
+      "C3": -0.8230005815171098,
+      "C4": 0.1908748333333333,
+      "C5": -0.2034525642970093,
+      "C6": 2.542750563320053
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-11.0-1.4",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.0000949274120023,
+     "feasible": false,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7396518373570737,
+      "C2": -0.6158402550434425,
+      "C3": -0.883205583538979,
+      "C4": 0.1908748333333333,
+      "C5": -0.20360933548977855,
+      "C6": 1.1547359785965479
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-11.0-1.8",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.5351902939066487,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.738081826237483,
+      "C2": -0.6160213567421853,
+      "C3": -0.8651103919342362,
+      "C4": -0.3065980290252135,
+      "C5": -0.2042499190857825,
+      "C6": -0.292095115488634
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    },
+    {
+     "id": "I-11.0-1.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.309477113118925,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.7365131328344114,
+      "C2": -0.6162022292395053,
+      "C3": -0.8564159376111563,
+      "C4": -0.30533239088769126,
+      "C5": -0.20489016211357614,
+      "C6": -0.4538572586361661
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": []
+    }
+   ]
+  },
+  {
+   "arm": "C",
+   "steps": 70,
+   "design": {
+    "ln": 0.5095199175025462,
+    "D": 0.21057266164975263,
+    "Sf": 0.3251089409137206,
+    "xf": 3.3347125997766605,
+    "lg": 1.9099526410253902,
+    "dt": 0.08105812931980212,
+    "wc": 19.56077072909646,
+    "kg": 4.010818088071076
+   },
+   "judged": 49,
+   "pass": 29,
+   "passRate": 0.5918367346938775,
+   "medianMiss": 0.6447772372891537,
+   "p90Miss": 1.4878651450990867,
+   "budgetSpent": 1495,
+   "reconfigurations": 13,
+   "solverCalls": 3,
+   "wallSeconds": 95.02,
+   "cacheSize": 299,
+   "topology": {
+    "levels": {
+     "design": "L0",
+     "geometry": "L0",
+     "structure": "L2",
+     "mesh": "L2",
+     "aero": "L1",
+     "propulsion": "L1",
+     "gnc": "L1",
+     "trajectory": "L1"
+    },
+    "checks": {
+     "aero": true
+    },
+    "cases": {
+     "C-150": "L2"
+    },
+    "resequenced": false
+   },
+   "patches": [
+    {
+     "step": 7,
+     "condition": "C-150",
+     "constraint": "C6",
+     "production": "escalate-local",
+     "unit": "aero",
+     "label": "SU2 solve for this case",
+     "cost": 406,
+     "missBefore": 1.3057733027013352,
+     "missAfter": 0.9958443602221454,
+     "okAfter": true,
+     "solverCalls": 1,
+     "sources": {
+      "design": "",
+      "geometry": "",
+      "mesh": "",
+      "propulsion": "",
+      "structure": "equivalent beam",
+      "aero": "SU2 solver solve",
+      "gnc": "",
+      "trajectory": ""
+     }
+    },
+    {
+     "step": 25,
+     "condition": "I-3.0-0.9",
+     "constraint": "C4",
+     "production": "insert-check",
+     "unit": "aero",
+     "label": "validity check before the aerodynamic unit",
+     "cost": 18,
+     "missBefore": 0.43281747188180986,
+     "missAfter": 0.6118594207013547,
+     "okAfter": true,
+     "solverCalls": 0,
+     "sources": {
+      "design": "",
+      "geometry": "",
+      "mesh": "",
+      "propulsion": "",
+      "structure": "equivalent beam",
+      "aero": "coefficient table",
+      "gnc": "",
+      "trajectory": ""
+     }
+    },
+    {
+     "step": 27,
+     "condition": "I-3.0-1.4",
+     "constraint": "C4",
+     "production": "insert-check",
+     "unit": "aero",
+     "label": "validity check before the aerodynamic unit",
+     "cost": 18,
+     "missBefore": 1.3618400989096473,
+     "missAfter": 1.400571175984583,
+     "okAfter": true,
+     "solverCalls": 0,
+     "sources": {
+      "design": "",
+      "geometry": "",
+      "mesh": "",
+      "propulsion": "",
+      "structure": "equivalent beam",
+      "aero": "coefficient table",
+      "gnc": "",
+      "trajectory": ""
+     }
+    },
+    {
+     "step": 31,
+     "condition": "I-5.0-0.9",
+     "constraint": "C4",
+     "production": "insert-check",
+     "unit": "aero",
+     "label": "validity check before the aerodynamic unit",
+     "cost": 18,
+     "missBefore": 1.341626637052972,
+     "missAfter": 0.025376979470022994,
+     "okAfter": true,
+     "solverCalls": 0,
+     "sources": {
+      "design": "",
+      "geometry": "",
+      "mesh": "",
+      "propulsion": "",
+      "structure": "equivalent beam",
+      "aero": "coefficient table",
+      "gnc": "",
+      "trajectory": ""
+     }
+    },
+    {
+     "step": 33,
+     "condition": "I-5.0-1.4",
+     "constraint": "C4",
+     "production": "insert-check",
+     "unit": "aero",
+     "label": "validity check before the aerodynamic unit",
+     "cost": 18,
+     "missBefore": 0.5625129503209079,
+     "missAfter": 0.4645590279461818,
+     "okAfter": true,
+     "solverCalls": 0,
+     "sources": {
+      "design": "",
+      "geometry": "",
+      "mesh": "",
+      "propulsion": "",
+      "structure": "equivalent beam",
+      "aero": "coefficient table",
+      "gnc": "",
+      "trajectory": ""
+     }
+    },
+    {
+     "step": 37,
+     "condition": "I-6.5-0.9",
+     "constraint": "C4",
+     "production": "insert-check",
+     "unit": "aero",
+     "label": "validity check before the aerodynamic unit",
+     "cost": 18,
+     "missBefore": 0.25618970262911056,
+     "missAfter": 1.0370423462268135,
+     "okAfter": true,
+     "solverCalls": 0,
+     "sources": {
+      "design": "",
+      "geometry": "",
+      "mesh": "",
+      "propulsion": "",
+      "structure": "equivalent beam",
+      "aero": "coefficient table",
+      "gnc": "",
+      "trajectory": ""
+     }
+    },
+    {
+     "step": 39,
+     "condition": "I-6.5-1.4",
+     "constraint": "C4",
+     "production": "insert-check",
+     "unit": "aero",
+     "label": "validity check before the aerodynamic unit",
+     "cost": 18,
+     "missBefore": 0.2872278168980891,
+     "missAfter": 0.8587105479590299,
+     "okAfter": true,
+     "solverCalls": 0,
+     "sources": {
+      "design": "",
+      "geometry": "",
+      "mesh": "",
+      "propulsion": "",
+      "structure": "equivalent beam",
+      "aero": "coefficient table",
+      "gnc": "",
+      "trajectory": ""
+     }
+    },
+    {
+     "step": 43,
+     "condition": "I-9.0-0.9",
+     "constraint": "C4",
+     "production": "insert-check",
+     "unit": "aero",
+     "label": "validity check before the aerodynamic unit",
+     "cost": 18,
+     "missBefore": 0.5134065083445667,
+     "missAfter": 1.2312075757040408,
+     "okAfter": true,
+     "solverCalls": 0,
+     "sources": {
+      "design": "",
+      "geometry": "",
+      "mesh": "",
+      "propulsion": "",
+      "structure": "equivalent beam",
+      "aero": "coefficient table",
+      "gnc": "",
+      "trajectory": ""
+     }
+    },
+    {
+     "step": 45,
+     "condition": "I-9.0-1.4",
+     "constraint": "C4",
+     "production": "insert-check",
+     "unit": "aero",
+     "label": "validity check before the aerodynamic unit",
+     "cost": 18,
+     "missBefore": 0.935991276572192,
+     "missAfter": 0.28501918475181315,
+     "okAfter": true,
+     "solverCalls": 0,
+     "sources": {
+      "design": "",
+      "geometry": "",
+      "mesh": "",
+      "propulsion": "",
+      "structure": "equivalent beam",
+      "aero": "coefficient table",
+      "gnc": "",
+      "trajectory": ""
+     }
+    },
+    {
+     "step": 49,
+     "condition": "I-11.0-0.9",
+     "constraint": "C4",
+     "production": "insert-check",
+     "unit": "aero",
+     "label": "validity check before the aerodynamic unit",
+     "cost": 18,
+     "missBefore": 0.26477690369872947,
+     "missAfter": 0.2647452184572319,
+     "okAfter": true,
+     "solverCalls": 0,
+     "sources": {
+      "design": "",
+      "geometry": "",
+      "mesh": "",
+      "propulsion": "",
+      "structure": "equivalent beam",
+      "aero": "coefficient table",
+      "gnc": "",
+      "trajectory": ""
+     }
+    },
+    {
+     "step": 51,
+     "condition": "I-11.0-1.4",
+     "constraint": "C4",
+     "production": "insert-check",
+     "unit": "aero",
+     "label": "validity check before the aerodynamic unit",
+     "cost": 18,
+     "missBefore": 0.0977501990905311,
+     "missAfter": 0.62783849078505,
+     "okAfter": true,
+     "solverCalls": 0,
+     "sources": {
+      "design": "",
+      "geometry": "",
+      "mesh": "",
+      "propulsion": "",
+      "structure": "equivalent beam",
+      "aero": "coefficient table",
+      "gnc": "",
+      "trajectory": ""
+     }
+    },
+    {
+     "step": 53,
+     "condition": "I-11.0-1.9",
+     "constraint": "C6",
+     "production": "replace-model",
+     "unit": "structure",
+     "label": "MATLAB structural solve",
+     "cost": 406,
+     "missBefore": 0.10366985383871573,
+     "missAfter": 0.18132836770031874,
+     "okAfter": true,
+     "solverCalls": 1,
+     "sources": {
+      "design": "",
+      "geometry": "",
+      "mesh": "",
+      "propulsion": "",
+      "structure": "MATLAB beam solve",
+      "aero": "coefficient table",
+      "gnc": "",
+      "trajectory": ""
+     }
+    },
+    {
+     "step": 60,
+     "condition": "C-150",
+     "constraint": "C4",
+     "production": "insert-check",
+     "unit": "aero",
+     "label": "validity check before the aerodynamic unit",
+     "cost": 18,
+     "missBefore": 0.21423112923436724,
+     "missAfter": 1.1859241772354623,
+     "okAfter": true,
+     "solverCalls": 1,
+     "sources": {
+      "design": "",
+      "geometry": "",
+      "mesh": "",
+      "propulsion": "",
+      "structure": "MATLAB beam solve",
+      "aero": "SU2 solver solve",
+      "gnc": "",
+      "trajectory": ""
+     }
+    }
+   ],
+   "log": [
+    {
+     "step": 1,
+     "condition": "A-08km",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.6759333001949693,
+     "violation": 0,
+     "cost": 54,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 2,
+     "condition": "A-15km",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.21754015383135292,
+     "violation": 0,
+     "cost": 57,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 3,
+     "condition": "A-22km",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.1964007396436161,
+     "violation": 0,
+     "cost": 60,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 4,
+     "condition": "B-03km",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.0034965356224987,
+     "violation": 0,
+     "cost": 63,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 5,
+     "condition": "B-065km",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.21754015383135292,
+     "violation": 0,
+     "cost": 66,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 6,
+     "condition": "B-11km",
+     "action": "escalate",
+     "pd": 0.7372994516389177,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.3057733027013352,
+     "violation": 0,
+     "cost": 69,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 0
+    },
+    {
+     "step": 7,
+     "condition": "C-150",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.9958443602221454,
+     "violation": 0,
+     "cost": 876,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 8,
+     "condition": "C-300",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.21754015383135292,
+     "violation": 0,
+     "cost": 879,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 9,
+     "condition": "C-420",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.6114358381777689,
+     "violation": 0,
+     "cost": 882,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 10,
+     "condition": "D-180",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.18283235398009,
+     "violation": 0,
+     "cost": 885,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 11,
+     "condition": "D-210",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.4457185257384875,
+     "violation": 0,
+     "cost": 888,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 12,
+     "condition": "D-240",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 250.9711091465506,
+     "violation": 0,
+     "cost": 891,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 13,
+     "condition": "E-15g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.3823661695654847,
+     "violation": 0,
+     "cost": 894,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 14,
+     "condition": "E-30g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.6480537832723041,
+     "violation": 0,
+     "cost": 897,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 15,
+     "condition": "E-50g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1380.785932208353,
+     "violation": 0,
+     "cost": 900,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 16,
+     "condition": "F-20g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.2517257993348061,
+     "violation": 0,
+     "cost": 903,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 17,
+     "condition": "F-25g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.7298439404459077,
+     "violation": 0,
+     "cost": 906,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 18,
+     "condition": "F-306g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.2938639469919848,
+     "violation": 0,
+     "cost": 909,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 19,
+     "condition": "G-120",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 10.648825478457441,
+     "violation": 0,
+     "cost": 912,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 20,
+     "condition": "G-160",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 7.879028539005697,
+     "violation": 0,
+     "cost": 915,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 21,
+     "condition": "G-200",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.4786607359737034,
+     "violation": 0,
+     "cost": 918,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 22,
+     "condition": "H-06g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.2633837922521886,
+     "violation": 0,
+     "cost": 921,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 23,
+     "condition": "H-10g",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.3240023856247948,
+     "violation": 0,
+     "cost": 924,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 24,
+     "condition": "I-3.0-0.7",
+     "action": "escalate",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.43281747188180986,
+     "violation": 7.964788233201898,
+     "cost": 927,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 25,
+     "condition": "I-3.0-0.9",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.6118594207013547,
+     "violation": 1.7480381762699873,
+     "cost": 933,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 26,
+     "condition": "I-3.0-1.1",
+     "action": "escalate",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.3618400989096473,
+     "violation": 0.3336919270886208,
+     "cost": 936,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 27,
+     "condition": "I-3.0-1.4",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.400571175984583,
+     "violation": 0.03643320200002777,
+     "cost": 942,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 28,
+     "condition": "I-3.0-1.8",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.15956923653767674,
+     "violation": 0,
+     "cost": 945,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 29,
+     "condition": "I-3.0-1.9",
+     "action": "continue",
+     "pd": 0.30000000000000004,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.21017208280985175,
+     "violation": 0,
+     "cost": 948,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 30,
+     "condition": "I-5.0-0.7",
+     "action": "escalate",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.341626637052972,
+     "violation": 14.545885572726245,
+     "cost": 951,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 31,
+     "condition": "I-5.0-0.9",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.025376979470022994,
+     "violation": 3.6815743813375126,
+     "cost": 957,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 32,
+     "condition": "I-5.0-1.1",
+     "action": "escalate",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.5625129503209079,
+     "violation": 0.9341855035527061,
+     "cost": 960,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 33,
+     "condition": "I-5.0-1.4",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.4645590279461818,
+     "violation": 0.07061896702893161,
+     "cost": 966,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 34,
+     "condition": "I-5.0-1.8",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.2914067782534826,
+     "violation": 0,
+     "cost": 969,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 35,
+     "condition": "I-5.0-1.9",
+     "action": "continue",
+     "pd": 0.30000000000000004,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.2625508161172316,
+     "violation": 0,
+     "cost": 972,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 36,
+     "condition": "I-6.5-0.7",
+     "action": "escalate",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.25618970262911056,
+     "violation": 22.414361212135287,
+     "cost": 975,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 37,
+     "condition": "I-6.5-0.9",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.0370423462268135,
+     "violation": 6.120636594058644,
+     "cost": 981,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 38,
+     "condition": "I-6.5-1.1",
+     "action": "escalate",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.2872278168980891,
+     "violation": 1.7804926982092268,
+     "cost": 984,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 39,
+     "condition": "I-6.5-1.4",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.8587105479590299,
+     "violation": 0.2062382833397462,
+     "cost": 990,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 40,
+     "condition": "I-6.5-1.8",
+     "action": "continue",
+     "pd": 0.43440714118941626,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.5872092071200479,
+     "violation": 0,
+     "cost": 993,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 41,
+     "condition": "I-6.5-1.9",
+     "action": "continue",
+     "pd": 0.30000000000000004,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.1712900321627775,
+     "violation": 0,
+     "cost": 996,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 42,
+     "condition": "I-9.0-0.7",
+     "action": "escalate",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.5134065083445667,
+     "violation": 48.6849530255993,
+     "cost": 999,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 43,
+     "condition": "I-9.0-0.9",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.2312075757040408,
+     "violation": 14.661638102361671,
+     "cost": 1005,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 44,
+     "condition": "I-9.0-1.1",
+     "action": "escalate",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.935991276572192,
+     "violation": 5.00703363364994,
+     "cost": 1008,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 45,
+     "condition": "I-9.0-1.4",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.28501918475181315,
+     "violation": 0.9682793536558845,
+     "cost": 1014,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 46,
+     "condition": "I-9.0-1.8",
+     "action": "continue",
+     "pd": 0.4903570063937638,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.152791842685171,
+     "violation": 0,
+     "cost": 1017,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 47,
+     "condition": "I-9.0-1.9",
+     "action": "continue",
+     "pd": 0.3775611021378223,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 1.3729866403051338,
+     "violation": 0,
+     "cost": 1020,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 48,
+     "condition": "I-11.0-0.7",
+     "action": "escalate",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.26477690369872947,
+     "violation": 90.79958930691076,
+     "cost": 1023,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 49,
+     "condition": "I-11.0-0.9",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.2647452184572319,
+     "violation": 28.85365010459107,
+     "cost": 1029,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 50,
+     "condition": "I-11.0-1.1",
+     "action": "escalate",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.0977501990905311,
+     "violation": 10.683522742360063,
+     "cost": 1032,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 51,
+     "condition": "I-11.0-1.4",
+     "action": "continue",
+     "pd": 1,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.62783849078505,
+     "violation": 2.5790295808259183,
+     "cost": 1038,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 52,
+     "condition": "I-11.0-1.8",
+     "action": "escalate",
+     "pd": 0.647352920105186,
+     "pz": 0.15,
+     "J": 104.60492560000002,
+     "miss": 0.10366985383871573,
+     "violation": 0,
+     "cost": 1041,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L1",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 53,
+     "condition": "I-11.0-1.9",
+     "action": "continue",
+     "pd": 0.5048562432548985,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 0.18132836770031874,
+     "violation": 0,
+     "cost": 1847,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 54,
+     "condition": "A-08km",
+     "action": "continue",
+     "pd": 0.4792271776230422,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 1.2631844495776494,
+     "violation": 0,
+     "cost": 1850,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 55,
+     "condition": "A-15km",
+     "action": "continue",
+     "pd": 0.4792271776230422,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 1.4835103292446887,
+     "violation": 0,
+     "cost": 1853,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 56,
+     "condition": "A-22km",
+     "action": "continue",
+     "pd": 0.4792271776230422,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 0.6447772372891537,
+     "violation": 0,
+     "cost": 1856,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 57,
+     "condition": "B-03km",
+     "action": "continue",
+     "pd": 0.4792271776230422,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 0.6581718031297049,
+     "violation": 0,
+     "cost": 1859,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 58,
+     "condition": "B-065km",
+     "action": "continue",
+     "pd": 0.4792271776230422,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 1.4835103292446887,
+     "violation": 0,
+     "cost": 1862,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 59,
+     "condition": "B-11km",
+     "action": "escalate",
+     "pd": 0.6463802276204745,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 0.21423112923436724,
+     "violation": 0,
+     "cost": 1865,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 60,
+     "condition": "C-150",
+     "action": "continue",
+     "pd": 0.4792271776230422,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 1.1859241772354623,
+     "violation": 0,
+     "cost": 2672,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 61,
+     "condition": "C-300",
+     "action": "continue",
+     "pd": 0.4792271776230422,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 1.4835103292446887,
+     "violation": 0,
+     "cost": 2675,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 62,
+     "condition": "C-420",
+     "action": "continue",
+     "pd": 0.4792271776230422,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 0.5569533187672865,
+     "violation": 0,
+     "cost": 2678,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 63,
+     "condition": "D-180",
+     "action": "continue",
+     "pd": 0.4792271776230422,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 1.1930843822509631,
+     "violation": 0,
+     "cost": 2681,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 64,
+     "condition": "D-210",
+     "action": "continue",
+     "pd": 0.4792271776230422,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 1.2764451274190656,
+     "violation": 0,
+     "cost": 2684,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 65,
+     "condition": "D-240",
+     "action": "continue",
+     "pd": 0.4792271776230422,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 922.2582524847762,
+     "violation": 0,
+     "cost": 2687,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 66,
+     "condition": "E-15g",
+     "action": "continue",
+     "pd": 0.4792271776230422,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 0.041320080686730314,
+     "violation": 0,
+     "cost": 2690,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 67,
+     "condition": "E-30g",
+     "action": "continue",
+     "pd": 0.4792271776230422,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 1.499494093003115,
+     "violation": 0,
+     "cost": 2693,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 68,
+     "condition": "E-50g",
+     "action": "continue",
+     "pd": 0.4792271776230422,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 1616.0017575677653,
+     "violation": 0,
+     "cost": 2696,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 69,
+     "condition": "F-20g",
+     "action": "continue",
+     "pd": 0.4792271776230422,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 0.40269089974403155,
+     "violation": 0,
+     "cost": 2699,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    },
+    {
+     "step": 70,
+     "condition": "F-25g",
+     "action": "continue",
+     "pd": 0.4792271776230422,
+     "pz": 0.15,
+     "J": 113.144391250213,
+     "miss": 0.884684254706879,
+     "violation": 0,
+     "cost": 2702,
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": 1
+    }
+   ],
+   "rows": [
+    {
+     "id": "A-08km",
+     "group": "A",
+     "excluded": false,
+     "miss": 1.2631844495776494,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "A-15km",
+     "group": "A",
+     "excluded": false,
+     "miss": 1.4835103292446887,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "A-22km",
+     "group": "A",
+     "excluded": false,
+     "miss": 0.6447772372891537,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "B-03km",
+     "group": "B",
+     "excluded": false,
+     "miss": 0.6581718031297049,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9505841601708432,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.7217855731227067
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "B-065km",
+     "group": "B",
+     "excluded": false,
+     "miss": 1.4835103292446887,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "B-11km",
+     "group": "B",
+     "excluded": false,
+     "miss": 0.21423112923436724,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.8469218046174386,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.138159696506034
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "C-150",
+     "group": "C",
+     "excluded": false,
+     "miss": 1.1859241772354623,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "C-300",
+     "group": "C",
+     "excluded": false,
+     "miss": 1.4835103292446887,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "C-420",
+     "group": "C",
+     "excluded": false,
+     "miss": 0.5569533187672865,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "D-180",
+     "group": "D",
+     "excluded": false,
+     "miss": 1.1930843822509631,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "D-210",
+     "group": "D",
+     "excluded": false,
+     "miss": 1.2764451274190656,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "D-240",
+     "group": "D",
+     "excluded": false,
+     "miss": 922.2582524847762,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "E-15g",
+     "group": "E",
+     "excluded": false,
+     "miss": 0.041320080686730314,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "E-30g",
+     "group": "E",
+     "excluded": false,
+     "miss": 1.499494093003115,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "E-50g",
+     "group": "E",
+     "excluded": true,
+     "miss": 1616.0017575677653,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "F-20g",
+     "group": "F",
+     "excluded": true,
+     "miss": 0.40269089974403155,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "F-25g",
+     "group": "F",
+     "excluded": true,
+     "miss": 0.884684254706879,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "F-306g",
+     "group": "F",
+     "excluded": true,
+     "miss": 1.393422233879186,
+     "feasible": true,
+     "ok": true,
+     "cost": 3,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "G-120",
+     "group": "G",
+     "excluded": false,
+     "miss": 9.21876947012861,
+     "feasible": true,
+     "ok": true,
+     "cost": 3,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "G-160",
+     "group": "G",
+     "excluded": false,
+     "miss": 5.155810847083204,
+     "feasible": true,
+     "ok": true,
+     "cost": 3,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "G-200",
+     "group": "G",
+     "excluded": false,
+     "miss": 1.0303006355922193,
+     "feasible": true,
+     "ok": true,
+     "cost": 3,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "H-06g",
+     "group": "H",
+     "excluded": false,
+     "miss": 0.3826936335306022,
+     "feasible": true,
+     "ok": true,
+     "cost": 3,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "H-10g",
+     "group": "H",
+     "excluded": false,
+     "miss": 0.34290133503618203,
+     "feasible": true,
+     "ok": true,
+     "cost": 3,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-3.0-0.7",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.8636341943406849,
+     "feasible": false,
+     "ok": true,
+     "cost": 3,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.8192794045022425,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 2.345200745710319
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-3.0-0.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.12543838770742882,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9062270001276331,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 1.0236399572815507
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-3.0-1.1",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.5376423829343682,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9354732739543888,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 0.3546680705769063
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-3.0-1.4",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.0046608675506583,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9570491884437944,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": -0.16369981357242025
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-3.0-1.8",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.1182994005783407,
+     "feasible": true,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9505841601708432,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.7217855731227067
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-3.0-1.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.40891070469377017,
+     "feasible": true,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9474400322083358,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.7827002058994667
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-5.0-0.7",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.16037597781100876,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.7654557386086138,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 3.3414954225196603
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-5.0-0.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.1260049009244253,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.8782987686990454,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 1.6263367370797939
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-5.0-1.1",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.3778159237124539,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9162554037701807,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 0.7581262454831681
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-5.0-1.4",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.07118510513080421,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9442572311978916,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 0.08537385562991506
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-5.0-1.8",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.1458793518202313,
+     "feasible": true,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9358667360416681,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.6389255077395299
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-5.0-1.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.2006206109912538,
+     "feasible": true,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9317861985209988,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.717982227939027
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-6.5-0.7",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.17201444577382574,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.7122719069789778,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 4.325946545742071
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-6.5-0.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.1584254102555842,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.8507025369420529,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 2.2218688980414987
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-6.5-1.1",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.63581624342961,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.8972659879586109,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 1.1567882705897632
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-6.5-1.4",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.4608844792042226,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9316173396356163,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 0.3314866364355178
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-6.5-1.8",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.38404924969464493,
+     "feasible": true,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9213242667781494,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5570504497516803
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-6.5-1.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.11569539903632912,
+     "feasible": true,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9163184513625093,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.6540335914774968
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-9.0-0.7",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.296048924451484,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.5878642659836972,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 6.628775021285899
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-9.0-0.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 1.4878651450990867,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.7861494201761408,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 3.61493797583962
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-9.0-1.1",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.08935043801974799,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.8528459386201677,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 2.089338644983547
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-9.0-1.4",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.6282713976054544,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.9020501000533039,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 0.9071937553214748
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-9.0-1.8",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.31883396744085407,
+     "feasible": true,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.887306516648379,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.3655282801653833
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-9.0-1.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.8687444136579124,
+     "feasible": true,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.8801362907972515,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.5044449145569243
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-11.0-0.7",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.10550746995421592,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.4401717602513392,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 9.362614398867189
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-11.0-0.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.5651600975041344,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.7095141629546593,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 5.268742043759164
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-11.0-1.1",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.022730459969962456,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.8001119719677616,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 3.1964306243346474
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-11.0-1.4",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.3085631577035423,
+     "feasible": false,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.8669488822618152,
+      "C4": 0.21141468728006604,
+      "C5": -0.20162161752591157,
+      "C6": 1.5906535997167972
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-11.0-1.8",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.18170614838247715,
+     "feasible": true,
+     "ok": true,
+     "cost": 2,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.8469218046174386,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.138159696506034
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    },
+    {
+     "id": "I-11.0-1.9",
+     "group": "I",
+     "excluded": false,
+     "miss": 0.18132836770031874,
+     "feasible": true,
+     "ok": true,
+     "cost": 0,
+     "solverCalls": 0,
+     "prom": [
+      "structure",
+      "mesh"
+     ],
+     "g": {
+      "C1": -2.8457146004854112,
+      "C2": -0.6183755283656838,
+      "C3": -0.8371820645620948,
+      "C4": -0.31913354994090026,
+      "C5": -0.20162161752591157,
+      "C6": -0.326858342326802
+     },
+     "levels": {
+      "design": "L0",
+      "geometry": "L0",
+      "structure": "L2",
+      "mesh": "L2",
+      "aero": "L1",
+      "propulsion": "L1",
+      "gnc": "L1",
+      "trajectory": "L1"
+     },
+     "cases": [
+      "C-150"
+     ]
+    }
+   ]
+  }
+ ]
+}

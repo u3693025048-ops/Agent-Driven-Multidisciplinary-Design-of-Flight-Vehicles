@@ -1,0 +1,12 @@
+- insert:
+    - id: missile-mdo
+      name: '@local/missile-mdo'
+      config:
+        arm: C
+        budget: 8000
+        thetaE: 0.6
+        thetaP: 0.45
+        patchBudget: 6
+        hysteresis: 2
+        template: L
+        auditPath: mdo-audit.jsonl

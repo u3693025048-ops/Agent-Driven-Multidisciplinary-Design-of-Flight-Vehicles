@@ -1,0 +1,70 @@
+{
+ "static": {
+  "alt": 6.5,
+  "mach": 1.1,
+  "miss": 7.166330355541569,
+  "pitchFin": 0.25836104696089934,
+  "yawFin": 0.0,
+  "pitchRate": 1.5237354963951928,
+  "yawRate": 0.0,
+  "leftEnvelope": false
+ },
+ "headon": {
+  "alt": 6.5,
+  "mach": 1.1,
+  "miss": 13.273180753213941,
+  "pitchFin": 0.26005371238283653,
+  "yawFin": 0.0,
+  "pitchRate": 1.4570453797297873,
+  "yawRate": 0.0,
+  "leftEnvelope": false
+ },
+ "cross06": {
+  "alt": 6.5,
+  "mach": 1.1,
+  "miss": 2650.981169176529,
+  "pitchFin": 0.2600546707480056,
+  "yawFin": 0.2600546707480056,
+  "pitchRate": 0.6736230530275542,
+  "yawRate": 28.446476590477815,
+  "leftEnvelope": false
+ },
+ "cross09": {
+  "alt": 6.5,
+  "mach": 1.1,
+  "miss": 3473.294655440979,
+  "pitchFin": 0.2600546707480056,
+  "yawFin": 0.2600546707480056,
+  "pitchRate": 0.5861519786606519,
+  "yawRate": 28.141574163490787,
+  "leftEnvelope": false
+ },
+ "lowq": {
+  "alt": 9.0,
+  "mach": 0.7,
+  "miss": 56.13511283717865,
+  "pitchFin": 0.26005325321766704,
+  "yawFin": 0.0,
+  "pitchRate": 2.0164938426336168,
+  "yawRate": 0.0,
+  "leftEnvelope": false
+ },
+ "highq": {
+  "alt": 6.5,
+  "mach": 1.4,
+  "miss": 22.922660419665597,
+  "pitchFin": 0.26004895957194873,
+  "yawFin": 0.0,
+  "pitchRate": 1.3255169635867956,
+  "yawRate": 0.0,
+  "leftEnvelope": false
+ },
+ "matrix": {
+  "cases": 28,
+  "inside": 28,
+  "under10": 5,
+  "best": 2.011916825689011,
+  "worst": 3473.294655440979,
+  "median": 46.11142356270834
+ }
+}

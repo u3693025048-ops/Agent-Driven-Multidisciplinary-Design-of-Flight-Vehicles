@@ -1,0 +1,222 @@
+{
+ "source": "missile_architecture.gaphor",
+ "gaphor": "3.3.2",
+ "requirements": [
+  {
+   "id": "REQ-000",
+   "name": "REQ-000 Missile coupling requirements",
+   "text": "The missile shall satisfy the six coupling requirements below.\nSource: key coupling factors (items 1-6).",
+   "derived": []
+  },
+  {
+   "id": "REQ-101",
+   "name": "REQ-101 1st bending frequency vs control bandwidth",
+   "text": "f1 >= 4 * wc, and phase lag at wc < 15 deg.  [structure-control #1]",
+   "derived": [
+    "REQ-000"
+   ]
+  },
+  {
+   "id": "REQ-102",
+   "name": "REQ-102 Servo backlash and dead zone",
+   "text": "Equivalent dead zone < 0.3 deg; margin drop < 3 dB; no limit cycle.\n[structure-control #2]",
+   "derived": [
+    "REQ-000"
+   ]
+  },
+  {
+   "id": "REQ-103",
+   "name": "REQ-103 CG, inertia and trim authority",
+   "text": "Trim deflection < 70 % of available deflection.\n[structure-control #3]",
+   "derived": [
+    "REQ-000"
+   ]
+  },
+  {
+   "id": "REQ-104",
+   "name": "REQ-104 Static stability margin",
+   "text": "Static margin 3-8 % of reference length; gain margin >= 6 dB.\n[aero-control #4]",
+   "derived": [
+    "REQ-000"
+   ]
+  },
+  {
+   "id": "REQ-105",
+   "name": "REQ-105 Guidance / control time-scale separation",
+   "text": "wg / wc >= 3-5; bounded handover transient.  [control-guidance #5]",
+   "derived": [
+    "REQ-000"
+   ]
+  },
+  {
+   "id": "REQ-106",
+   "name": "REQ-106 Thrust misalignment disturbance",
+   "text": "Attitude deviation < 0.5 deg for e and eps.  [thrust-control #6]",
+   "derived": [
+    "REQ-000"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "04e26e47-f14d-11f1-a404-98bd80e229c5",
+   "name": "Sparrow Missile System",
+   "properties": []
+  },
+  {
+   "id": "04f233b7-f14d-11f1-835b-98bd80e229c5",
+   "name": "Airframe Structure",
+   "properties": []
+  },
+  {
+   "id": "04f5bbf3-f14d-11f1-92a9-98bd80e229c5",
+   "name": "Servo Actuation",
+   "properties": []
+  },
+  {
+   "id": "04f86160-f14d-11f1-b2ed-98bd80e229c5",
+   "name": "Flight Control",
+   "properties": []
+  },
+  {
+   "id": "04fbd125-f14d-11f1-8de0-98bd80e229c5",
+   "name": "Guidance",
+   "properties": []
+  },
+  {
+   "id": "04ffaa73-f14d-11f1-8998-98bd80e229c5",
+   "name": "Propulsion",
+   "properties": []
+  },
+  {
+   "id": "0503333e-f14d-11f1-97a7-98bd80e229c5",
+   "name": "Aerodynamics",
+   "properties": []
+  }
+ ],
+ "constraints": [
+  {
+   "id": "05178ed8-f14d-11f1-bb4d-98bd80e229c5",
+   "name": "Ct-FrequencyBandwidth\n{f1 >= 4*wc ; lag(wc) < 15deg}\nparams: f1:Hz, wc:rad/s, lag:deg",
+   "constraints": null
+  },
+  {
+   "id": "051abbde-f14d-11f1-ba9e-98bd80e229c5",
+   "name": "Ct-BacklashMargin\n{deadzone < 0.3deg ; dGM < 3dB}\nparams: backlash:deg, N(A):-, dGM:dB",
+   "constraints": null
+  },
+  {
+   "id": "0521e14d-f14d-11f1-a30c-98bd80e229c5",
+   "name": "Ct-TrimAuthority\n{delta_trim < 0.7*delta_max}\nparams: m:kg, x_cg:m, Iz:kgm2, delta_max:deg",
+   "constraints": null
+  },
+  {
+   "id": "05253462-f14d-11f1-ad35-98bd80e229c5",
+   "name": "Ct-StaticMargin\n{3% <= SM <= 8% ; GM >= 6dB}\nparams: x_cp:m, x_cg:m, C_Na:1/rad, C_ma:1/rad",
+   "constraints": null
+  },
+  {
+   "id": "052924ca-f14d-11f1-851b-98bd80e229c5",
+   "name": "Ct-TimeScale\n{wg/wc >= 3}\nparams: wg:rad/s, wc:rad/s",
+   "constraints": null
+  },
+  {
+   "id": "052d0cea-f14d-11f1-ae99-98bd80e229c5",
+   "name": "Ct-ThrustOffset\n{theta_err(e,eps,T) < 0.5deg}\nparams: e:mm, eps:deg, T:N",
+   "constraints": null
+  }
+ ],
+ "counts": {
+  "requirements": 7,
+  "blocks": 7,
+  "constraintBlocks": 6
+ },
+ "verification": {
+  "source": "chain artefacts (e1 baseline evaluation, e10 campaign)",
+  "requirements": [
+   {
+    "requirement": "REQ-000",
+    "name": "coupling requirements",
+    "constraint": null,
+    "bound": "",
+    "measured": null,
+    "status": null
+   },
+   {
+    "requirement": "REQ-101",
+    "name": "bending frequency vs control bandwidth",
+    "constraint": "C1",
+    "bound": "f1 >= 4*wc",
+    "measured": 46.629741554153654,
+    "status": "pass"
+   },
+   {
+    "requirement": "REQ-102",
+    "name": "backlash and dead zone",
+    "constraint": "C2",
+    "bound": "deadzone <= 0.3 deg; dGM < 3 dB",
+    "measured": 1.1555479310606414,
+    "status": "pass"
+   },
+   {
+    "requirement": "REQ-103",
+    "name": "inertia and trim authority",
+    "constraint": "C3",
+    "bound": "delta_trim < 0.7*delta_max",
+    "measured": 0.8680897518313679,
+    "status": "pass"
+   },
+   {
+    "requirement": "REQ-104",
+    "name": "stability margin",
+    "constraint": "C4",
+    "bound": "3% <= SM <= 8%; GM >= 6 dB",
+    "measured": 4.413982147026459,
+    "status": "pass"
+   },
+   {
+    "requirement": "REQ-105",
+    "name": "/ control time-scale separation",
+    "constraint": "C5",
+    "bound": "wg/wc >= 3",
+    "measured": 3.6000000000000005,
+    "status": "pass"
+   },
+   {
+    "requirement": "REQ-106",
+    "name": "misalignment disturbance",
+    "constraint": "C6",
+    "bound": "theta_err(eps_T) < 0.5 deg",
+    "measured": 0.2526272049688596,
+    "status": "pass"
+   }
+  ],
+  "campaign": {
+   "A": {
+    "steps": 70,
+    "passRate": 0.5918367346938775,
+    "medianMiss": 0.7023173942730658,
+    "budget": 210,
+    "reconfigurations": 0,
+    "solverCalls": 0
+   },
+   "C": {
+    "steps": 70,
+    "passRate": 0.5918367346938775,
+    "medianMiss": 0.6447772372891537,
+    "budget": 1495,
+    "reconfigurations": 13,
+    "solverCalls": 3
+   }
+  },
+  "guidanceMonteCarlo": {
+   "conditions": 26,
+   "samplesPerCondition": 6,
+   "medianCep": null,
+   "p90Cep": null,
+   "maxCep": null,
+   "withinSpec": 26,
+   "spec": 5.0
+  }
+ }
+}

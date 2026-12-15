@@ -1,0 +1,15 @@
+# Python dependencies for the SCI2 paper experiment package.
+# Install with:  python -m pip install -r requirements.txt
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+scipy>=1.13
+fmpy>=0.3.24
+
+# Optional: only for code/openmdao_opt_study (Figure 13 benchmark rerun)
+# openmdao>=3.36
+
+# Optional: only for the manuscript build scripts
+# python-docx>=1.2
+# reportlab>=4
+# pypdf>=4

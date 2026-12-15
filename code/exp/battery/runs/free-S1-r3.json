@@ -1,0 +1,95 @@
+{
+ "run": "free-S1-r3",
+ "arm": "free",
+ "scenario": "S1",
+ "rep": 3,
+ "success": false,
+ "stats": {
+  "proposals": 5,
+  "refusals": 0,
+  "executions": 5,
+  "inspections": 1,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 37059,
+  "completion": 901
+ },
+ "wall_s": 332.7,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1625.89
+   }
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 772.0
+   }
+  },
+  {
+   "step": 3,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 2749.71
+   }
+  },
+  {
+   "step": 4,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 15,
+    "under10": 0,
+    "best": 630.73
+   }
+  },
+  {
+   "step": 5,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 2749.71
+   }
+  },
+  {
+   "step": 6,
+   "action": "stop",
+   "reason": "One patch remains and the only violated constraint is C6 (g=3.286), but the propulsion misalignment experiment (eps_z=0."
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 17,
+   "under10": 0,
+   "best": 2749.71
+  },
+  "feasible": false
+ }
+}

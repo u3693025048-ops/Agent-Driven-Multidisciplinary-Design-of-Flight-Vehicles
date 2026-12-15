@@ -1,0 +1,41 @@
+{
+ "run": "library-S3-r2",
+ "arm": "library",
+ "scenario": "S3",
+ "rep": 2,
+ "success": true,
+ "stats": {
+  "proposals": 1,
+  "refusals": 0,
+  "executions": 1,
+  "inspections": 0,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 4124,
+  "completion": 109
+ },
+ "wall_s": 113.5,
+ "steps": [
+  {
+   "step": 0,
+   "action": "patch",
+   "constraint": "C6",
+   "success": true,
+   "matrix": {
+    "inside": 28,
+    "under10": 9,
+    "best": 1.0
+   }
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 28,
+   "under10": 9,
+   "best": 1.0
+  },
+  "feasible": true
+ }
+}

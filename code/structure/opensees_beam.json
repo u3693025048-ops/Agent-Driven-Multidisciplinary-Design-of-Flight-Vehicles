@@ -1,0 +1,47 @@
+{
+ "tool": "OpenSeesPy",
+ "length": 3.66,
+ "diameter": 0.203,
+ "skin": 0.002,
+ "area": 0.001263,
+ "inertia": 6.379e-06,
+ "massPerLength": 63.2077,
+ "elements": 60,
+ "eigenvalues": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  22.322,
+  61.496,
+  120.486,
+  161.544,
+  199.054,
+  297.18
+ ],
+ "bendingFrequencies": [
+  22.322,
+  61.496,
+  120.486
+ ],
+ "modes": {
+  "mode1": {
+   "frequency": 22.322
+  },
+  "mode2": {
+   "frequency": 61.496
+  },
+  "mode3": {
+   "frequency": 120.486
+  }
+ },
+ "withChainStiffness": {
+  "effectiveEI": 1945048.9,
+  "bendingFrequencies": [
+   46.59,
+   128.351,
+   251.474
+  ],
+  "chainF1": 46.6297
+ }
+}

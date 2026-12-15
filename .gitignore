@@ -1,0 +1,21 @@
+# --- Python bytecode cache ---
+__pycache__/
+*.py[cod]
+*.pyo
+
+# --- Source backups ---
+*.bak
+*.bak2
+*.bak3
+
+# --- Runtime logs and scratch state ---
+*.log
+*.rev.json
+
+# --- Real local environment (keep env.example.cmd as the template) ---
+env.cmd
+.env
+
+# --- OS / editor ---
+Thumbs.db
+.DS_Store

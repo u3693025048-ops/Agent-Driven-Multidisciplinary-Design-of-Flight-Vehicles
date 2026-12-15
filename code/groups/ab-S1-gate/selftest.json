@@ -1,0 +1,25 @@
+{
+ "scenario": "S1",
+ "decisions": 1,
+ "ledger": [
+  {
+   "decision": 1,
+   "constraint": "C8",
+   "production": "revise-model",
+   "unit": "gnc",
+   "revision": [
+    "autopilot.a_cmd = {0, a_cmd_b[2], -a_cmd_b[3]};",
+    "autopilot.a_meas = {0, a_meas_b[2], a_meas_b[3]};"
+   ],
+   "feasible": "true"
+  }
+ ],
+ "matrix": {
+  "cases": 28,
+  "inside": 28,
+  "under10": 5,
+  "best": 2.011916825689011,
+  "median": 46.11142356270834
+ },
+ "auditRecords": 2
+}

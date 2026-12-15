@@ -1,0 +1,8 @@
+{
+ "group": "ab-M1-gate",
+ "scenario": "M1",
+ "seededHash": "d0f4ea28ca5e6207",
+ "notes": [
+  "M1: channels crossed, servo lag tripled, thrust misaligned 10 mrad"
+ ]
+}

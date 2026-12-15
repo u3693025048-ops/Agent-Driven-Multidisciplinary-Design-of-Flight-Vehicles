@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "导弹多学科设计编排",
+    "description": "九个学科能力插件与一个双状态动态编排控制器，用于制导导弹多学科设计：由设计状态与过程状态共同判定 continued / patch / escalate，决策先落审计再执行，并以工作流图的最小补丁实施重配置。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "generated_at": "2026-12-07T23:21:16",
+  "openmdao": "3.45.2",
+  "python": "3.14.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "seed": 7,
+  "cases": {
+    "paraboloid": {
+      "cn": "抛物面函数（无约束）",
+      "fstar": -27.333333333333332,
+      "start": [
+        1.0,
+        1.0
+      ],
+      "bounds": [
+        [
+          -20.0,
+          20.0
+        ],
+        [
+          -20.0,
+          20.0
+        ]
+      ],
+      "algos": [
+        "SLSQP",
+        "L-BFGS-B",
+        "Nelder-Mead",
+        "COBYLA",
+        "Powell",
+        "GA",
+        "DE"
+      ]
+    },
+    "rosenbrock": {
+      "cn": "Rosenbrock 香蕉谷（无约束）",
+      "fstar": 0.0,
+      "start": [
+        -1.2,
+        1.0
+      ],
+      "bounds": [
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ]
+      ],
+      "algos": [
+        "SLSQP",
+        "L-BFGS-B",
+        "Nelder-Mead",
+        "DE"
+      ]
+    },
+    "disk": {
+      "cn": "圆域约束二次规划",
+      "fstar": 3.3431457505076203,
+      "start": [
+        0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ]
+      ],
+      "algos": [
+        "SLSQP",
+        "COBYLA"
+      ]
+    },
+    "sellar": {
+      "cn": "Sellar 多学科优化（MDO）",
+      "fstar": 3.183393951730385,
+      "start": {
+        "x": 1.0,
+        "z": [
+          5.0,
+          2.0
+        ]
+      },
+      "bounds": null,
+      "algos": [
+        "SLSQP",
+        "COBYLA"
+      ]
+    }
+  },
+  "driver_cfg": {
+    "paraboloid": {
+      "tol": 1e-10,
+      "maxiter": 3000,
+      "ga": {
+        "max_gen": 200,
+        "pop_size": 40,
+        "bits": 20,
+        "gray": true
+      },
+      "de": {
+        "max_gen": 120,
+        "pop_size": 20
+      }
+    },
+    "rosenbrock": {
+      "tol": 1e-10,
+      "maxiter": 4000,
+      "ga": {
+        "max_gen": 200,
+        "pop_size": 40,
+        "bits": 20,
+        "gray": true
+      },
+      "de": {
+        "max_gen": 100,
+        "pop_size": 20
+      }
+    },
+    "disk": {
+      "tol": 1e-10,
+      "maxiter": 3000,
+      "ga": {
+        "max_gen": 200,
+        "pop_size": 40,
+        "bits": 20,
+        "gray": true
+      },
+      "de": {
+        "max_gen": 100,
+        "pop_size": 20
+      }
+    },
+    "sellar": {
+      "tol": 1e-09,
+      "maxiter": 2000,
+      "ga": {
+        "max_gen": 200,
+        "pop_size": 40,
+        "bits": 20,
+        "gray": true
+      },
+      "de": {
+        "max_gen": 100,
+        "pop_size": 20
+      }
+    }
+  },
+  "logs": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ]
+}

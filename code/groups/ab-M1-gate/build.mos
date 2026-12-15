@@ -1,0 +1,2 @@
+loadFile("C:/Users/Lenovo/Desktop/SCI2/code/groups/ab-M1-gate/AIM7/package.mo"); getErrorString();
+buildModelFMU(AIM7.Examples.PN_2Loop, version="2.0", fmuType="me"); getErrorString();

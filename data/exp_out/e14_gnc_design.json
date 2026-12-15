@@ -1,0 +1,314 @@
+{
+ "generatedAt": "2026-12-08T12:10:03.443Z",
+ "arm": "C",
+ "rounds": 10,
+ "start": {
+  "aMax": 400,
+  "Ka": 0.02,
+  "Ki": 0.02,
+  "Kq": 3,
+  "Kr": 0.53,
+  "dMax": 0.2618,
+  "tauServo": 0.055
+ },
+ "finalGains": {
+  "aMax": 600,
+  "Ka": 0.05,
+  "Ki": 0.05,
+  "Kq": 6
+ },
+ "startStats": {
+  "misses": 49,
+  "median": 0.7275883632379534,
+  "p90": 4.162789031883696,
+  "worst": 678.5084224450842
+ },
+ "finalStats": {
+  "misses": 49,
+  "median": 0.668920793288618,
+  "p90": 1.4137175656496388,
+  "worst": 274.8762020929845
+ },
+ "patchCost": 72,
+ "history": [
+  {
+   "round": 1,
+   "gains": {
+    "aMax": 78.5,
+    "Ka": 0.0027,
+    "Ki": 0.0016,
+    "Kq": 0.589,
+    "Kr": 0.53,
+    "dMax": 0.2618,
+    "tauServo": 0.055
+   },
+   "stats": {
+    "misses": 49,
+    "median": 0.7275883632379534,
+    "p90": 4.162789031883696,
+    "worst": 678.5084224450842
+   },
+   "decision": {
+    "action": "patch",
+    "reason": "pz 0.791 ≥ θp 0.45",
+    "target": "C7"
+   },
+   "accepted": true,
+   "trial": {
+    "misses": 49,
+    "median": 0.5872881091917992,
+    "p90": 1.2796426669774081,
+    "worst": 276.8606945956539
+   },
+   "auditSeq": 1,
+   "patch": {
+    "production": "retune-gnc",
+    "cost": {
+     "switchCost": 2,
+     "migrateCost": 4,
+     "recompute": 12,
+     "total": 18
+    }
+   },
+   "auditWrittenBeforeExecution": true,
+   "patchExecuted": true
+  },
+  {
+   "round": 2,
+   "gains": {
+    "aMax": 600,
+    "Ka": 0.05,
+    "Ki": 0.05,
+    "Kq": 6
+   },
+   "stats": {
+    "misses": 49,
+    "median": 0.668920793288618,
+    "p90": 1.4137175656496388,
+    "worst": 274.8762020929845
+   },
+   "decision": {
+    "action": "continue",
+    "reason": "hysteresis: 1 evaluation(s) inhibited after the last patch"
+   },
+   "accepted": false
+  },
+  {
+   "round": 3,
+   "gains": {
+    "aMax": 600,
+    "Ka": 0.05,
+    "Ki": 0.05,
+    "Kq": 6
+   },
+   "stats": {
+    "misses": 49,
+    "median": 0.668920793288618,
+    "p90": 1.4137175656496388,
+    "worst": 274.8762020929845
+   },
+   "decision": {
+    "action": "continue",
+    "reason": "hysteresis: 0 evaluation(s) inhibited after the last patch"
+   },
+   "accepted": false
+  },
+  {
+   "round": 4,
+   "gains": {
+    "aMax": 600,
+    "Ka": 0.05,
+    "Ki": 0.05,
+    "Kq": 6
+   },
+   "stats": {
+    "misses": 49,
+    "median": 0.668920793288618,
+    "p90": 1.4137175656496388,
+    "worst": 274.8762020929845
+   },
+   "decision": {
+    "action": "patch",
+    "reason": "pz 0.500 ≥ θp 0.45",
+    "target": "C1"
+   },
+   "accepted": true,
+   "trial": {
+    "misses": 49,
+    "median": 0.5872881091917992,
+    "p90": 1.2796426669774081,
+    "worst": 276.8606945956539
+   },
+   "auditSeq": 2,
+   "patch": {
+    "production": "retune-gnc",
+    "cost": {
+     "switchCost": 2,
+     "migrateCost": 4,
+     "recompute": 12,
+     "total": 18
+    }
+   },
+   "auditWrittenBeforeExecution": true,
+   "patchExecuted": true
+  },
+  {
+   "round": 5,
+   "gains": {
+    "aMax": 600,
+    "Ka": 0.05,
+    "Ki": 0.05,
+    "Kq": 6
+   },
+   "stats": {
+    "misses": 49,
+    "median": 0.668920793288618,
+    "p90": 1.4137175656496388,
+    "worst": 274.8762020929845
+   },
+   "decision": {
+    "action": "continue",
+    "reason": "hysteresis: 1 evaluation(s) inhibited after the last patch"
+   },
+   "accepted": false
+  },
+  {
+   "round": 6,
+   "gains": {
+    "aMax": 600,
+    "Ka": 0.05,
+    "Ki": 0.05,
+    "Kq": 6
+   },
+   "stats": {
+    "misses": 49,
+    "median": 0.668920793288618,
+    "p90": 1.4137175656496388,
+    "worst": 274.8762020929845
+   },
+   "decision": {
+    "action": "continue",
+    "reason": "hysteresis: 0 evaluation(s) inhibited after the last patch"
+   },
+   "accepted": false
+  },
+  {
+   "round": 7,
+   "gains": {
+    "aMax": 600,
+    "Ka": 0.05,
+    "Ki": 0.05,
+    "Kq": 6
+   },
+   "stats": {
+    "misses": 49,
+    "median": 0.668920793288618,
+    "p90": 1.4137175656496388,
+    "worst": 274.8762020929845
+   },
+   "decision": {
+    "action": "patch",
+    "reason": "pz 0.500 ≥ θp 0.45",
+    "target": "C1"
+   },
+   "accepted": true,
+   "trial": {
+    "misses": 49,
+    "median": 0.5872881091917992,
+    "p90": 1.2796426669774081,
+    "worst": 276.8606945956539
+   },
+   "auditSeq": 3,
+   "patch": {
+    "production": "retune-gnc",
+    "cost": {
+     "switchCost": 2,
+     "migrateCost": 4,
+     "recompute": 12,
+     "total": 18
+    }
+   },
+   "auditWrittenBeforeExecution": true,
+   "patchExecuted": true
+  },
+  {
+   "round": 8,
+   "gains": {
+    "aMax": 600,
+    "Ka": 0.05,
+    "Ki": 0.05,
+    "Kq": 6
+   },
+   "stats": {
+    "misses": 49,
+    "median": 0.668920793288618,
+    "p90": 1.4137175656496388,
+    "worst": 274.8762020929845
+   },
+   "decision": {
+    "action": "continue",
+    "reason": "hysteresis: 1 evaluation(s) inhibited after the last patch"
+   },
+   "accepted": false
+  },
+  {
+   "round": 9,
+   "gains": {
+    "aMax": 600,
+    "Ka": 0.05,
+    "Ki": 0.05,
+    "Kq": 6
+   },
+   "stats": {
+    "misses": 49,
+    "median": 0.668920793288618,
+    "p90": 1.4137175656496388,
+    "worst": 274.8762020929845
+   },
+   "decision": {
+    "action": "continue",
+    "reason": "hysteresis: 0 evaluation(s) inhibited after the last patch"
+   },
+   "accepted": false
+  },
+  {
+   "round": 10,
+   "gains": {
+    "aMax": 600,
+    "Ka": 0.05,
+    "Ki": 0.05,
+    "Kq": 6
+   },
+   "stats": {
+    "misses": 49,
+    "median": 0.668920793288618,
+    "p90": 1.4137175656496388,
+    "worst": 274.8762020929845
+   },
+   "decision": {
+    "action": "patch",
+    "reason": "pz 0.500 ≥ θp 0.45",
+    "target": "C1"
+   },
+   "accepted": true,
+   "trial": {
+    "misses": 49,
+    "median": 0.5872881091917992,
+    "p90": 1.2796426669774081,
+    "worst": 276.8606945956539
+   },
+   "auditSeq": 4,
+   "patch": {
+    "production": "retune-gnc",
+    "cost": {
+     "switchCost": 2,
+     "migrateCost": 4,
+     "recompute": 12,
+     "total": 18
+    }
+   },
+   "auditWrittenBeforeExecution": true,
+   "patchExecuted": true
+  }
+ ]
+}

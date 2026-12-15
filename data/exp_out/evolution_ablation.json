@@ -1,0 +1,321 @@
+{
+  "evolution": {
+    "full": {
+      "gen": [
+        {
+          "generation": 1,
+          "decisions": 29.5
+        },
+        {
+          "generation": 2,
+          "decisions": 19.0
+        },
+        {
+          "generation": 3,
+          "decisions": 22.0
+        },
+        {
+          "generation": 4,
+          "decisions": 20.0
+        },
+        {
+          "generation": 5,
+          "decisions": 20.0
+        },
+        {
+          "generation": 6,
+          "decisions": 20.0
+        },
+        {
+          "generation": 7,
+          "decisions": 20.0
+        },
+        {
+          "generation": 8,
+          "decisions": 22.0
+        },
+        {
+          "generation": 9,
+          "decisions": 21.0
+        },
+        {
+          "generation": 10,
+          "decisions": 21.0
+        }
+      ],
+      "heldout": [
+        {
+          "generation": 1,
+          "decisions": 2.5
+        },
+        {
+          "generation": 2,
+          "decisions": 2.5
+        },
+        {
+          "generation": 3,
+          "decisions": 2.5
+        },
+        {
+          "generation": 4,
+          "decisions": 2.5
+        },
+        {
+          "generation": 5,
+          "decisions": 2.5
+        },
+        {
+          "generation": 6,
+          "decisions": 2.5
+        },
+        {
+          "generation": 7,
+          "decisions": 2.5
+        },
+        {
+          "generation": 8,
+          "decisions": 2.5
+        },
+        {
+          "generation": 9,
+          "decisions": 2.5
+        },
+        {
+          "generation": 10,
+          "decisions": 2.5
+        }
+      ],
+      "entries": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    "no-split": {
+      "gen": [
+        {
+          "generation": 1,
+          "decisions": 31.5
+        },
+        {
+          "generation": 2,
+          "decisions": 31.0
+        },
+        {
+          "generation": 3,
+          "decisions": 29.0
+        },
+        {
+          "generation": 4,
+          "decisions": 31.0
+        },
+        {
+          "generation": 5,
+          "decisions": 32.0
+        },
+        {
+          "generation": 6,
+          "decisions": 30.0
+        },
+        {
+          "generation": 7,
+          "decisions": 29.0
+        },
+        {
+          "generation": 8,
+          "decisions": 26.0
+        },
+        {
+          "generation": 9,
+          "decisions": 27.0
+        },
+        {
+          "generation": 10,
+          "decisions": 30.0
+        }
+      ],
+      "heldout": [
+        {
+          "generation": 1,
+          "decisions": 4.0
+        },
+        {
+          "generation": 2,
+          "decisions": 4.0
+        },
+        {
+          "generation": 3,
+          "decisions": 4.0
+        },
+        {
+          "generation": 4,
+          "decisions": 4.0
+        },
+        {
+          "generation": 5,
+          "decisions": 4.0
+        },
+        {
+          "generation": 6,
+          "decisions": 4.0
+        },
+        {
+          "generation": 7,
+          "decisions": 4.0
+        },
+        {
+          "generation": 8,
+          "decisions": 4.0
+        },
+        {
+          "generation": 9,
+          "decisions": 4.0
+        },
+        {
+          "generation": 10,
+          "decisions": 4.0
+        }
+      ],
+      "entries": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    "frozen": {
+      "gen": [
+        {
+          "generation": 1,
+          "decisions": 31.5
+        },
+        {
+          "generation": 2,
+          "decisions": 30.0
+        },
+        {
+          "generation": 3,
+          "decisions": 31.0
+        },
+        {
+          "generation": 4,
+          "decisions": 31.0
+        },
+        {
+          "generation": 5,
+          "decisions": 32.0
+        },
+        {
+          "generation": 6,
+          "decisions": 31.0
+        },
+        {
+          "generation": 7,
+          "decisions": 28.0
+        },
+        {
+          "generation": 8,
+          "decisions": 28.0
+        },
+        {
+          "generation": 9,
+          "decisions": 26.0
+        },
+        {
+          "generation": 10,
+          "decisions": 32.0
+        }
+      ],
+      "heldout": [
+        {
+          "generation": 1,
+          "decisions": 4.0
+        },
+        {
+          "generation": 2,
+          "decisions": 4.0
+        },
+        {
+          "generation": 3,
+          "decisions": 4.0
+        },
+        {
+          "generation": 4,
+          "decisions": 4.0
+        },
+        {
+          "generation": 5,
+          "decisions": 4.0
+        },
+        {
+          "generation": 6,
+          "decisions": 4.0
+        },
+        {
+          "generation": 7,
+          "decisions": 4.0
+        },
+        {
+          "generation": 8,
+          "decisions": 4.0
+        },
+        {
+          "generation": 9,
+          "decisions": 4.0
+        },
+        {
+          "generation": 10,
+          "decisions": 4.0
+        }
+      ],
+      "entries": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ]
+    }
+  },
+  "skill": [
+    {
+      "mode": "layered",
+      "wrong_layer_rate": 0.306,
+      "refusal_rate": 0.306,
+      "attempts_per_fault": 1.0,
+      "decisions_per_fault": 1.0
+    },
+    {
+      "mode": "no-gate",
+      "wrong_layer_rate": 0.3,
+      "refusal_rate": 0.0,
+      "attempts_per_fault": 1.0,
+      "decisions_per_fault": 1.3
+    },
+    {
+      "mode": "random-layer",
+      "wrong_layer_rate": 0.611,
+      "refusal_rate": 0.611,
+      "attempts_per_fault": 1.0,
+      "decisions_per_fault": 1.0
+    }
+  ]
+}

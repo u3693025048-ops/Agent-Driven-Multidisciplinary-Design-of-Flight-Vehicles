@@ -1,0 +1,18 @@
+{
+  "Sref": 383.74,
+  "span": 58.76,
+  "rootChord": 10.047127821123736,
+  "tipChord": 3.0141383463371207,
+  "sweepDeg": 35.0,
+  "twistRootDeg": 2.5,
+  "twistTipDeg": -1.2,
+  "volumeM3": 111.90435544513865,
+  "areaM2": 402.78997348248066,
+  "bbox": [
+    23.58334937132094,
+    29.38,
+    1.245340230502214
+  ],
+  "valid": true,
+  "step": "code\\crm\\out\\crm_wing.step"
+}

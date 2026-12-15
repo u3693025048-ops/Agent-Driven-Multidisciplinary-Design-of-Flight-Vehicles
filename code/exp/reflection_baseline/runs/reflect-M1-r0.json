@@ -1,0 +1,94 @@
+{
+ "run": "reflect-M1-r0",
+ "arm": "reflect",
+ "scenario": "M1",
+ "rep": 0,
+ "success": false,
+ "stats": {
+  "proposals": 6,
+  "refusals": 0,
+  "executions": 6,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 46475,
+  "completion": 925
+ },
+ "wall_s": 136.3,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 2232.47
+   }
+  },
+  {
+   "step": 3,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 4,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 5,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 6,
+   "action": "failed",
+   "why": "anchor absent:     parameter Real eps_z = 0.010;"
+  },
+  {
+   "step": 7,
+   "action": "failed",
+   "why": "anchor absent:     parameter Real eps_z = 0.010;"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 17,
+   "under10": 0,
+   "best": 1228.96
+  },
+  "feasible": false
+ }
+}

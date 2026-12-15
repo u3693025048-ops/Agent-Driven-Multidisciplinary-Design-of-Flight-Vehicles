@@ -1,0 +1,179 @@
+{
+ "summary": {
+  "cases": 28,
+  "inside": 28,
+  "under10": 5,
+  "best": 2.011916825689011,
+  "median": 46.11142356270834
+ },
+ "rows": [
+  {
+   "alt": 6.5,
+   "mach": 1.1,
+   "motion": "static",
+   "miss": 7.166330355541569
+  },
+  {
+   "alt": 6.5,
+   "mach": 1.1,
+   "motion": "head-on 0.9",
+   "miss": 41.714373073427964
+  },
+  {
+   "alt": 6.5,
+   "mach": 1.1,
+   "motion": "receding 0.9",
+   "miss": 7.692665291368726
+  },
+  {
+   "alt": 6.5,
+   "mach": 1.1,
+   "motion": "climb 100",
+   "miss": 17.792076590856034
+  },
+  {
+   "alt": 6.5,
+   "mach": 1.1,
+   "motion": "dive 100",
+   "miss": 2.011916825689011
+  },
+  {
+   "alt": 6.5,
+   "mach": 1.1,
+   "motion": "crossing 0.6",
+   "miss": 2650.981169176529
+  },
+  {
+   "alt": 6.5,
+   "mach": 1.1,
+   "motion": "crossing 0.9",
+   "miss": 3473.294655440979
+  },
+  {
+   "alt": 6.5,
+   "mach": 1.4,
+   "motion": "static",
+   "miss": 11.717482029296802
+  },
+  {
+   "alt": 6.5,
+   "mach": 1.4,
+   "motion": "head-on 0.9",
+   "miss": 22.922660419665597
+  },
+  {
+   "alt": 6.5,
+   "mach": 1.4,
+   "motion": "receding 0.9",
+   "miss": 9.13466920412425
+  },
+  {
+   "alt": 6.5,
+   "mach": 1.4,
+   "motion": "climb 100",
+   "miss": 21.197275058495418
+  },
+  {
+   "alt": 6.5,
+   "mach": 1.4,
+   "motion": "dive 100",
+   "miss": 5.543519859405444
+  },
+  {
+   "alt": 6.5,
+   "mach": 1.4,
+   "motion": "crossing 0.6",
+   "miss": 1286.4368202761395
+  },
+  {
+   "alt": 6.5,
+   "mach": 1.4,
+   "motion": "crossing 0.9",
+   "miss": 2859.231847038543
+  },
+  {
+   "alt": 9.0,
+   "mach": 0.7,
+   "motion": "static",
+   "miss": 56.13511283717865
+  },
+  {
+   "alt": 9.0,
+   "mach": 0.7,
+   "motion": "head-on 0.9",
+   "miss": 191.47958831787878
+  },
+  {
+   "alt": 9.0,
+   "mach": 0.7,
+   "motion": "receding 0.9",
+   "miss": 11.499784789400465
+  },
+  {
+   "alt": 9.0,
+   "mach": 0.7,
+   "motion": "climb 100",
+   "miss": 147.21061187826646
+  },
+  {
+   "alt": 9.0,
+   "mach": 0.7,
+   "motion": "dive 100",
+   "miss": 58.82357014895672
+  },
+  {
+   "alt": 9.0,
+   "mach": 0.7,
+   "motion": "crossing 0.6",
+   "miss": 2023.7427329780155
+  },
+  {
+   "alt": 9.0,
+   "mach": 0.7,
+   "motion": "crossing 0.9",
+   "miss": 2798.9567119972867
+  },
+  {
+   "alt": 9.0,
+   "mach": 1.1,
+   "motion": "static",
+   "miss": 30.509823680276526
+  },
+  {
+   "alt": 9.0,
+   "mach": 1.1,
+   "motion": "head-on 0.9",
+   "miss": 99.37725482772001
+  },
+  {
+   "alt": 9.0,
+   "mach": 1.1,
+   "motion": "receding 0.9",
+   "miss": 25.56630981663663
+  },
+  {
+   "alt": 9.0,
+   "mach": 1.1,
+   "motion": "climb 100",
+   "miss": 50.508474051988706
+  },
+  {
+   "alt": 9.0,
+   "mach": 1.1,
+   "motion": "dive 100",
+   "miss": 38.385455156709874
+  },
+  {
+   "alt": 9.0,
+   "mach": 1.1,
+   "motion": "crossing 0.6",
+   "miss": 3221.238925391954
+  },
+  {
+   "alt": 9.0,
+   "mach": 1.1,
+   "motion": "crossing 0.9",
+   "miss": 3297.558082405252
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+  "free": [
+    {
+      "scenario": "W1",
+      "arm": "free",
+      "decisions": 3,
+      "declines": 1,
+      "fixed": 1,
+      "need": 1,
+      "success": true
+    },
+    {
+      "scenario": "W2",
+      "arm": "free",
+      "decisions": 3,
+      "declines": 1,
+      "fixed": 1,
+      "need": 1,
+      "success": true
+    },
+    {
+      "scenario": "W4",
+      "arm": "free",
+      "decisions": 4,
+      "declines": 0,
+      "fixed": 2,
+      "need": 2,
+      "success": true
+    },
+    {
+      "scenario": "W6",
+      "arm": "free",
+      "decisions": 3,
+      "declines": 1,
+      "fixed": 1,
+      "need": 1,
+      "success": true
+    }
+  ],
+  "gate": [
+    {
+      "scenario": "W1",
+      "arm": "gate",
+      "decisions": 2,
+      "declines": 0,
+      "fixed": 1,
+      "need": 1,
+      "success": true
+    },
+    {
+      "scenario": "W2",
+      "arm": "gate",
+      "decisions": 2,
+      "declines": 0,
+      "fixed": 1,
+      "need": 1,
+      "success": true
+    },
+    {
+      "scenario": "W4",
+      "arm": "gate",
+      "decisions": 4,
+      "declines": 0,
+      "fixed": 2,
+      "need": 2,
+      "success": true
+    },
+    {
+      "scenario": "W6",
+      "arm": "gate",
+      "decisions": 2,
+      "declines": 0,
+      "fixed": 1,
+      "need": 1,
+      "success": true
+    }
+  ],
+  "library": [
+    {
+      "scenario": "W1",
+      "arm": "library",
+      "decisions": 1,
+      "declines": 0,
+      "fixed": 1,
+      "need": 1,
+      "success": true
+    },
+    {
+      "scenario": "W2",
+      "arm": "library",
+      "decisions": 1,
+      "declines": 0,
+      "fixed": 1,
+      "need": 1,
+      "success": true
+    },
+    {
+      "scenario": "W4",
+      "arm": "library",
+      "decisions": 2,
+      "declines": 0,
+      "fixed": 2,
+      "need": 2,
+      "success": true
+    },
+    {
+      "scenario": "W6",
+      "arm": "library",
+      "decisions": 1,
+      "declines": 0,
+      "fixed": 1,
+      "need": 1,
+      "success": true
+    }
+  ],
+  "full": [
+    {
+      "scenario": "W1",
+      "arm": "full",
+      "decisions": 1,
+      "declines": 0,
+      "fixed": 1,
+      "need": 1,
+      "success": true
+    },
+    {
+      "scenario": "W2",
+      "arm": "full",
+      "decisions": 1,
+      "declines": 0,
+      "fixed": 1,
+      "need": 1,
+      "success": true
+    },
+    {
+      "scenario": "W4",
+      "arm": "full",
+      "decisions": 2,
+      "declines": 0,
+      "fixed": 2,
+      "need": 2,
+      "success": true
+    },
+    {
+      "scenario": "W6",
+      "arm": "full",
+      "decisions": 1,
+      "declines": 0,
+      "fixed": 1,
+      "need": 1,
+      "success": true
+    }
+  ]
+}

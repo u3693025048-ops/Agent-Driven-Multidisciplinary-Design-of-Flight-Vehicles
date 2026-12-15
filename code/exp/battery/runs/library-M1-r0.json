@@ -1,0 +1,61 @@
+{
+ "run": "library-M1-r0",
+ "arm": "library",
+ "scenario": "M1",
+ "rep": 0,
+ "success": false,
+ "stats": {
+  "proposals": 4,
+  "refusals": 0,
+  "executions": 4,
+  "inspections": 0,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 23826,
+  "completion": 649
+ },
+ "wall_s": 114.8,
+ "steps": [
+  {
+   "step": 0,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 1,
+   "action": "failed",
+   "why": "anchor absent: parameter Real Kq = 6.0"
+  },
+  {
+   "step": 2,
+   "action": "failed",
+   "why": "anchor absent: parameter Real tauServo = 0.165"
+  },
+  {
+   "step": 3,
+   "action": "failed",
+   "why": "anchor absent: parameter Real eps_z = 0.010"
+  },
+  {
+   "step": 4,
+   "action": "stop",
+   "reason": "All library anchors for the violated constraints (C2 tauServo/Kq, C6 eps_z) are already absent from the current sources,"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 17,
+   "under10": 0,
+   "best": 1228.96
+  },
+  "feasible": false
+ }
+}

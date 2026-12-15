@@ -1,0 +1,285 @@
+{
+ "meta": {
+  "epochs": 8,
+  "scenariosPerEpoch": 48,
+  "seeds": 24,
+  "arms": [
+   "free",
+   "gate-only",
+   "library-only",
+   "both"
+  ]
+ },
+ "curves": {
+  "free": [
+   {
+    "epoch": 1,
+    "decisionsPerScenario": 5.673611111111112,
+    "declinesPerScenario": 1.2491319444444444,
+    "refusalsPerScenario": 0,
+    "solvedRate": 1,
+    "librarySize": 2.5
+   },
+   {
+    "epoch": 2,
+    "decisionsPerScenario": 5.668402777777778,
+    "declinesPerScenario": 1.2187499999999998,
+    "refusalsPerScenario": 0,
+    "solvedRate": 1,
+    "librarySize": 2.5
+   },
+   {
+    "epoch": 3,
+    "decisionsPerScenario": 5.680555555555556,
+    "declinesPerScenario": 1.203125,
+    "refusalsPerScenario": 0,
+    "solvedRate": 1,
+    "librarySize": 2.5
+   },
+   {
+    "epoch": 4,
+    "decisionsPerScenario": 5.814236111111112,
+    "declinesPerScenario": 1.2560763888888888,
+    "refusalsPerScenario": 0,
+    "solvedRate": 1,
+    "librarySize": 2.5
+   },
+   {
+    "epoch": 5,
+    "decisionsPerScenario": 5.587673611111112,
+    "declinesPerScenario": 1.214409722222222,
+    "refusalsPerScenario": 0,
+    "solvedRate": 1,
+    "librarySize": 2.5
+   },
+   {
+    "epoch": 6,
+    "decisionsPerScenario": 5.621527777777778,
+    "declinesPerScenario": 1.1840277777777777,
+    "refusalsPerScenario": 0,
+    "solvedRate": 1,
+    "librarySize": 2.5
+   },
+   {
+    "epoch": 7,
+    "decisionsPerScenario": 5.666666666666667,
+    "declinesPerScenario": 1.2413194444444444,
+    "refusalsPerScenario": 0,
+    "solvedRate": 1,
+    "librarySize": 2.5
+   },
+   {
+    "epoch": 8,
+    "decisionsPerScenario": 5.801215277777776,
+    "declinesPerScenario": 1.2612847222222223,
+    "refusalsPerScenario": 0,
+    "solvedRate": 1,
+    "librarySize": 2.5
+   }
+  ],
+  "gate-only": [
+   {
+    "epoch": 1,
+    "decisionsPerScenario": 4.102430555555556,
+    "declinesPerScenario": 0,
+    "refusalsPerScenario": 2.206597222222222,
+    "solvedRate": 1,
+    "librarySize": 4
+   },
+   {
+    "epoch": 2,
+    "decisionsPerScenario": 4.114583333333333,
+    "declinesPerScenario": 0,
+    "refusalsPerScenario": 2.1276041666666665,
+    "solvedRate": 1,
+    "librarySize": 4
+   },
+   {
+    "epoch": 3,
+    "decisionsPerScenario": 4.176215277777778,
+    "declinesPerScenario": 0,
+    "refusalsPerScenario": 2.200520833333333,
+    "solvedRate": 1,
+    "librarySize": 4
+   },
+   {
+    "epoch": 4,
+    "decisionsPerScenario": 4.236111111111112,
+    "declinesPerScenario": 0,
+    "refusalsPerScenario": 2.295138888888889,
+    "solvedRate": 1,
+    "librarySize": 4
+   },
+   {
+    "epoch": 5,
+    "decisionsPerScenario": 4.054687499999999,
+    "declinesPerScenario": 0,
+    "refusalsPerScenario": 2.15625,
+    "solvedRate": 1,
+    "librarySize": 4
+   },
+   {
+    "epoch": 6,
+    "decisionsPerScenario": 4.097222222222222,
+    "declinesPerScenario": 0,
+    "refusalsPerScenario": 2.196180555555556,
+    "solvedRate": 1,
+    "librarySize": 4
+   },
+   {
+    "epoch": 7,
+    "decisionsPerScenario": 4.09548611111111,
+    "declinesPerScenario": 0,
+    "refusalsPerScenario": 2.2369791666666665,
+    "solvedRate": 1,
+    "librarySize": 4
+   },
+   {
+    "epoch": 8,
+    "decisionsPerScenario": 4.230902777777777,
+    "declinesPerScenario": 0,
+    "refusalsPerScenario": 2.272569444444444,
+    "solvedRate": 1,
+    "librarySize": 4
+   }
+  ],
+  "library-only": [
+   {
+    "epoch": 1,
+    "decisionsPerScenario": 5.127604166666667,
+    "declinesPerScenario": 2.374131944444444,
+    "refusalsPerScenario": 0,
+    "solvedRate": 1,
+    "librarySize": 11.958333333333334
+   },
+   {
+    "epoch": 2,
+    "decisionsPerScenario": 4.585069444444445,
+    "declinesPerScenario": 2.0824652777777772,
+    "refusalsPerScenario": 0,
+    "solvedRate": 1,
+    "librarySize": 12
+   },
+   {
+    "epoch": 3,
+    "decisionsPerScenario": 4.566840277777778,
+    "declinesPerScenario": 2.055555555555555,
+    "refusalsPerScenario": 0,
+    "solvedRate": 1,
+    "librarySize": 12
+   },
+   {
+    "epoch": 4,
+    "decisionsPerScenario": 4.651909722222222,
+    "declinesPerScenario": 2.114583333333333,
+    "refusalsPerScenario": 0,
+    "solvedRate": 1,
+    "librarySize": 12
+   },
+   {
+    "epoch": 5,
+    "decisionsPerScenario": 4.508680555555556,
+    "declinesPerScenario": 2.066840277777778,
+    "refusalsPerScenario": 0,
+    "solvedRate": 1,
+    "librarySize": 12
+   },
+   {
+    "epoch": 6,
+    "decisionsPerScenario": 4.5920138888888875,
+    "declinesPerScenario": 2.105034722222222,
+    "refusalsPerScenario": 0,
+    "solvedRate": 1,
+    "librarySize": 12
+   },
+   {
+    "epoch": 7,
+    "decisionsPerScenario": 4.513020833333333,
+    "declinesPerScenario": 2.064236111111111,
+    "refusalsPerScenario": 0,
+    "solvedRate": 1,
+    "librarySize": 12
+   },
+   {
+    "epoch": 8,
+    "decisionsPerScenario": 4.622395833333333,
+    "declinesPerScenario": 2.0920138888888893,
+    "refusalsPerScenario": 0,
+    "solvedRate": 1,
+    "librarySize": 12
+   }
+  ],
+  "both": [
+   {
+    "epoch": 1,
+    "decisionsPerScenario": 2.6354166666666665,
+    "declinesPerScenario": 0,
+    "refusalsPerScenario": 2.900173611111111,
+    "solvedRate": 1,
+    "librarySize": 12
+   },
+   {
+    "epoch": 2,
+    "decisionsPerScenario": 2.500868055555556,
+    "declinesPerScenario": 0,
+    "refusalsPerScenario": 2.9861111111111103,
+    "solvedRate": 1,
+    "librarySize": 12
+   },
+   {
+    "epoch": 3,
+    "decisionsPerScenario": 2.5112847222222228,
+    "declinesPerScenario": 0,
+    "refusalsPerScenario": 3.059895833333334,
+    "solvedRate": 1,
+    "librarySize": 12
+   },
+   {
+    "epoch": 4,
+    "decisionsPerScenario": 2.537326388888889,
+    "declinesPerScenario": 0,
+    "refusalsPerScenario": 2.9409722222222228,
+    "solvedRate": 1,
+    "librarySize": 12
+   },
+   {
+    "epoch": 5,
+    "decisionsPerScenario": 2.441840277777778,
+    "declinesPerScenario": 0,
+    "refusalsPerScenario": 2.828125,
+    "solvedRate": 1,
+    "librarySize": 12
+   },
+   {
+    "epoch": 6,
+    "decisionsPerScenario": 2.486979166666667,
+    "declinesPerScenario": 0,
+    "refusalsPerScenario": 2.90625,
+    "solvedRate": 1,
+    "librarySize": 12
+   },
+   {
+    "epoch": 7,
+    "decisionsPerScenario": 2.4487847222222223,
+    "declinesPerScenario": 0,
+    "refusalsPerScenario": 3.0295138888888893,
+    "solvedRate": 1,
+    "librarySize": 12
+   },
+   {
+    "epoch": 8,
+    "decisionsPerScenario": 2.530381944444444,
+    "declinesPerScenario": 0,
+    "refusalsPerScenario": 3.0755208333333335,
+    "solvedRate": 1,
+    "librarySize": 12
+   }
+  ]
+ },
+ "heldOut": {
+  "free": 10.666666666666666,
+  "gate-only": 8,
+  "library-only": 10,
+  "both": 6
+ }
+}

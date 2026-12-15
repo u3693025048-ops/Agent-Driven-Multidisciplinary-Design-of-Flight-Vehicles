@@ -1,0 +1,2024 @@
+[
+ {
+  "id": "P0",
+  "name": "loose",
+  "rule": "no requirement: thresholds above every pressure the pool reaches",
+  "thetaE": 0.9,
+  "thetaP": 0.9,
+  "patchBudget": 6,
+  "verdict": null,
+  "stats": {
+   "median": 0.5751146365363092,
+   "p90": 1.4449525951086157,
+   "worst": 1731.2370603223978,
+   "spreadPct": 92.17276570064728,
+   "passRate": 0.5918367346938775,
+   "evaluated": 49,
+   "passed": 29
+  },
+  "actions": {
+   "continue": 24,
+   "escalate": 1
+  },
+  "patches": 1,
+  "byProduction": {
+   "escalate-local": 1
+  },
+  "budgetSpent": 1598,
+  "iterations": 25,
+  "levels": {
+   "design": "L0",
+   "structure": "L1",
+   "geometry": "L0",
+   "mesh": "L2",
+   "aero": "L2",
+   "propulsion": "L1",
+   "trajectory": "L1",
+   "gnc": "L1",
+   "optimization": "L1"
+  },
+  "trajectory": [
+   {
+    "i": 1,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.5141998017111234,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 2,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.1583391916528913,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 3,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9181490449411642,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 4,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.32686351428169874,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 5,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.015,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 6,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.083289020665385,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 7,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.14418094334482104,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 8,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.3017327938293255,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 9,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.5954972111281996,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 10,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.411060783533725,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 11,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.4196012460993948,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 12,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1314.4259374027429,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 13,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.0922982122461817,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 14,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9408678996423522,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 15,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1453.1169229419293,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 16,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.3103384445875743,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 17,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.887373023065919,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 18,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.088894203703972,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 19,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 9.553871289261586,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 20,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 5.760108176122862,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 21,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.0154658685244284,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 22,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.7839346860048245,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 23,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.20726810292232087,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 24,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.3064354823375332,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 25,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9202390181858093,
+    "patches": 1,
+    "sigma": "L2"
+   }
+  ],
+  "spreadByAltitude": [
+   {
+    "alt": 6.5,
+    "m": 0.8965617087616478
+   },
+   {
+    "alt": 3,
+    "m": 0.5751146365363092
+   },
+   {
+    "alt": 11,
+    "m": 0.6047240003482639
+   },
+   {
+    "alt": 5,
+    "m": 0.3664626423169063
+   },
+   {
+    "alt": 9,
+    "m": 0.5343746065671191
+   }
+  ]
+ },
+ {
+  "id": "P1",
+  "name": "accuracy",
+  "rule": "median <= 0.80 m and p90 <= 2.00 m",
+  "thetaE": 0.55,
+  "thetaP": 0.6,
+  "patchBudget": 6,
+  "verdict": true,
+  "stats": {
+   "median": 0.5751146365363092,
+   "p90": 1.4449525951086157,
+   "worst": 1731.2370603223978,
+   "spreadPct": 92.17276570064728,
+   "passRate": 0.5918367346938775,
+   "evaluated": 49,
+   "passed": 29
+  },
+  "actions": {
+   "continue": 24,
+   "escalate": 1
+  },
+  "patches": 1,
+  "byProduction": {
+   "escalate-local": 1
+  },
+  "budgetSpent": 1598,
+  "iterations": 25,
+  "levels": {
+   "design": "L0",
+   "structure": "L1",
+   "geometry": "L0",
+   "mesh": "L2",
+   "aero": "L2",
+   "propulsion": "L1",
+   "trajectory": "L1",
+   "gnc": "L1",
+   "optimization": "L1"
+  },
+  "trajectory": [
+   {
+    "i": 1,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.5141998017111234,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 2,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.1583391916528913,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 3,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9181490449411642,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 4,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.32686351428169874,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 5,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.015,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 6,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.083289020665385,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 7,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.14418094334482104,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 8,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.3017327938293255,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 9,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.5954972111281996,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 10,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.411060783533725,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 11,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.4196012460993948,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 12,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1314.4259374027429,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 13,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.0922982122461817,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 14,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9408678996423522,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 15,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1453.1169229419293,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 16,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.3103384445875743,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 17,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.887373023065919,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 18,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.088894203703972,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 19,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 9.553871289261586,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 20,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 5.760108176122862,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 21,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.0154658685244284,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 22,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.7839346860048245,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 23,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.20726810292232087,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 24,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.3064354823375332,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 25,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9202390181858093,
+    "patches": 1,
+    "sigma": "L2"
+   }
+  ],
+  "spreadByAltitude": [
+   {
+    "alt": 6.5,
+    "m": 0.8965617087616478
+   },
+   {
+    "alt": 3,
+    "m": 0.5751146365363092
+   },
+   {
+    "alt": 11,
+    "m": 0.6047240003482639
+   },
+   {
+    "alt": 5,
+    "m": 0.3664626423169063
+   },
+   {
+    "alt": 9,
+    "m": 0.5343746065671191
+   }
+  ]
+ },
+ {
+  "id": "P2",
+  "name": "robustness",
+  "rule": "p90 <= 1.50 m and altitude spread <= 10 per cent",
+  "thetaE": 0.45,
+  "thetaP": 0.35,
+  "patchBudget": 6,
+  "verdict": false,
+  "stats": {
+   "median": 0.5751146365363092,
+   "p90": 1.4449525951086157,
+   "worst": 1731.2370603223978,
+   "spreadPct": 92.17276570064728,
+   "passRate": 0.5918367346938775,
+   "evaluated": 49,
+   "passed": 29
+  },
+  "actions": {
+   "continue": 12,
+   "patch": 5,
+   "escalate": 8
+  },
+  "patches": 6,
+  "byProduction": {
+   "replace-model": 1,
+   "insert-check": 5
+  },
+  "budgetSpent": 1688,
+  "iterations": 25,
+  "levels": {
+   "design": "L0",
+   "structure": "L1",
+   "geometry": "L0",
+   "mesh": "L2",
+   "aero": "L2",
+   "propulsion": "L1",
+   "trajectory": "L1",
+   "gnc": "L1",
+   "optimization": "L1"
+  },
+  "trajectory": [
+   {
+    "i": 1,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.5141998017111234,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 2,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.1583391916528913,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 3,
+    "action": "patch",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9181490449411642,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 4,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.32686351428169874,
+    "patches": 2,
+    "sigma": "L2"
+   },
+   {
+    "i": 5,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.015,
+    "patches": 2,
+    "sigma": "L2"
+   },
+   {
+    "i": 6,
+    "action": "patch",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.083289020665385,
+    "patches": 2,
+    "sigma": "L2"
+   },
+   {
+    "i": 7,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.14418094334482104,
+    "patches": 3,
+    "sigma": "L2"
+   },
+   {
+    "i": 8,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.3017327938293255,
+    "patches": 3,
+    "sigma": "L2"
+   },
+   {
+    "i": 9,
+    "action": "patch",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.5954972111281996,
+    "patches": 3,
+    "sigma": "L2"
+   },
+   {
+    "i": 10,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.411060783533725,
+    "patches": 4,
+    "sigma": "L2"
+   },
+   {
+    "i": 11,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.4196012460993948,
+    "patches": 4,
+    "sigma": "L2"
+   },
+   {
+    "i": 12,
+    "action": "patch",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1314.4259374027429,
+    "patches": 4,
+    "sigma": "L2"
+   },
+   {
+    "i": 13,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.0922982122461817,
+    "patches": 5,
+    "sigma": "L2"
+   },
+   {
+    "i": 14,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9408678996423522,
+    "patches": 5,
+    "sigma": "L2"
+   },
+   {
+    "i": 15,
+    "action": "patch",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1453.1169229419293,
+    "patches": 5,
+    "sigma": "L2"
+   },
+   {
+    "i": 16,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.3103384445875743,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 17,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.887373023065919,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 18,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.088894203703972,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 19,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 9.553871289261586,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 20,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 5.760108176122862,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 21,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.0154658685244284,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 22,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.7839346860048245,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 23,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.20726810292232087,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 24,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.3064354823375332,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 25,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9202390181858093,
+    "patches": 6,
+    "sigma": "L2"
+   }
+  ],
+  "spreadByAltitude": [
+   {
+    "alt": 6.5,
+    "m": 0.8965617087616478
+   },
+   {
+    "alt": 3,
+    "m": 0.5751146365363092
+   },
+   {
+    "alt": 11,
+    "m": 0.6047240003482639
+   },
+   {
+    "alt": 5,
+    "m": 0.3664626423169063
+   },
+   {
+    "alt": 9,
+    "m": 0.5343746065671191
+   }
+  ]
+ },
+ {
+  "id": "P3",
+  "name": "tight",
+  "rule": "median <= 0.50 m and p90 <= 1.00 m",
+  "thetaE": 0.3,
+  "thetaP": 0.2,
+  "patchBudget": 6,
+  "verdict": false,
+  "stats": {
+   "median": 0.5751146365363092,
+   "p90": 1.4449525951086157,
+   "worst": 1731.2370603223978,
+   "spreadPct": 92.17276570064728,
+   "passRate": 0.5918367346938775,
+   "evaluated": 49,
+   "passed": 29
+  },
+  "actions": {
+   "continue": 12,
+   "patch": 5,
+   "escalate": 8
+  },
+  "patches": 6,
+  "byProduction": {
+   "replace-model": 1,
+   "insert-check": 5
+  },
+  "budgetSpent": 1688,
+  "iterations": 25,
+  "levels": {
+   "design": "L0",
+   "structure": "L1",
+   "geometry": "L0",
+   "mesh": "L2",
+   "aero": "L2",
+   "propulsion": "L1",
+   "trajectory": "L1",
+   "gnc": "L1",
+   "optimization": "L1"
+  },
+  "trajectory": [
+   {
+    "i": 1,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.5141998017111234,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 2,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.1583391916528913,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 3,
+    "action": "patch",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9181490449411642,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 4,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.32686351428169874,
+    "patches": 2,
+    "sigma": "L2"
+   },
+   {
+    "i": 5,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.015,
+    "patches": 2,
+    "sigma": "L2"
+   },
+   {
+    "i": 6,
+    "action": "patch",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.083289020665385,
+    "patches": 2,
+    "sigma": "L2"
+   },
+   {
+    "i": 7,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.14418094334482104,
+    "patches": 3,
+    "sigma": "L2"
+   },
+   {
+    "i": 8,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.3017327938293255,
+    "patches": 3,
+    "sigma": "L2"
+   },
+   {
+    "i": 9,
+    "action": "patch",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.5954972111281996,
+    "patches": 3,
+    "sigma": "L2"
+   },
+   {
+    "i": 10,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.411060783533725,
+    "patches": 4,
+    "sigma": "L2"
+   },
+   {
+    "i": 11,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.4196012460993948,
+    "patches": 4,
+    "sigma": "L2"
+   },
+   {
+    "i": 12,
+    "action": "patch",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1314.4259374027429,
+    "patches": 4,
+    "sigma": "L2"
+   },
+   {
+    "i": 13,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.0922982122461817,
+    "patches": 5,
+    "sigma": "L2"
+   },
+   {
+    "i": 14,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9408678996423522,
+    "patches": 5,
+    "sigma": "L2"
+   },
+   {
+    "i": 15,
+    "action": "patch",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1453.1169229419293,
+    "patches": 5,
+    "sigma": "L2"
+   },
+   {
+    "i": 16,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.3103384445875743,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 17,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.887373023065919,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 18,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.088894203703972,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 19,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 9.553871289261586,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 20,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 5.760108176122862,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 21,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.0154658685244284,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 22,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.7839346860048245,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 23,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.20726810292232087,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 24,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.3064354823375332,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 25,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9202390181858093,
+    "patches": 6,
+    "sigma": "L2"
+   }
+  ],
+  "spreadByAltitude": [
+   {
+    "alt": 6.5,
+    "m": 0.8965617087616478
+   },
+   {
+    "alt": 3,
+    "m": 0.5751146365363092
+   },
+   {
+    "alt": 11,
+    "m": 0.6047240003482639
+   },
+   {
+    "alt": 5,
+    "m": 0.3664626423169063
+   },
+   {
+    "alt": 9,
+    "m": 0.5343746065671191
+   }
+  ]
+ },
+ {
+  "id": "P4",
+  "name": "patch-first",
+  "rule": "patching is cheap to trigger, escalation is not: the topology does the work",
+  "thetaE": 0.95,
+  "thetaP": 0.05,
+  "patchBudget": 6,
+  "verdict": null,
+  "stats": {
+   "median": 0.5751146365363092,
+   "p90": 1.4449525951086157,
+   "worst": 1731.2370603223978,
+   "spreadPct": 92.17276570064728,
+   "passRate": 0.5918367346938775,
+   "evaluated": 49,
+   "passed": 29
+  },
+  "actions": {
+   "continue": 12,
+   "patch": 5,
+   "escalate": 8
+  },
+  "patches": 6,
+  "byProduction": {
+   "replace-model": 1,
+   "insert-check": 5
+  },
+  "budgetSpent": 1688,
+  "iterations": 25,
+  "levels": {
+   "design": "L0",
+   "structure": "L1",
+   "geometry": "L0",
+   "mesh": "L2",
+   "aero": "L2",
+   "propulsion": "L1",
+   "trajectory": "L1",
+   "gnc": "L1",
+   "optimization": "L1"
+  },
+  "trajectory": [
+   {
+    "i": 1,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.5141998017111234,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 2,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.1583391916528913,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 3,
+    "action": "patch",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9181490449411642,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 4,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.32686351428169874,
+    "patches": 2,
+    "sigma": "L2"
+   },
+   {
+    "i": 5,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.015,
+    "patches": 2,
+    "sigma": "L2"
+   },
+   {
+    "i": 6,
+    "action": "patch",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.083289020665385,
+    "patches": 2,
+    "sigma": "L2"
+   },
+   {
+    "i": 7,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.14418094334482104,
+    "patches": 3,
+    "sigma": "L2"
+   },
+   {
+    "i": 8,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.3017327938293255,
+    "patches": 3,
+    "sigma": "L2"
+   },
+   {
+    "i": 9,
+    "action": "patch",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.5954972111281996,
+    "patches": 3,
+    "sigma": "L2"
+   },
+   {
+    "i": 10,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.411060783533725,
+    "patches": 4,
+    "sigma": "L2"
+   },
+   {
+    "i": 11,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.4196012460993948,
+    "patches": 4,
+    "sigma": "L2"
+   },
+   {
+    "i": 12,
+    "action": "patch",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1314.4259374027429,
+    "patches": 4,
+    "sigma": "L2"
+   },
+   {
+    "i": 13,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.0922982122461817,
+    "patches": 5,
+    "sigma": "L2"
+   },
+   {
+    "i": 14,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9408678996423522,
+    "patches": 5,
+    "sigma": "L2"
+   },
+   {
+    "i": 15,
+    "action": "patch",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1453.1169229419293,
+    "patches": 5,
+    "sigma": "L2"
+   },
+   {
+    "i": 16,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.3103384445875743,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 17,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.887373023065919,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 18,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.088894203703972,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 19,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 9.553871289261586,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 20,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 5.760108176122862,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 21,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.0154658685244284,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 22,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.7839346860048245,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 23,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.20726810292232087,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 24,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.3064354823375332,
+    "patches": 6,
+    "sigma": "L2"
+   },
+   {
+    "i": 25,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9202390181858093,
+    "patches": 6,
+    "sigma": "L2"
+   }
+  ],
+  "spreadByAltitude": [
+   {
+    "alt": 6.5,
+    "m": 0.8965617087616478
+   },
+   {
+    "alt": 3,
+    "m": 0.5751146365363092
+   },
+   {
+    "alt": 11,
+    "m": 0.6047240003482639
+   },
+   {
+    "alt": 5,
+    "m": 0.3664626423169063
+   },
+   {
+    "alt": 9,
+    "m": 0.5343746065671191
+   }
+  ]
+ },
+ {
+  "id": "P5",
+  "name": "fidelity-first",
+  "rule": "promotion is cheap to trigger, patching is not: the fidelity ladder does the work",
+  "thetaE": 0.05,
+  "thetaP": 0.95,
+  "patchBudget": 2,
+  "verdict": null,
+  "stats": {
+   "median": 0.5751146365363092,
+   "p90": 1.4449525951086157,
+   "worst": 1731.2370603223978,
+   "spreadPct": 92.17276570064728,
+   "passRate": 0.5918367346938775,
+   "evaluated": 49,
+   "passed": 29
+  },
+  "actions": {
+   "continue": 24,
+   "escalate": 1
+  },
+  "patches": 1,
+  "byProduction": {
+   "escalate-local": 1
+  },
+  "budgetSpent": 1598,
+  "iterations": 25,
+  "levels": {
+   "design": "L0",
+   "structure": "L1",
+   "geometry": "L0",
+   "mesh": "L2",
+   "aero": "L2",
+   "propulsion": "L1",
+   "trajectory": "L1",
+   "gnc": "L1",
+   "optimization": "L1"
+  },
+  "trajectory": [
+   {
+    "i": 1,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.5141998017111234,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 2,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.1583391916528913,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 3,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9181490449411642,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 4,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.32686351428169874,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 5,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.015,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 6,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.083289020665385,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 7,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.14418094334482104,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 8,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.3017327938293255,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 9,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.5954972111281996,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 10,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.411060783533725,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 11,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.4196012460993948,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 12,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1314.4259374027429,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 13,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.0922982122461817,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 14,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9408678996423522,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 15,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1453.1169229419293,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 16,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.3103384445875743,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 17,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.887373023065919,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 18,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.088894203703972,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 19,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 9.553871289261586,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 20,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 5.760108176122862,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 21,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.0154658685244284,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 22,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.7839346860048245,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 23,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.20726810292232087,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 24,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.3064354823375332,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 25,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9202390181858093,
+    "patches": 1,
+    "sigma": "L2"
+   }
+  ],
+  "spreadByAltitude": [
+   {
+    "alt": 6.5,
+    "m": 0.8965617087616478
+   },
+   {
+    "alt": 3,
+    "m": 0.5751146365363092
+   },
+   {
+    "alt": 11,
+    "m": 0.6047240003482639
+   },
+   {
+    "alt": 5,
+    "m": 0.3664626423169063
+   },
+   {
+    "alt": 9,
+    "m": 0.5343746065671191
+   }
+  ]
+ },
+ {
+  "id": "P6",
+  "name": "budget-bound",
+  "rule": "median <= 0.80 m with one patch allowed: repair once, then escalate",
+  "thetaE": 0.4,
+  "thetaP": 0.3,
+  "patchBudget": 1,
+  "verdict": null,
+  "stats": {
+   "median": 0.5751146365363092,
+   "p90": 1.4449525951086157,
+   "worst": 1731.2370603223978,
+   "spreadPct": 92.17276570064728,
+   "passRate": 0.5918367346938775,
+   "evaluated": 49,
+   "passed": 29
+  },
+  "actions": {
+   "continue": 2,
+   "escalate": 23
+  },
+  "patches": 1,
+  "byProduction": {
+   "replace-model": 1
+  },
+  "budgetSpent": 1598,
+  "iterations": 25,
+  "levels": {
+   "design": "L0",
+   "structure": "L1",
+   "geometry": "L0",
+   "mesh": "L2",
+   "aero": "L2",
+   "propulsion": "L1",
+   "trajectory": "L1",
+   "gnc": "L1",
+   "optimization": "L1"
+  },
+  "trajectory": [
+   {
+    "i": 1,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.5141998017111234,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 2,
+    "action": "continue",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.1583391916528913,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 3,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9181490449411642,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 4,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.32686351428169874,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 5,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.015,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 6,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.083289020665385,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 7,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.14418094334482104,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 8,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.3017327938293255,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 9,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.5954972111281996,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 10,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.411060783533725,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 11,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.4196012460993948,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 12,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1314.4259374027429,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 13,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.0922982122461817,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 14,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9408678996423522,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 15,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1453.1169229419293,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 16,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.3103384445875743,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 17,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.887373023065919,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 18,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.088894203703972,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 19,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 9.553871289261586,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 20,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 5.760108176122862,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 21,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 1.0154658685244284,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 22,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.7839346860048245,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 23,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.20726810292232087,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 24,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.3064354823375332,
+    "patches": 1,
+    "sigma": "L2"
+   },
+   {
+    "i": 25,
+    "action": "escalate",
+    "pd": 1,
+    "pz": 0.5,
+    "miss": 0.9202390181858093,
+    "patches": 1,
+    "sigma": "L2"
+   }
+  ],
+  "spreadByAltitude": [
+   {
+    "alt": 6.5,
+    "m": 0.8965617087616478
+   },
+   {
+    "alt": 3,
+    "m": 0.5751146365363092
+   },
+   {
+    "alt": 11,
+    "m": 0.6047240003482639
+   },
+   {
+    "alt": 5,
+    "m": 0.3664626423169063
+   },
+   {
+    "alt": 9,
+    "m": 0.5343746065671191
+   }
+  ]
+ }
+]

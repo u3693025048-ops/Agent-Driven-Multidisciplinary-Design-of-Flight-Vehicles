@@ -1,0 +1,411 @@
+{
+ "template": "L",
+ "levels": {
+  "design": "L0",
+  "structure": "L1",
+  "geometry": "L0",
+  "mesh": "L2",
+  "aero": "L1",
+  "propulsion": "L1",
+  "trajectory": "L1",
+  "gnc": "L1",
+  "optimization": "L1"
+ },
+ "guards": [],
+ "lagGeometry": false,
+ "design": {
+  "ln": 0.5,
+  "D": 0.203,
+  "Sf": 0.3078,
+  "xf": 3.32,
+  "lg": 1.9,
+  "dt": 0.075,
+  "wc": 19.54,
+  "kg": 4
+ },
+ "iteration": 4,
+ "budgetSpent": 24,
+ "budgetTotal": 400,
+ "patches": 1,
+ "hysteresisLeft": 0,
+ "sincePatch": 3,
+ "stalled": 2,
+ "rho": 0,
+ "prevJ": 0,
+ "designState": {
+  "x": {
+   "Sf": 0.3078,
+   "ln": 0.5,
+   "xf": 3.32
+  },
+  "g": {
+   "C2": -0.19053034459456264,
+   "C6": -0.9438648871628214,
+   "C8": 0,
+   "C9": -0.5
+  },
+  "m": {
+   "C2": 0.19053034459456264,
+   "C6": 0.9438648871628214,
+   "C8": 0,
+   "C9": 0.5
+  },
+  "J": 0,
+  "miss": 22.922660419665597,
+  "feasible": true
+ },
+ "processState": {
+  "Br": 376,
+  "sigma": "L1",
+  "rho": 0,
+  "nu": 2,
+  "tau": 2
+ },
+ "coupling": [
+  {
+   "id": "C2",
+   "weight": 1,
+   "phiD": 0,
+   "phiZ": 0,
+   "pd": 0,
+   "pz": 0
+  },
+  {
+   "id": "C6",
+   "weight": 1,
+   "phiD": 0,
+   "phiZ": 0,
+   "pd": 0,
+   "pz": 0
+  },
+  {
+   "id": "C8",
+   "weight": 1,
+   "phiD": 0,
+   "phiZ": 0,
+   "pd": 0,
+   "pz": 0
+  },
+  {
+   "id": "C9",
+   "weight": 1,
+   "phiD": 0,
+   "phiZ": 0,
+   "pd": 0,
+   "pz": 0
+  }
+ ],
+ "decision": {
+  "action": "continue",
+  "pd": 0,
+  "pz": 0,
+  "reason": "pd 0.000 < θe and pz 0.000 < θp",
+  "target": null
+ },
+ "audit": [
+  {
+   "seq": 1,
+   "at": "2026-12-12T15:19:15.028Z",
+   "iteration": 2,
+   "arm": "C",
+   "decision": {
+    "action": "patch",
+    "pd": 1,
+    "pz": 1,
+    "reason": "pz 1.000 ≥ θp 0.45",
+    "target": "C8"
+   },
+   "patch": {
+    "id": "π3",
+    "constraint": "C8",
+    "production": "revise-model",
+    "V": [
+     "gnc"
+    ],
+    "Eplus": [],
+    "Eminus": [],
+    "stigma": "L1",
+    "label": "restore the lateral authority lost between the command and the fin, and rebuild the control unit",
+    "unit": "gnc",
+    "revisions": [
+     {
+      "file": "Mission.mo",
+      "from": [
+       "autopilot.a_cmd = {0, a_cmd_b[2], -a_cmd_b[3]};",
+       "autopilot.a_meas = {0, a_meas_b[2], a_meas_b[3]};"
+      ],
+      "to": [
+       "autopilot.a_cmd = {0, -a_cmd_b[3], a_cmd_b[2]};",
+       "autopilot.a_meas = {0, a_meas_b[3], a_meas_b[2]};"
+      ]
+     }
+    ],
+    "cost": {
+     "switchCost": 2,
+     "migrateCost": 4,
+     "recompute": 12,
+     "total": 18
+    },
+    "revision": {
+     "file": "C:\\Users\\Lenovo\\Desktop\\SCI2\\code\\groups\\ab-S1-gate\\AIM7\\Mission.mo",
+     "from": [
+      "autopilot.a_cmd = {0, a_cmd_b[2], -a_cmd_b[3]};",
+      "autopilot.a_meas = {0, a_meas_b[2], a_meas_b[3]};"
+     ],
+     "to": [
+      "autopilot.a_cmd = {0, -a_cmd_b[3], a_cmd_b[2]};",
+      "autopilot.a_meas = {0, a_meas_b[3], a_meas_b[2]};"
+     ],
+     "rebuild": "\"C:\\Python314\\python.exe\" \"C:\\Users\\Lenovo\\Desktop\\SCI2\\code\\groups\\bench.py\" --group ab-S1-gate --mode build"
+    }
+   },
+   "revisionInstalled": {
+    "file": "C:\\Users\\Lenovo\\Desktop\\SCI2\\code\\groups\\ab-S1-gate\\AIM7\\Mission.mo",
+    "anchors": 2
+   },
+   "record": {
+    "feasible": true,
+    "violation": 0
+   },
+   "completed": true,
+   "completedAt": "2026-12-12T15:19:15.029Z"
+  }
+ ],
+ "lastRecord": {
+  "condition": {
+   "mach": 1.1,
+   "altitudeKm": 6.5
+  },
+  "design": {
+   "Sf": 0.3078,
+   "ln": 0.5,
+   "xf": 3.32
+  },
+  "levels": {},
+  "units": [
+   {
+    "id": "aero",
+    "level": "L1",
+    "digest": "bench",
+    "revised": true,
+    "validity": {
+     "mach": [
+      0.5,
+      4.5
+     ],
+     "altitudeKm": [
+      0,
+      20
+     ]
+    }
+   },
+   {
+    "id": "gnc",
+    "level": "L1",
+    "digest": "bench",
+    "revised": true,
+    "validity": {
+     "mach": [
+      0.5,
+      3
+     ],
+     "altitudeKm": [
+      0,
+      20
+     ]
+    }
+   },
+   {
+    "id": "propulsion",
+    "level": "L1",
+    "digest": "bench",
+    "revised": true,
+    "validity": {
+     "mach": [
+      0,
+      5
+     ],
+     "altitudeKm": [
+      0,
+      25
+     ]
+    }
+   }
+  ],
+  "constraints": [
+   {
+    "id": "C2",
+    "name": "actuator lag",
+    "short": "actuator lag",
+    "pair": "control",
+    "unit": "gnc",
+    "limit": "-",
+    "weight": 1,
+    "value": -0.19053034459456264,
+    "g": -0.19053034459456264,
+    "margin": 0.19053034459456264,
+    "phiD": 0,
+    "phiZ": 0,
+    "binding": false,
+    "measured": 1.4570453797297873,
+    "nominal": 1.4570453797297873
+   },
+   {
+    "id": "C6",
+    "name": "thrust misalignment",
+    "short": "thrust misalignment",
+    "pair": "propulsion",
+    "unit": "propulsion",
+    "limit": "-",
+    "weight": 1,
+    "value": -0.9438648871628214,
+    "g": -0.9438648871628214,
+    "margin": 0.9438648871628214,
+    "phiD": 0,
+    "phiZ": 0,
+    "binding": false,
+    "measured": 56.13511283717865,
+    "nominal": 56.13511283717865
+   },
+   {
+    "id": "C8",
+    "name": "lateral authority",
+    "short": "lateral authority",
+    "pair": "control",
+    "unit": "gnc",
+    "limit": "-",
+    "weight": 1,
+    "value": 0,
+    "g": 0,
+    "margin": 0,
+    "phiD": 0,
+    "phiZ": 0,
+    "binding": false,
+    "measured": 28.141574163490787,
+    "nominal": 28.141574163490787
+   },
+   {
+    "id": "C9",
+    "name": "channel pairing",
+    "short": "channel pairing",
+    "pair": "control",
+    "unit": "gnc",
+    "limit": "-",
+    "weight": 1,
+    "value": -0.5,
+    "g": -0.5,
+    "margin": 0.5,
+    "phiD": 0,
+    "phiZ": 0,
+    "binding": false,
+    "measured": 0,
+    "nominal": 0
+   }
+  ],
+  "J": 0,
+  "miss": 22.922660419665597,
+  "cep": 0,
+  "smPct": 0,
+  "violation": 0,
+  "feasible": true,
+  "sigma": "L1",
+  "promoted": [],
+  "process": {
+   "battery": {
+    "static": 7.166330355541569,
+    "headon": 13.273180753213941,
+    "cross06": 2650.981169176529,
+    "cross09": 3473.294655440979,
+    "lowq": 56.13511283717865,
+    "highq": 22.922660419665597
+   },
+   "matrix": {
+    "cases": 28,
+    "inside": 28,
+    "under10": 5,
+    "best": 2.011916825689011,
+    "worst": 3473.294655440979,
+    "median": 46.11142356270834
+   }
+  },
+  "cost": {
+   "l1": 6,
+   "ms": 9000
+  }
+ },
+ "history": [],
+ "invalidEvaluations": 0,
+ "l2Calls": 0,
+ "moduleStatus": {
+  "design": "ready",
+  "structure": "ready",
+  "geometry": "ready",
+  "mesh": "ready",
+  "aero": "ready",
+  "propulsion": "ready",
+  "trajectory": "ready",
+  "gnc": "ready",
+  "optimization": "ready"
+ },
+ "moduleStats": {
+  "design": {
+   "runs": 4,
+   "ms": 1000
+  },
+  "structure": {
+   "runs": 4,
+   "ms": 1000
+  },
+  "geometry": {
+   "runs": 4,
+   "ms": 1000
+  },
+  "mesh": {
+   "runs": 4,
+   "ms": 1000
+  },
+  "aero": {
+   "runs": 4,
+   "ms": 1000
+  },
+  "propulsion": {
+   "runs": 4,
+   "ms": 1000
+  },
+  "trajectory": {
+   "runs": 4,
+   "ms": 1000
+  },
+  "gnc": {
+   "runs": 4,
+   "ms": 1000
+  },
+  "optimization": {
+   "runs": 4,
+   "ms": 1000
+  }
+ },
+ "activeSet": [
+  "C2",
+  "C6",
+  "C8",
+  "C9"
+ ],
+ "pd": 0,
+ "pz": 0,
+ "pdAt": null,
+ "pzAt": null,
+ "revisionInstalled": {
+  "file": "C:\\Users\\Lenovo\\Desktop\\SCI2\\code\\groups\\ab-S1-gate\\AIM7\\Mission.mo",
+  "anchors": 2
+ },
+ "arm": "C",
+ "_attempted": [
+  {
+   "constraint": "C8",
+   "unit": "gnc",
+   "cleared": true,
+   "at": 1797088755028
+  }
+ ]
+}

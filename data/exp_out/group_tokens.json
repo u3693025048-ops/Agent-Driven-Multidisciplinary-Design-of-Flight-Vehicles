@@ -1,0 +1,474 @@
+[
+ {
+  "session": "0615c32d-ff80-4972-a855-e8c7980ed018",
+  "model": "deepseek-flash",
+  "provider": "deepseek-account",
+  "group": "abl-nogrammar",
+  "groupsSeen": {
+   "abl-nogrammar": 10
+  },
+  "tokens": {
+   "input": 55262,
+   "output": 60793,
+   "cacheRead": 3089920,
+   "total": 116055
+  },
+  "toolCalls": 53,
+  "topTools": [
+   [
+    "pwsh",
+    23
+   ],
+   [
+    "read",
+    17
+   ],
+   [
+    "write",
+    6
+   ],
+   [
+    "job_output",
+    3
+   ],
+   [
+    "edit",
+    3
+   ],
+   [
+    "todo_write",
+    1
+   ]
+  ],
+  "wallSeconds": 506
+ },
+ {
+  "session": "6a3950ed-f5d0-4057-a89c-2757c23d7dac",
+  "model": "deepseek-flash",
+  "provider": "deepseek-account",
+  "group": "abl-nopz",
+  "groupsSeen": {
+   "abl-nopz": 1
+  },
+  "tokens": {
+   "input": 85297,
+   "output": 93758,
+   "cacheRead": 4520832,
+   "total": 179055
+  },
+  "toolCalls": 60,
+  "topTools": [
+   [
+    "pwsh",
+    37
+   ],
+   [
+    "read",
+    7
+   ],
+   [
+    "edit",
+    7
+   ],
+   [
+    "write",
+    4
+   ],
+   [
+    "job_output",
+    3
+   ],
+   [
+    "load_workspace_dependencies",
+    1
+   ]
+  ],
+  "wallSeconds": 730
+ },
+ {
+  "session": "session-199b5a13-8ce9-472c-8f76-865413c57a0a",
+  "model": "deepseek-flash",
+  "provider": "deepseek-account",
+  "group": "agent-F1",
+  "groupsSeen": {
+   "agent-F1": 5,
+   "dyn-F1": 2,
+   "agent-F5": 2,
+   "dyn-F5": 1,
+   "argument": 1,
+   "base-M1": 2,
+   "base-M2": 2,
+   "agent-M1": 1,
+   "dyn-M1": 1,
+   "agent-M2": 1,
+   "dyn-M2": 1
+  },
+  "tokens": {
+   "input": 5751561,
+   "output": 1572917,
+   "cacheRead": 1113100543,
+   "total": 7324478
+  },
+  "toolCalls": 2371,
+  "topTools": [
+   [
+    "pwsh",
+    1480
+   ],
+   [
+    "write",
+    289
+   ],
+   [
+    "edit",
+    208
+   ],
+   [
+    "read",
+    113
+   ],
+   [
+    "present",
+    96
+   ],
+   [
+    "read_image",
+    86
+   ]
+  ],
+  "wallSeconds": 115658
+ },
+ {
+  "session": "a463d604-790e-4a69-bd70-541e5b583013",
+  "model": "deepseek-flash",
+  "provider": "deepseek-account",
+  "group": "agent-F5",
+  "groupsSeen": {
+   "agent-F5": 4
+  },
+  "tokens": {
+   "input": 29674,
+   "output": 28422,
+   "cacheRead": 987520,
+   "total": 58096
+  },
+  "toolCalls": 34,
+  "topTools": [
+   [
+    "read",
+    18
+   ],
+   [
+    "pwsh",
+    12
+   ],
+   [
+    "edit",
+    1
+   ],
+   [
+    "grep",
+    1
+   ],
+   [
+    "job_output",
+    1
+   ],
+   [
+    "write",
+    1
+   ]
+  ],
+  "wallSeconds": 247
+ },
+ {
+  "session": "883c05cf-7dba-4fb9-b8b5-a7bc3762ab21",
+  "model": "deepseek-flash",
+  "provider": "deepseek-account",
+  "group": "agent-M1",
+  "groupsSeen": {
+   "agent-M1": 7
+  },
+  "tokens": {
+   "input": 27567,
+   "output": 30837,
+   "cacheRead": 1394816,
+   "total": 58404
+  },
+  "toolCalls": 39,
+  "topTools": [
+   [
+    "pwsh",
+    17
+   ],
+   [
+    "read",
+    11
+   ],
+   [
+    "job_output",
+    6
+   ],
+   [
+    "edit",
+    3
+   ],
+   [
+    "write",
+    2
+   ]
+  ],
+  "wallSeconds": 284
+ },
+ {
+  "session": "66e86d09-407f-4508-93c7-3a21e2535c59",
+  "model": "deepseek-flash",
+  "provider": "deepseek-account",
+  "group": "agent-M2",
+  "groupsSeen": {
+   "agent-M2": 7,
+   "C": 1
+  },
+  "tokens": {
+   "input": 30212,
+   "output": 60071,
+   "cacheRead": 2061824,
+   "total": 90283
+  },
+  "toolCalls": 37,
+  "topTools": [
+   [
+    "pwsh",
+    21
+   ],
+   [
+    "write",
+    5
+   ],
+   [
+    "read",
+    3
+   ],
+   [
+    "edit",
+    3
+   ],
+   [
+    "grep",
+    2
+   ],
+   [
+    "todo_write",
+    2
+   ]
+  ],
+  "wallSeconds": 587
+ },
+ {
+  "session": "b65ad619-9cf7-464f-ad59-18e53f85a6e5",
+  "model": "deepseek-flash",
+  "provider": "deepseek-account",
+  "group": "dyn-F5",
+  "groupsSeen": {
+   "dyn-F5": 4
+  },
+  "tokens": {
+   "input": 51471,
+   "output": 35201,
+   "cacheRead": 1312896,
+   "total": 86672
+  },
+  "toolCalls": 30,
+  "topTools": [
+   [
+    "pwsh",
+    18
+   ],
+   [
+    "read",
+    6
+   ],
+   [
+    "job_output",
+    3
+   ],
+   [
+    "write",
+    2
+   ],
+   [
+    "edit",
+    1
+   ]
+  ],
+  "wallSeconds": 247
+ },
+ {
+  "session": "2653821f-a9d9-487c-8fa1-b8f33dafbd1c",
+  "model": "deepseek-flash",
+  "provider": "deepseek-account",
+  "group": "dyn-M1",
+  "groupsSeen": {
+   "dyn-M1": 2
+  },
+  "tokens": {
+   "input": 47144,
+   "output": 70744,
+   "cacheRead": 2236160,
+   "total": 117888
+  },
+  "toolCalls": 38,
+  "topTools": [
+   [
+    "pwsh",
+    22
+   ],
+   [
+    "read",
+    10
+   ],
+   [
+    "write",
+    3
+   ],
+   [
+    "edit",
+    2
+   ],
+   [
+    "job_output",
+    1
+   ]
+  ],
+  "wallSeconds": 571
+ },
+ {
+  "session": "5bd3346a-e676-4e57-bb5a-02fed92a84c4",
+  "model": "kimi-k3.1-pro",
+  "provider": "moonshotai-cn",
+  "group": "dyn-M1-kimi",
+  "groupsSeen": {
+   "dyn-M1-kimi": 7
+  },
+  "tokens": {
+   "input": 3682,
+   "output": 15175,
+   "cacheRead": 1151232,
+   "total": 18857
+  },
+  "toolCalls": 41,
+  "topTools": [
+   [
+    "read",
+    16
+   ],
+   [
+    "pwsh",
+    15
+   ],
+   [
+    "todo_write",
+    3
+   ],
+   [
+    "write",
+    2
+   ],
+   [
+    "create_goal",
+    1
+   ],
+   [
+    "glob",
+    1
+   ]
+  ],
+  "wallSeconds": 600
+ },
+ {
+  "session": "7388602b-913c-48a1-8c63-f18134d90ed3",
+  "model": "qwen4-max",
+  "provider": "qwen",
+  "group": "dyn-M1-qwen",
+  "groupsSeen": {
+   "dyn-M1-qwen": 5
+  },
+  "tokens": {
+   "input": 115566,
+   "output": 50885,
+   "cacheRead": 2666240,
+   "total": 166451
+  },
+  "toolCalls": 53,
+  "topTools": [
+   [
+    "read",
+    19
+   ],
+   [
+    "pwsh",
+    13
+   ],
+   [
+    "job_output",
+    10
+   ],
+   [
+    "todo_write",
+    4
+   ],
+   [
+    "edit",
+    3
+   ],
+   [
+    "write",
+    2
+   ]
+  ],
+  "wallSeconds": 716
+ },
+ {
+  "session": "2c8b3bcf-6907-40f2-9efe-c6ee23862bee",
+  "model": "deepseek-flash",
+  "provider": "deepseek-account",
+  "group": "dyn-M2",
+  "groupsSeen": {
+   "dyn-M2": 4
+  },
+  "tokens": {
+   "input": 100079,
+   "output": 124379,
+   "cacheRead": 13048960,
+   "total": 224458
+  },
+  "toolCalls": 105,
+  "topTools": [
+   [
+    "pwsh",
+    56
+   ],
+   [
+    "read",
+    17
+   ],
+   [
+    "job_output",
+    12
+   ],
+   [
+    "write",
+    10
+   ],
+   [
+    "edit",
+    9
+   ],
+   [
+    "working_directory",
+    1
+   ]
+  ],
+  "wallSeconds": 1062
+ }
+]

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Missile MDO orchestration",
+    "description": "Nine disciplinary capability plugins and a dual-state dynamic orchestration controller for guided-missile multidisciplinary design: continue, patch or escalate is decided from the design state and the process state, recorded before execution, and applied as a minimal patch of the workflow graph.",
+    "detail": "docs/DETAIL.md"
+  }
+}
