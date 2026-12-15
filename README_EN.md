@@ -1,7 +1,7 @@
 # SCI2 release: typed repair table and design-gate contract
 
 Code, models, data and raw logs for the manuscript *A Typed Repair Table and Design-Gate
-Contract for Agent-Driven Multidisciplinary Design of Flight Vehicles*. Release v1.2, 15 December 2026.
+Contract for Agent-Driven Multidisciplinary Design of Flight Vehicles*. Release v1.3, 15 December 2026.
 
 ## What is in this release
 

@@ -32,5 +32,55 @@
   "model": "none (model-free)",
   "seeds": "24 seed indices; see e3_seeds.json"
  },
- "snapshot_note": "The providers expose model identifiers but no immutable snapshot ID through the chat endpoint. The model strings above, the prompt files in the release, and the per-run record fingerprints identify the behaviour. The raw completion text was not retained in the v1.1.1 records; v1.2 adds per-run record fingerprints (response action sequences) and prompt/file hashes."
+ "snapshot_note": "The chat endpoints expose model identifiers but no immutable snapshot ID or system fingerprint. The provider catalog IDs, creation times, chat-response model strings, prompt files and per-run record fingerprints above identify the models and behaviour; no request-level pinning is claimed.",
+ "provider_snapshots": {
+  "retrieved_utc": "2026-12-15T15:06:00Z",
+  "method": "GET /models plus a one-token chat probe for each model, same date",
+  "models": {
+   "deepseek-v4.1-flash": {
+    "provider": "Alibaba Cloud DashScope",
+    "chat_response_model": "deepseek-v4.1-flash",
+    "provider_catalog_ids": [
+     {
+      "id": "deepseek-v4.1-flash",
+      "created": "2026-12-03T06:12:41Z"
+     },
+     {
+      "id": "deepseek-v4.1-flash-1214",
+      "created": "2026-12-15T02:00:44Z"
+     }
+    ],
+    "request_alias_used": "deepseek-v4.1-flash",
+    "snapshot_status": "catalog ID and creation times recorded; provider does not expose an immutable per-request snapshot or system fingerprint"
+   },
+   "qwen3.8-flash": {
+    "provider": "Alibaba Cloud DashScope",
+    "chat_response_model": "qwen3.8-flash",
+    "provider_catalog_ids": [
+     {
+      "id": "qwen3.8-flash",
+      "created": "2026-11-04T13:07:52Z"
+     },
+     {
+      "id": "cmaas-qwen3.8-flash",
+      "created": "2026-11-12T06:36:11Z"
+     }
+    ],
+    "request_alias_used": "qwen3.8-flash",
+    "snapshot_status": "catalog ID and creation times recorded; provider does not expose an immutable per-request snapshot or system fingerprint"
+   },
+   "kimi-k3.1-pro": {
+    "provider": "Moonshot API",
+    "chat_response_model": "kimi-k3.1-pro",
+    "provider_catalog_ids": [
+     {
+      "id": "kimi-k3.1-pro",
+      "created": "2026-12-15T03:31:44Z"
+     }
+    ],
+    "request_alias_used": "kimi-k3.1-pro",
+    "snapshot_status": "catalog ID and creation time recorded; provider does not expose an immutable per-request snapshot or system fingerprint"
+   }
+  }
+ }
 }

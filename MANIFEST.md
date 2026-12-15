@@ -1,11 +1,11 @@
 # MANIFEST
 
 files: 821
-total: 25.6 MB
+total: 25.5 MB
 
 - MANIFEST.md (file): 1 files
 - README.md (file): 1 files
-- README_EN.md: 1 files
+- README_EN.md (file): 1 files
 - RELEASE_NOTES.md (file): 1 files
 - VERSION (file): 1 files
 - checksums.sha256 (file): 1 files

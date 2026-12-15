@@ -12,10 +12,14 @@ This release records what is needed to trace every reported number.
 | Reflection baseline | `deepseek-v4.1-flash` | Alibaba Cloud DashScope | 0 | disabled | 14-15 December 2026 |
 | E3 simulation | model-free | n/a | n/a | n/a | n/a |
 
-The chat endpoints expose model identifiers but no immutable snapshot ID. The model
-strings above, the prompt files, and the per-run fingerprints identify behaviour. Exact
-prompt text is in `code/exp/battery/driver.py` and `code/exp/battery/as_run/`; SHA-256
-of the runner files:
+The chat endpoints expose model identifiers but no immutable snapshot ID or system
+fingerprint. On 15 December 2026 we retrieved each provider's model catalog and made a
+one-token probe; the catalog IDs, creation times and chat-response model strings are in
+`MODEL_VERSIONS.json`. The catalog lists a dated `deepseek-v4.1-flash-1214` variant;
+requests used the base alias `deepseek-v4.1-flash`, and the chat response reported that
+base ID. We record both and do not claim request-level pinning. The prompt files and the
+per-run fingerprints identify behaviour. Exact prompt text is in
+`code/exp/battery/driver.py` and `code/exp/battery/as_run/`; SHA-256 of the runner files:
 
 | File | SHA-256 |
 |---|---|

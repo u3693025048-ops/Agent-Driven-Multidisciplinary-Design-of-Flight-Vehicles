@@ -1,5 +1,20 @@
 # Release notes
 
+## v1.3 (2026-12-15)
+
+Revision accompanying the fourth-round response (minor revision). No experiment was
+re-run; the 372 run records and their fingerprints are unchanged from v1.2.
+
+- `docs/MODEL_VERSIONS.json` records, for each model name, the provider, the catalog
+  IDs and creation times retrieved on 15 December 2026, the chat-response model string,
+  and that the provider exposes no immutable per-request snapshot or system fingerprint.
+  A dated `deepseek-v4.1-flash-1214` catalog entry is recorded alongside the base alias
+  used in the runs.
+- `docs/PROVENANCE.md` states the same snapshot status and does not claim request-level
+  pinning.
+- `docs/REFERENCE_CHECK.md`, `RUN_FINGERPRINTS.tsv` and `MAIN_BATTERY_STATS.json` are
+  unchanged from v1.2.
+- The v1.2 archive remains available and its tag/commit are unchanged.
 ## v1.2 (2026-12-15)
 
 Revision accompanying the third-round response.
