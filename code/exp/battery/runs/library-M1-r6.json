@@ -1,0 +1,57 @@
+{
+ "run": "library-M1-r6",
+ "arm": "library",
+ "scenario": "M1",
+ "rep": 6,
+ "success": true,
+ "stats": {
+  "proposals": 3,
+  "refusals": 0,
+  "executions": 3,
+  "inspections": 0,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 13840,
+  "completion": 533
+ },
+ "wall_s": 212.9,
+ "steps": [
+  {
+   "step": 0,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 1,
+   "action": "failed",
+   "why": "anchor absent: parameter Real Kq = 6.0"
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C8",
+   "success": true,
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   }
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 28,
+   "under10": 5,
+   "best": 2.01
+  },
+  "feasible": true
+ }
+}

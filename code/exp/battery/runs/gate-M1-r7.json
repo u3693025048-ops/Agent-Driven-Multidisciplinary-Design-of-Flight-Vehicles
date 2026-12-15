@@ -1,0 +1,112 @@
+{
+ "run": "gate-M1-r7",
+ "arm": "gate",
+ "scenario": "M1",
+ "rep": 7,
+ "success": false,
+ "stats": {
+  "proposals": 7,
+  "refusals": 2,
+  "executions": 5,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {
+   "G1": 2
+  }
+ },
+ "tokens": {
+  "prompt": 56557,
+  "completion": 927
+ },
+ "wall_s": 245.0,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 3,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 4,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 5,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 6,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 7,
+   "action": "refused-G1",
+   "constraint": "C6"
+  },
+  {
+   "step": 8,
+   "action": "refused-G1",
+   "constraint": "C6"
+  },
+  {
+   "step": 9,
+   "action": "read-refused",
+   "file": "Propulsion.mo"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 17,
+   "under10": 0,
+   "best": 1228.96
+  },
+  "feasible": false
+ }
+}

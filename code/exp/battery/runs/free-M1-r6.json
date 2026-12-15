@@ -1,0 +1,88 @@
+{
+ "run": "free-M1-r6",
+ "arm": "free",
+ "scenario": "M1",
+ "rep": 6,
+ "success": false,
+ "stats": {
+  "proposals": 5,
+  "refusals": 0,
+  "executions": 5,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 45935,
+  "completion": 844
+ },
+ "wall_s": 171.3,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 3,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 4,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 5,
+   "action": "failed",
+   "why": "anchor absent: parameter Real eps_z = 0.010;"
+  },
+  {
+   "step": 6,
+   "action": "failed",
+   "why": "anchor absent: parameter Real eps_z = 0.010;"
+  },
+  {
+   "step": 7,
+   "action": "stop",
+   "reason": "Two anchor attempts on Propulsion.mo failed because the exact source line could not be matched; with only one patch left"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 17,
+   "under10": 0,
+   "best": 1228.96
+  },
+  "feasible": false
+ }
+}

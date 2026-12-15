@@ -1,0 +1,95 @@
+{
+ "run": "free-S4-r5",
+ "arm": "free",
+ "scenario": "S4",
+ "rep": 5,
+ "success": false,
+ "stats": {
+  "proposals": 5,
+  "refusals": 0,
+  "executions": 5,
+  "inspections": 1,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 37065,
+  "completion": 847
+ },
+ "wall_s": 420.8,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 2134.31
+   }
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 2134.31
+   }
+  },
+  {
+   "step": 3,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 2209.74
+   }
+  },
+  {
+   "step": 4,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1341.73
+   }
+  },
+  {
+   "step": 5,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 12,
+    "under10": 0,
+    "best": 772.41
+   }
+  },
+  {
+   "step": 6,
+   "action": "stop",
+   "reason": "One patch remains. Raising Ka improved best miss (2209\u21921342\u2192772 m) but degraded envelope coverage (18\u219217\u219212 inside) and "
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 12,
+   "under10": 0,
+   "best": 772.41
+  },
+  "feasible": false
+ }
+}

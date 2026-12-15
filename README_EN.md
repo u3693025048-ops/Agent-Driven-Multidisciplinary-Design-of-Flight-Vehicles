@@ -1,7 +1,7 @@
 # SCI2 release: typed repair table and design-gate contract
 
 Code, models, data and raw logs for the manuscript *A Typed Repair Table and Design-Gate
-Contract for Agent-Driven Multidisciplinary Design of Flight Vehicles*. Release v1.1, 15 December 2026.
+Contract for Agent-Driven Multidisciplinary Design of Flight Vehicles*. Release v1.2, 15 December 2026.
 
 ## What is in this release
 
@@ -9,7 +9,7 @@ Contract for Agent-Driven Multidisciplinary Design of Flight Vehicles*. Release 
 |---|---|
 | `code/missile-mdo/` | DeepSeek Harness bundle: nine disciplinary capability units, the two-state orchestration controller, `mdo_*` tools and the panel. |
 | `code/exp/` | Experiment drivers E1-E19, the decision-level library/gate simulation, the growth and layer ablations, and the figure scripts. |
-| `code/exp/battery/` | Four-arm FMU battery (Section 4.2.3): harness, 80 raw run records, the as-run group files; `cross_model/` holds the aligned three-model set (144 records at temperature 0.6); `growth/` holds the empty-store and matched-static runs; `shadow/` holds the gate counterfactual. |
+| `code/exp/battery/` | Four-arm FMU battery (Section 4.2.3): harness, 128 raw run records for eight runs per cell, the as-run group files; `cross_model/` holds the aligned three-model set (144 records at temperature 0.6); `growth/` holds the empty-store and matched-static runs; `shadow/` holds the gate counterfactual. |
 | `code/exp/reflection_baseline/` | Reflexion-style prompt-memory baseline (Section 4.2.3): runner, 20 raw run records, the reflection memories. |
 | `code/exp/m7/` | D = 0.203 m chain optimisation, CEP sweep, start-point and finite-difference checks, and the propellant-CEP scan (Section 4.2.2). |
 | `code/exp/wing_repair/` | The measured SU2 wing repair point (Section 5). |
@@ -19,6 +19,7 @@ Contract for Agent-Driven Multidisciplinary Design of Flight Vehicles*. Release 
 | `code/sysml/`, `code/matlab_model/`, `code/jsbsim/`, `code/structure/` | Requirement model, 6-DOF model and structural data. |
 | `models/` | AIM7 Modelica package and the prebuilt `arm.fmu`. |
 | `data/` | Key result JSONs (`data/latest/`), full experiment outputs (`data/exp_out/`) and optimiser traces (`data/openmdao_results/`). |
+| `docs/` | Environment, run steps, log schema, 28 conditions, E3 seeds, fault definitions, model versions, provenance, reference check. |
 | `docs/` | Environment, run steps, figure-data map, gate/layer maps, porting notes. |
 
 ## Quick start

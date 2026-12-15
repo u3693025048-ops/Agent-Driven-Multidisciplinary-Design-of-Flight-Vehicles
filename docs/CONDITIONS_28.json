@@ -1,0 +1,286 @@
+{
+ "n": 28,
+ "note": "28-condition matrix (4 launch points x 7 target motions) used by the repair battery; identical to code/groups/measure.py LAUNCHES x MOTIONS and Table A16.",
+ "conditions": [
+  {
+   "launch_altitude_km": 6.5,
+   "launch_mach": 1.1,
+   "target_motion": "static",
+   "target_velocity_body_m_s": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 6.5,
+   "launch_mach": 1.1,
+   "target_motion": "head-on 0.9",
+   "target_velocity_body_m_s": [
+    -288.0,
+    0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 6.5,
+   "launch_mach": 1.1,
+   "target_motion": "receding 0.9",
+   "target_velocity_body_m_s": [
+    288.0,
+    0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 6.5,
+   "launch_mach": 1.1,
+   "target_motion": "climb 100",
+   "target_velocity_body_m_s": [
+    0,
+    0,
+    100
+   ]
+  },
+  {
+   "launch_altitude_km": 6.5,
+   "launch_mach": 1.1,
+   "target_motion": "dive 100",
+   "target_velocity_body_m_s": [
+    0,
+    0,
+    -100
+   ]
+  },
+  {
+   "launch_altitude_km": 6.5,
+   "launch_mach": 1.1,
+   "target_motion": "crossing 0.6",
+   "target_velocity_body_m_s": [
+    0,
+    192.0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 6.5,
+   "launch_mach": 1.1,
+   "target_motion": "crossing 0.9",
+   "target_velocity_body_m_s": [
+    0,
+    288.0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 6.5,
+   "launch_mach": 1.4,
+   "target_motion": "static",
+   "target_velocity_body_m_s": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 6.5,
+   "launch_mach": 1.4,
+   "target_motion": "head-on 0.9",
+   "target_velocity_body_m_s": [
+    -288.0,
+    0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 6.5,
+   "launch_mach": 1.4,
+   "target_motion": "receding 0.9",
+   "target_velocity_body_m_s": [
+    288.0,
+    0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 6.5,
+   "launch_mach": 1.4,
+   "target_motion": "climb 100",
+   "target_velocity_body_m_s": [
+    0,
+    0,
+    100
+   ]
+  },
+  {
+   "launch_altitude_km": 6.5,
+   "launch_mach": 1.4,
+   "target_motion": "dive 100",
+   "target_velocity_body_m_s": [
+    0,
+    0,
+    -100
+   ]
+  },
+  {
+   "launch_altitude_km": 6.5,
+   "launch_mach": 1.4,
+   "target_motion": "crossing 0.6",
+   "target_velocity_body_m_s": [
+    0,
+    192.0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 6.5,
+   "launch_mach": 1.4,
+   "target_motion": "crossing 0.9",
+   "target_velocity_body_m_s": [
+    0,
+    288.0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 9.0,
+   "launch_mach": 0.7,
+   "target_motion": "static",
+   "target_velocity_body_m_s": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 9.0,
+   "launch_mach": 0.7,
+   "target_motion": "head-on 0.9",
+   "target_velocity_body_m_s": [
+    -288.0,
+    0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 9.0,
+   "launch_mach": 0.7,
+   "target_motion": "receding 0.9",
+   "target_velocity_body_m_s": [
+    288.0,
+    0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 9.0,
+   "launch_mach": 0.7,
+   "target_motion": "climb 100",
+   "target_velocity_body_m_s": [
+    0,
+    0,
+    100
+   ]
+  },
+  {
+   "launch_altitude_km": 9.0,
+   "launch_mach": 0.7,
+   "target_motion": "dive 100",
+   "target_velocity_body_m_s": [
+    0,
+    0,
+    -100
+   ]
+  },
+  {
+   "launch_altitude_km": 9.0,
+   "launch_mach": 0.7,
+   "target_motion": "crossing 0.6",
+   "target_velocity_body_m_s": [
+    0,
+    192.0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 9.0,
+   "launch_mach": 0.7,
+   "target_motion": "crossing 0.9",
+   "target_velocity_body_m_s": [
+    0,
+    288.0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 9.0,
+   "launch_mach": 1.1,
+   "target_motion": "static",
+   "target_velocity_body_m_s": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 9.0,
+   "launch_mach": 1.1,
+   "target_motion": "head-on 0.9",
+   "target_velocity_body_m_s": [
+    -288.0,
+    0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 9.0,
+   "launch_mach": 1.1,
+   "target_motion": "receding 0.9",
+   "target_velocity_body_m_s": [
+    288.0,
+    0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 9.0,
+   "launch_mach": 1.1,
+   "target_motion": "climb 100",
+   "target_velocity_body_m_s": [
+    0,
+    0,
+    100
+   ]
+  },
+  {
+   "launch_altitude_km": 9.0,
+   "launch_mach": 1.1,
+   "target_motion": "dive 100",
+   "target_velocity_body_m_s": [
+    0,
+    0,
+    -100
+   ]
+  },
+  {
+   "launch_altitude_km": 9.0,
+   "launch_mach": 1.1,
+   "target_motion": "crossing 0.6",
+   "target_velocity_body_m_s": [
+    0,
+    192.0,
+    0
+   ]
+  },
+  {
+   "launch_altitude_km": 9.0,
+   "launch_mach": 1.1,
+   "target_motion": "crossing 0.9",
+   "target_velocity_body_m_s": [
+    0,
+    288.0,
+    0
+   ]
+  }
+ ]
+}

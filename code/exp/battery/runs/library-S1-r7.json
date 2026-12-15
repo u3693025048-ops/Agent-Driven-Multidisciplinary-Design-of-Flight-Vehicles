@@ -1,0 +1,45 @@
+{
+ "run": "library-S1-r7",
+ "arm": "library",
+ "scenario": "S1",
+ "rep": 7,
+ "success": false,
+ "stats": {
+  "proposals": 2,
+  "refusals": 0,
+  "executions": 2,
+  "inspections": 0,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 13453,
+  "completion": 428
+ },
+ "wall_s": 81.0,
+ "steps": [
+  {
+   "step": 0,
+   "action": "failed",
+   "why": "anchor absent: parameter Real eps_z = 0.010"
+  },
+  {
+   "step": 1,
+   "action": "failed",
+   "why": "anchor absent: parameter Real tauServo = 0.165"
+  },
+  {
+   "step": 2,
+   "action": "stop",
+   "reason": "The library anchors for C2 and C6 are absent from the current sources (tauServo is already 0.055, eps_z is already 0, Kq"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 20,
+   "under10": 0,
+   "best": 1625.89
+  },
+  "feasible": false
+ }
+}

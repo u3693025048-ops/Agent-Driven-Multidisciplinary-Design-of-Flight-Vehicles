@@ -1,0 +1,36 @@
+{
+ "main_battery": {
+  "model": "deepseek-v4.1-flash",
+  "provider": "Alibaba Cloud DashScope",
+  "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+  "temperature": 0.0,
+  "thinking": false,
+  "dates": "2026-12-14 to 2026-12-15"
+ },
+ "cross_model": {
+  "models": [
+   "deepseek-v4.1-flash",
+   "qwen3.8-flash",
+   "kimi-k3.1-pro"
+  ],
+  "providers": [
+   "Alibaba Cloud DashScope",
+   "Alibaba Cloud DashScope",
+   "Moonshot API"
+  ],
+  "temperature": 0.6,
+  "thinking": false,
+  "dates": "2026-12-14 to 2026-12-15"
+ },
+ "reflection_baseline": {
+  "model": "deepseek-v4.1-flash",
+  "provider": "Alibaba Cloud DashScope",
+  "temperature": 0.0,
+  "thinking": false
+ },
+ "e3_simulation": {
+  "model": "none (model-free)",
+  "seeds": "24 seed indices; see e3_seeds.json"
+ },
+ "snapshot_note": "The providers expose model identifiers but no immutable snapshot ID through the chat endpoint. The model strings above, the prompt files in the release, and the per-run record fingerprints identify the behaviour. The raw completion text was not retained in the v1.1.1 records; v1.2 adds per-run record fingerprints (response action sequences) and prompt/file hashes."
+}

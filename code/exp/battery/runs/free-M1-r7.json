@@ -1,0 +1,93 @@
+{
+ "run": "free-M1-r7",
+ "arm": "free",
+ "scenario": "M1",
+ "rep": 7,
+ "success": false,
+ "stats": {
+  "proposals": 5,
+  "refusals": 0,
+  "executions": 5,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 50276,
+  "completion": 976
+ },
+ "wall_s": 143.5,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 3,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 4,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 5,
+   "action": "failed",
+   "why": "anchor absent:     parameter Real eps_z = 0.010;"
+  },
+  {
+   "step": 6,
+   "action": "failed",
+   "why": "anchor absent:     parameter Real eps_z = 0.010;"
+  },
+  {
+   "step": 7,
+   "action": "read-refused",
+   "file": "Propulsion.mo"
+  },
+  {
+   "step": 8,
+   "action": "stop",
+   "reason": "Read budget exhausted and the only remaining patch slot cannot be used safely: the Propulsion.mo anchor for eps_z was re"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 17,
+   "under10": 0,
+   "best": 1228.96
+  },
+  "feasible": false
+ }
+}

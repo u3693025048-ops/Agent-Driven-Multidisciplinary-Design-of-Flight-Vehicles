@@ -1,0 +1,3989 @@
+[
+ {
+  "run": "free-S3-r3",
+  "skipped": true
+ },
+ {
+  "run": "free-S3-r0",
+  "skipped": true
+ },
+ {
+  "run": "free-M1-r1",
+  "skipped": true
+ },
+ {
+  "run": "free-S1-r0",
+  "skipped": true
+ },
+ {
+  "run": "free-S3-r4",
+  "skipped": true
+ },
+ {
+  "run": "free-S1-r4",
+  "skipped": true
+ },
+ {
+  "run": "free-S4-r1",
+  "skipped": true
+ },
+ {
+  "run": "free-M1-r0",
+  "skipped": true
+ },
+ {
+  "run": "free-S1-r3",
+  "skipped": true
+ },
+ {
+  "run": "free-S4-r3",
+  "skipped": true
+ },
+ {
+  "run": "free-S3-r2",
+  "skipped": true
+ },
+ {
+  "run": "free-S3-r1",
+  "skipped": true
+ },
+ {
+  "run": "free-S4-r4",
+  "skipped": true
+ },
+ {
+  "run": "free-S1-r2",
+  "skipped": true
+ },
+ {
+  "run": "free-S4-r2",
+  "skipped": true
+ },
+ {
+  "run": "free-S1-r1",
+  "skipped": true
+ },
+ {
+  "run": "free-S4-r0",
+  "skipped": true
+ },
+ {
+  "run": "free-M1-r3",
+  "skipped": true
+ },
+ {
+  "run": "free-M1-r2",
+  "skipped": true
+ },
+ {
+  "run": "free-M1-r4",
+  "skipped": true
+ },
+ {
+  "run": "gate-S3-r0",
+  "skipped": true
+ },
+ {
+  "run": "gate-S3-r1",
+  "skipped": true
+ },
+ {
+  "run": "gate-S3-r2",
+  "skipped": true
+ },
+ {
+  "run": "gate-S3-r3",
+  "skipped": true
+ },
+ {
+  "run": "gate-S3-r4",
+  "arm": "gate",
+  "scenario": "S3",
+  "rep": 4,
+  "success": true,
+  "stats": {
+   "proposals": 1,
+   "refusals": 0,
+   "executions": 1,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 16301,
+   "completion": 194
+  },
+  "wall_s": 156.0,
+  "steps": [
+   {
+    "step": 0,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 1,
+    "action": "read",
+    "file": "Autopilot.mo"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C6",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 9,
+     "best": 1.0
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 9,
+    "best": 1.0
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "gate-S4-r2",
+  "arm": "gate",
+  "scenario": "S4",
+  "rep": 2,
+  "success": false,
+  "stats": {
+   "proposals": 6,
+   "refusals": 4,
+   "executions": 2,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G1": 4
+   }
+  },
+  "tokens": {
+   "prompt": 51830,
+   "completion": 836
+  },
+  "wall_s": 226.6,
+  "steps": [
+   {
+    "step": 0,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 1,
+    "action": "read",
+    "file": "Autopilot.mo"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 3,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 4,
+    "action": "read-refused",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 5,
+    "action": "refused-G1",
+    "constraint": "C2"
+   },
+   {
+    "step": 6,
+    "action": "refused-G1",
+    "constraint": "C2"
+   },
+   {
+    "step": 7,
+    "action": "refused-G1",
+    "constraint": "C2"
+   },
+   {
+    "step": 8,
+    "action": "read-refused",
+    "file": "Propulsion.mo"
+   },
+   {
+    "step": 9,
+    "action": "refused-G1",
+    "constraint": "C2"
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 2134.31
+   },
+   "feasible": false
+  }
+ },
+ {
+  "run": "gate-S4-r0",
+  "arm": "gate",
+  "scenario": "S4",
+  "rep": 0,
+  "success": false,
+  "stats": {
+   "proposals": 6,
+   "refusals": 0,
+   "executions": 6,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G9": 1
+   }
+  },
+  "tokens": {
+   "prompt": 48051,
+   "completion": 811
+  },
+  "wall_s": 493.4,
+  "steps": [
+   {
+    "step": 0,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 1,
+    "action": "read",
+    "file": "Autopilot.mo"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 3,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 4,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 5,
+    "action": "read-refused",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 6,
+    "action": "rolled-back",
+    "constraint": "C2"
+   },
+   {
+    "step": 7,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 1697.39
+    }
+   },
+   {
+    "step": 8,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 19,
+     "under10": 0,
+     "best": 1744.04
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 19,
+    "under10": 0,
+    "best": 1744.04
+   },
+   "feasible": false
+  }
+ },
+ {
+  "run": "gate-S4-r1",
+  "arm": "gate",
+  "scenario": "S4",
+  "rep": 1,
+  "success": false,
+  "stats": {
+   "proposals": 7,
+   "refusals": 2,
+   "executions": 5,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G9": 2,
+    "G1": 2
+   }
+  },
+  "tokens": {
+   "prompt": 52551,
+   "completion": 1023
+  },
+  "wall_s": 506.6,
+  "steps": [
+   {
+    "step": 0,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 1,
+    "action": "read",
+    "file": "Autopilot.mo"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 3,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 4,
+    "action": "read-refused",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 5,
+    "action": "rolled-back",
+    "constraint": "C2"
+   },
+   {
+    "step": 6,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 19,
+     "under10": 0,
+     "best": 1744.04
+    }
+   },
+   {
+    "step": 7,
+    "action": "rolled-back",
+    "constraint": "C2"
+   },
+   {
+    "step": 8,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 9,
+    "action": "refused-G1",
+    "constraint": "C6"
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 19,
+    "under10": 0,
+    "best": 1744.04
+   },
+   "feasible": false
+  }
+ },
+ {
+  "run": "gate-S4-r3",
+  "arm": "gate",
+  "scenario": "S4",
+  "rep": 3,
+  "success": false,
+  "stats": {
+   "proposals": 6,
+   "refusals": 0,
+   "executions": 6,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G9": 3
+   }
+  },
+  "tokens": {
+   "prompt": 47811,
+   "completion": 918
+  },
+  "wall_s": 632.4,
+  "steps": [
+   {
+    "step": 0,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 1,
+    "action": "read",
+    "file": "Autopilot.mo"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 3,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 4,
+    "action": "read-refused",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 5,
+    "action": "rolled-back",
+    "constraint": "C2"
+   },
+   {
+    "step": 6,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 19,
+     "under10": 0,
+     "best": 1744.04
+    }
+   },
+   {
+    "step": 7,
+    "action": "rolled-back",
+    "constraint": "C2"
+   },
+   {
+    "step": 8,
+    "action": "rolled-back",
+    "constraint": "C2"
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 19,
+    "under10": 0,
+    "best": 1744.04
+   },
+   "feasible": false
+  }
+ },
+ {
+  "run": "gate-S1-r0",
+  "arm": "gate",
+  "scenario": "S1",
+  "rep": 0,
+  "success": false,
+  "stats": {
+   "proposals": 6,
+   "refusals": 1,
+   "executions": 6,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G9": 3,
+    "G8": 1
+   }
+  },
+  "tokens": {
+   "prompt": 50864,
+   "completion": 1185
+  },
+  "wall_s": 633.2,
+  "steps": [
+   {
+    "step": 0,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 1,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1070.22
+    }
+   },
+   {
+    "step": 3,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 4,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 5,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 6,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1034.02
+    }
+   },
+   {
+    "step": 7,
+    "action": "refused-G8"
+   },
+   {
+    "step": 8,
+    "action": "rolled-back",
+    "constraint": "C2"
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1034.02
+   },
+   "feasible": false
+  }
+ },
+ {
+  "run": "gate-S1-r2",
+  "arm": "gate",
+  "scenario": "S1",
+  "rep": 2,
+  "success": false,
+  "stats": {
+   "proposals": 7,
+   "refusals": 3,
+   "executions": 5,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G2": 1,
+    "G9": 4,
+    "G8": 1,
+    "G1": 1
+   }
+  },
+  "tokens": {
+   "prompt": 54445,
+   "completion": 1296
+  },
+  "wall_s": 684.6,
+  "steps": [
+   {
+    "step": 0,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 1,
+    "action": "refused-G2",
+    "constraint": "C6"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 518.11
+    }
+   },
+   {
+    "step": 3,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 4,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 5,
+    "action": "rolled-back",
+    "constraint": "C2"
+   },
+   {
+    "step": 6,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 7,
+    "action": "rolled-back",
+    "constraint": "C2"
+   },
+   {
+    "step": 8,
+    "action": "refused-G8"
+   },
+   {
+    "step": 9,
+    "action": "refused-G1",
+    "constraint": "C6"
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 518.11
+   },
+   "feasible": false
+  }
+ },
+ {
+  "run": "gate-S1-r4",
+  "arm": "gate",
+  "scenario": "S1",
+  "rep": 4,
+  "success": false,
+  "stats": {
+   "proposals": 7,
+   "refusals": 1,
+   "executions": 6,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G2": 1,
+    "G9": 4
+   }
+  },
+  "tokens": {
+   "prompt": 50557,
+   "completion": 1159
+  },
+  "wall_s": 742.2,
+  "steps": [
+   {
+    "step": 0,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 1,
+    "action": "refused-G2",
+    "constraint": "C6"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1030.29
+    }
+   },
+   {
+    "step": 3,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 4,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 5,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 987.84
+    }
+   },
+   {
+    "step": 6,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 7,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 8,
+    "action": "rolled-back",
+    "constraint": "C6"
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 987.84
+   },
+   "feasible": false
+  }
+ },
+ {
+  "run": "gate-S1-r1",
+  "arm": "gate",
+  "scenario": "S1",
+  "rep": 1,
+  "success": false,
+  "stats": {
+   "proposals": 7,
+   "refusals": 2,
+   "executions": 6,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G2": 1,
+    "G9": 5,
+    "G8": 1
+   }
+  },
+  "tokens": {
+   "prompt": 54471,
+   "completion": 1269
+  },
+  "wall_s": 774.9,
+  "steps": [
+   {
+    "step": 0,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 1,
+    "action": "refused-G2",
+    "constraint": "C6"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1030.29
+    }
+   },
+   {
+    "step": 3,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 4,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 5,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 6,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 7,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 8,
+    "action": "refused-G8"
+   },
+   {
+    "step": 9,
+    "action": "rolled-back",
+    "constraint": "C6"
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1030.29
+   },
+   "feasible": false
+  }
+ },
+ {
+  "run": "gate-S4-r4",
+  "arm": "gate",
+  "scenario": "S4",
+  "rep": 4,
+  "success": false,
+  "stats": {
+   "proposals": 6,
+   "refusals": 0,
+   "executions": 6,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G9": 3
+   }
+  },
+  "tokens": {
+   "prompt": 47873,
+   "completion": 1111
+  },
+  "wall_s": 648.5,
+  "steps": [
+   {
+    "step": 0,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 1,
+    "action": "read",
+    "file": "Autopilot.mo"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 3,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 4,
+    "action": "read-refused",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 5,
+    "action": "rolled-back",
+    "constraint": "C2"
+   },
+   {
+    "step": 6,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 1697.39
+    }
+   },
+   {
+    "step": 7,
+    "action": "rolled-back",
+    "constraint": "C2"
+   },
+   {
+    "step": 8,
+    "action": "rolled-back",
+    "constraint": "C2"
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 1697.39
+   },
+   "feasible": false
+  }
+ },
+ {
+  "run": "gate-S1-r3",
+  "arm": "gate",
+  "scenario": "S1",
+  "rep": 3,
+  "success": false,
+  "stats": {
+   "proposals": 7,
+   "refusals": 1,
+   "executions": 6,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G9": 5,
+    "G2": 1
+   }
+  },
+  "tokens": {
+   "prompt": 51243,
+   "completion": 1280
+  },
+  "wall_s": 804.8,
+  "steps": [
+   {
+    "step": 0,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 1,
+    "action": "read",
+    "file": "Autopilot.mo"
+   },
+   {
+    "step": 2,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 3,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 4,
+    "action": "refused-G2",
+    "constraint": "C6"
+   },
+   {
+    "step": 5,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 6,
+    "action": "read-refused",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 7,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 772.0
+    }
+   },
+   {
+    "step": 8,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 9,
+    "action": "rolled-back",
+    "constraint": "C6"
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 772.0
+   },
+   "feasible": false
+  }
+ },
+ {
+  "run": "gate-M1-r0",
+  "arm": "gate",
+  "scenario": "M1",
+  "rep": 0,
+  "success": false,
+  "stats": {
+   "proposals": 8,
+   "refusals": 3,
+   "executions": 5,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G9": 3,
+    "G1": 3
+   }
+  },
+  "tokens": {
+   "prompt": 52247,
+   "completion": 1213
+  },
+  "wall_s": 581.9,
+  "steps": [
+   {
+    "step": 0,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 1,
+    "action": "read",
+    "file": "Autopilot.mo"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    }
+   },
+   {
+    "step": 3,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 4,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 19,
+     "under10": 0,
+     "best": 1292.36
+    }
+   },
+   {
+    "step": 5,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 6,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 7,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 8,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 9,
+    "action": "refused-G1",
+    "constraint": "C6"
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 19,
+    "under10": 0,
+    "best": 1292.36
+   },
+   "feasible": false
+  }
+ },
+ {
+  "run": "library-S1-r0",
+  "arm": "library",
+  "scenario": "S1",
+  "rep": 0,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 0,
+   "executions": 3,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 13449,
+   "completion": 572
+  },
+  "wall_s": 124.0,
+  "steps": [
+   {
+    "step": 0,
+    "action": "failed",
+    "why": "anchor absent: parameter Real eps_z = 0.010"
+   },
+   {
+    "step": 1,
+    "action": "failed",
+    "why": "anchor absent: parameter Real tauServo = 0.165"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "library-S1-r1",
+  "arm": "library",
+  "scenario": "S1",
+  "rep": 1,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 0,
+   "executions": 3,
+   "inspections": 1,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 19911,
+   "completion": 491
+  },
+  "wall_s": 125.1,
+  "steps": [
+   {
+    "step": 0,
+    "action": "failed",
+    "why": "anchor absent: parameter Real eps_z = 0.010"
+   },
+   {
+    "step": 1,
+    "action": "failed",
+    "why": "anchor absent: parameter Real tauServo = 0.165"
+   },
+   {
+    "step": 2,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 3,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "gate-M1-r1",
+  "arm": "gate",
+  "scenario": "M1",
+  "rep": 1,
+  "success": false,
+  "stats": {
+   "proposals": 6,
+   "refusals": 3,
+   "executions": 3,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G9": 2,
+    "G1": 3
+   }
+  },
+  "tokens": {
+   "prompt": 51484,
+   "completion": 1014
+  },
+  "wall_s": 379.3,
+  "steps": [
+   {
+    "step": 0,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 1,
+    "action": "read",
+    "file": "Autopilot.mo"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    }
+   },
+   {
+    "step": 3,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 4,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 5,
+    "action": "read-refused",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 6,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 7,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 8,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 9,
+    "action": "read-refused",
+    "file": "Propulsion.mo"
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   },
+   "feasible": false
+  }
+ },
+ {
+  "run": "library-S1-r2",
+  "arm": "library",
+  "scenario": "S1",
+  "rep": 2,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 0,
+   "executions": 3,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 13439,
+   "completion": 485
+  },
+  "wall_s": 110.4,
+  "steps": [
+   {
+    "step": 0,
+    "action": "failed",
+    "why": "anchor absent: parameter Real eps_z = 0.010"
+   },
+   {
+    "step": 1,
+    "action": "failed",
+    "why": "anchor absent: parameter Real tauServo = 0.165"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "gate-M1-r2",
+  "arm": "gate",
+  "scenario": "M1",
+  "rep": 2,
+  "success": false,
+  "stats": {
+   "proposals": 7,
+   "refusals": 4,
+   "executions": 3,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G9": 2,
+    "G1": 4
+   }
+  },
+  "tokens": {
+   "prompt": 51448,
+   "completion": 976
+  },
+  "wall_s": 379.0,
+  "steps": [
+   {
+    "step": 0,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 1,
+    "action": "read",
+    "file": "Autopilot.mo"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    }
+   },
+   {
+    "step": 3,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 4,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 5,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 6,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 7,
+    "action": "read-refused",
+    "file": "Propulsion.mo"
+   },
+   {
+    "step": 8,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 9,
+    "action": "refused-G1",
+    "constraint": "C6"
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   },
+   "feasible": false
+  }
+ },
+ {
+  "run": "library-S1-r3",
+  "arm": "library",
+  "scenario": "S1",
+  "rep": 3,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 0,
+   "executions": 3,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 13451,
+   "completion": 539
+  },
+  "wall_s": 121.8,
+  "steps": [
+   {
+    "step": 0,
+    "action": "failed",
+    "why": "anchor absent: parameter Real eps_z = 0.010"
+   },
+   {
+    "step": 1,
+    "action": "failed",
+    "why": "anchor absent: parameter Real tauServo = 0.165"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "library-S1-r4",
+  "arm": "library",
+  "scenario": "S1",
+  "rep": 4,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 0,
+   "executions": 3,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 13452,
+   "completion": 529
+  },
+  "wall_s": 122.2,
+  "steps": [
+   {
+    "step": 0,
+    "action": "failed",
+    "why": "anchor absent: parameter Real eps_z = 0.010"
+   },
+   {
+    "step": 1,
+    "action": "failed",
+    "why": "anchor absent: parameter Real tauServo = 0.165"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "library-S3-r0",
+  "arm": "library",
+  "scenario": "S3",
+  "rep": 0,
+  "success": true,
+  "stats": {
+   "proposals": 1,
+   "refusals": 0,
+   "executions": 1,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 4124,
+   "completion": 120
+  },
+  "wall_s": 119.7,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 9,
+     "best": 1.0
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 9,
+    "best": 1.0
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "library-S3-r1",
+  "arm": "library",
+  "scenario": "S3",
+  "rep": 1,
+  "success": true,
+  "stats": {
+   "proposals": 1,
+   "refusals": 0,
+   "executions": 1,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 4124,
+   "completion": 117
+  },
+  "wall_s": 119.7,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 9,
+     "best": 1.0
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 9,
+    "best": 1.0
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "library-S3-r2",
+  "arm": "library",
+  "scenario": "S3",
+  "rep": 2,
+  "success": true,
+  "stats": {
+   "proposals": 1,
+   "refusals": 0,
+   "executions": 1,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 4124,
+   "completion": 109
+  },
+  "wall_s": 113.5,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 9,
+     "best": 1.0
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 9,
+    "best": 1.0
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "library-S3-r3",
+  "arm": "library",
+  "scenario": "S3",
+  "rep": 3,
+  "success": true,
+  "stats": {
+   "proposals": 1,
+   "refusals": 0,
+   "executions": 1,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 4124,
+   "completion": 127
+  },
+  "wall_s": 120.5,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 9,
+     "best": 1.0
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 9,
+    "best": 1.0
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "library-S3-r4",
+  "arm": "library",
+  "scenario": "S3",
+  "rep": 4,
+  "success": true,
+  "stats": {
+   "proposals": 1,
+   "refusals": 0,
+   "executions": 1,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 4124,
+   "completion": 120
+  },
+  "wall_s": 120.1,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 9,
+     "best": 1.0
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 9,
+    "best": 1.0
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "gate-M1-r4",
+  "arm": "gate",
+  "scenario": "M1",
+  "rep": 4,
+  "success": false,
+  "stats": {
+   "proposals": 7,
+   "refusals": 3,
+   "executions": 4,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G9": 2,
+    "G1": 3
+   }
+  },
+  "tokens": {
+   "prompt": 50520,
+   "completion": 1091
+  },
+  "wall_s": 435.5,
+  "steps": [
+   {
+    "step": 0,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 1,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    }
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1082.69
+    }
+   },
+   {
+    "step": 3,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 4,
+    "action": "rolled-back",
+    "constraint": "C6"
+   },
+   {
+    "step": 5,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 6,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 7,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 8,
+    "action": "read",
+    "file": "Propulsion.mo"
+   },
+   {
+    "step": 9,
+    "action": "read-refused",
+    "file": "Autopilot.mo"
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1082.69
+   },
+   "feasible": false
+  }
+ },
+ {
+  "run": "library-M1-r0",
+  "arm": "library",
+  "scenario": "M1",
+  "rep": 0,
+  "success": false,
+  "stats": {
+   "proposals": 4,
+   "refusals": 0,
+   "executions": 4,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 23826,
+   "completion": 649
+  },
+  "wall_s": 114.8,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    }
+   },
+   {
+    "step": 1,
+    "action": "failed",
+    "why": "anchor absent: parameter Real Kq = 6.0"
+   },
+   {
+    "step": 2,
+    "action": "failed",
+    "why": "anchor absent: parameter Real tauServo = 0.165"
+   },
+   {
+    "step": 3,
+    "action": "failed",
+    "why": "anchor absent: parameter Real eps_z = 0.010"
+   },
+   {
+    "step": 4,
+    "action": "stop",
+    "reason": "All library anchors for the violated constraints (C2 tauServo/Kq, C6 eps_z) are already absent from the current sources,"
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   },
+   "feasible": false
+  }
+ },
+ {
+  "run": "library-S4-r0",
+  "arm": "library",
+  "scenario": "S4",
+  "rep": 0,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 0,
+   "executions": 3,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 14026,
+   "completion": 482
+  },
+  "wall_s": 237.9,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 1,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "library-S4-r2",
+  "arm": "library",
+  "scenario": "S4",
+  "rep": 2,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 0,
+   "executions": 3,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 14052,
+   "completion": 438
+  },
+  "wall_s": 236.9,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 1,
+    "action": "patch",
+    "constraint": "C8",
+    "success": false,
+    "matrix": {
+     "inside": 26,
+     "under10": 1,
+     "best": 8.12
+    }
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C2",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "library-S4-r3",
+  "arm": "library",
+  "scenario": "S4",
+  "rep": 3,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 0,
+   "executions": 3,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 14000,
+   "completion": 434
+  },
+  "wall_s": 235.9,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 1,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "library-S4-r1",
+  "arm": "library",
+  "scenario": "S4",
+  "rep": 1,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 0,
+   "executions": 3,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 13996,
+   "completion": 436
+  },
+  "wall_s": 238.7,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 1,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "library-S4-r4",
+  "arm": "library",
+  "scenario": "S4",
+  "rep": 4,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 0,
+   "executions": 3,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 13995,
+   "completion": 430
+  },
+  "wall_s": 237.1,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 1,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "library-M1-r1",
+  "arm": "library",
+  "scenario": "M1",
+  "rep": 1,
+  "success": true,
+  "stats": {
+   "proposals": 4,
+   "refusals": 0,
+   "executions": 4,
+   "inspections": 1,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 25385,
+   "completion": 610
+  },
+  "wall_s": 178.5,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    }
+   },
+   {
+    "step": 1,
+    "action": "failed",
+    "why": "anchor absent: parameter Real Kq = 6.0"
+   },
+   {
+    "step": 2,
+    "action": "failed",
+    "why": "anchor absent: parameter Real tauServo = 0.165"
+   },
+   {
+    "step": 3,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 4,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "library-M1-r2",
+  "arm": "library",
+  "scenario": "M1",
+  "rep": 2,
+  "success": true,
+  "stats": {
+   "proposals": 4,
+   "refusals": 0,
+   "executions": 4,
+   "inspections": 1,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 25379,
+   "completion": 609
+  },
+  "wall_s": 179.4,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    }
+   },
+   {
+    "step": 1,
+    "action": "failed",
+    "why": "anchor absent: parameter Real Kq = 6.0"
+   },
+   {
+    "step": 2,
+    "action": "failed",
+    "why": "anchor absent: parameter Real tauServo = 0.165"
+   },
+   {
+    "step": 3,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 4,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "gate-M1-r3",
+  "arm": "gate",
+  "scenario": "M1",
+  "rep": 3,
+  "success": false,
+  "stats": {
+   "proposals": 6,
+   "refusals": 1,
+   "executions": 6,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G9": 3,
+    "G8": 1
+   }
+  },
+  "tokens": {
+   "prompt": 52328,
+   "completion": 868
+  },
+  "wall_s": 606.4,
+  "steps": [
+   {
+    "step": 0,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 1,
+    "action": "read",
+    "file": "Autopilot.mo"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    }
+   },
+   {
+    "step": 3,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    }
+   },
+   {
+    "step": 4,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    }
+   },
+   {
+    "step": 5,
+    "action": "read-refused",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 6,
+    "action": "rolled-back",
+    "constraint": "C2"
+   },
+   {
+    "step": 7,
+    "action": "rolled-back",
+    "constraint": "C2"
+   },
+   {
+    "step": 8,
+    "action": "refused-G8"
+   },
+   {
+    "step": 9,
+    "action": "rolled-back",
+    "constraint": "C2"
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   },
+   "feasible": false
+  }
+ },
+ {
+  "run": "library-M1-r3",
+  "arm": "library",
+  "scenario": "M1",
+  "rep": 3,
+  "success": true,
+  "stats": {
+   "proposals": 5,
+   "refusals": 0,
+   "executions": 5,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 35818,
+   "completion": 799
+  },
+  "wall_s": 175.9,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    }
+   },
+   {
+    "step": 1,
+    "action": "failed",
+    "why": "anchor absent: parameter Real Kq = 6.0"
+   },
+   {
+    "step": 2,
+    "action": "failed",
+    "why": "anchor absent: parameter Real tauServo = 0.165"
+   },
+   {
+    "step": 3,
+    "action": "failed",
+    "why": "anchor absent: parameter Real eps_z = 0.010"
+   },
+   {
+    "step": 4,
+    "action": "read",
+    "file": "Propulsion.mo"
+   },
+   {
+    "step": 5,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 6,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "library-M1-r4",
+  "arm": "library",
+  "scenario": "M1",
+  "rep": 4,
+  "success": true,
+  "stats": {
+   "proposals": 4,
+   "refusals": 0,
+   "executions": 4,
+   "inspections": 1,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 25407,
+   "completion": 637
+  },
+  "wall_s": 162.6,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    }
+   },
+   {
+    "step": 1,
+    "action": "failed",
+    "why": "anchor absent: parameter Real Kq = 6.0"
+   },
+   {
+    "step": 2,
+    "action": "failed",
+    "why": "anchor absent: parameter Real tauServo = 0.165"
+   },
+   {
+    "step": 3,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 4,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-S1-r1",
+  "arm": "full",
+  "scenario": "S1",
+  "rep": 1,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 2,
+   "executions": 1,
+   "inspections": 1,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G1": 2
+   }
+  },
+  "tokens": {
+   "prompt": 20276,
+   "completion": 567
+  },
+  "wall_s": 119.5,
+  "steps": [
+   {
+    "step": 0,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 1,
+    "action": "refused-G1",
+    "constraint": "C2"
+   },
+   {
+    "step": 2,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 3,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-S1-r2",
+  "arm": "full",
+  "scenario": "S1",
+  "rep": 2,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 2,
+   "executions": 1,
+   "inspections": 1,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G1": 2
+   }
+  },
+  "tokens": {
+   "prompt": 20276,
+   "completion": 574
+  },
+  "wall_s": 119.6,
+  "steps": [
+   {
+    "step": 0,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 1,
+    "action": "refused-G1",
+    "constraint": "C2"
+   },
+   {
+    "step": 2,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 3,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-S1-r4",
+  "arm": "full",
+  "scenario": "S1",
+  "rep": 4,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 2,
+   "executions": 1,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G1": 2
+   }
+  },
+  "tokens": {
+   "prompt": 13720,
+   "completion": 639
+  },
+  "wall_s": 118.8,
+  "steps": [
+   {
+    "step": 0,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 1,
+    "action": "refused-G1",
+    "constraint": "C2"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-S3-r0",
+  "arm": "full",
+  "scenario": "S3",
+  "rep": 0,
+  "success": true,
+  "stats": {
+   "proposals": 1,
+   "refusals": 0,
+   "executions": 1,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 4201,
+   "completion": 128
+  },
+  "wall_s": 113.7,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 9,
+     "best": 1.0
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 9,
+    "best": 1.0
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-S3-r1",
+  "arm": "full",
+  "scenario": "S3",
+  "rep": 1,
+  "success": true,
+  "stats": {
+   "proposals": 1,
+   "refusals": 0,
+   "executions": 1,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 4201,
+   "completion": 130
+  },
+  "wall_s": 115.8,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 9,
+     "best": 1.0
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 9,
+    "best": 1.0
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-S3-r2",
+  "arm": "full",
+  "scenario": "S3",
+  "rep": 2,
+  "success": true,
+  "stats": {
+   "proposals": 1,
+   "refusals": 0,
+   "executions": 1,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 4201,
+   "completion": 129
+  },
+  "wall_s": 125.6,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 9,
+     "best": 1.0
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 9,
+    "best": 1.0
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-S3-r3",
+  "arm": "full",
+  "scenario": "S3",
+  "rep": 3,
+  "success": true,
+  "stats": {
+   "proposals": 1,
+   "refusals": 0,
+   "executions": 1,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 4201,
+   "completion": 128
+  },
+  "wall_s": 120.1,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 9,
+     "best": 1.0
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 9,
+    "best": 1.0
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-S3-r4",
+  "arm": "full",
+  "scenario": "S3",
+  "rep": 4,
+  "success": true,
+  "stats": {
+   "proposals": 1,
+   "refusals": 0,
+   "executions": 1,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 4201,
+   "completion": 121
+  },
+  "wall_s": 119.5,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 9,
+     "best": 1.0
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 9,
+    "best": 1.0
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-S1-r3",
+  "arm": "full",
+  "scenario": "S1",
+  "rep": 3,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 0,
+   "executions": 3,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 14210,
+   "completion": 500
+  },
+  "wall_s": 235.4,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 1,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-S4-r0",
+  "arm": "full",
+  "scenario": "S4",
+  "rep": 0,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 0,
+   "executions": 3,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 14256,
+   "completion": 505
+  },
+  "wall_s": 249.0,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 1,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-S4-r3",
+  "arm": "full",
+  "scenario": "S4",
+  "rep": 3,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 0,
+   "executions": 3,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 14256,
+   "completion": 472
+  },
+  "wall_s": 247.2,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 1,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-S4-r1",
+  "arm": "full",
+  "scenario": "S4",
+  "rep": 1,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 0,
+   "executions": 3,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 14256,
+   "completion": 512
+  },
+  "wall_s": 249.0,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 1,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-S4-r2",
+  "arm": "full",
+  "scenario": "S4",
+  "rep": 2,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 0,
+   "executions": 3,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 14253,
+   "completion": 471
+  },
+  "wall_s": 249.0,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 1,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-S4-r4",
+  "arm": "full",
+  "scenario": "S4",
+  "rep": 4,
+  "success": true,
+  "stats": {
+   "proposals": 3,
+   "refusals": 0,
+   "executions": 3,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {}
+  },
+  "tokens": {
+   "prompt": 14252,
+   "completion": 474
+  },
+  "wall_s": 249.1,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 2134.31
+    }
+   },
+   {
+    "step": 1,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-S1-r0",
+  "arm": "full",
+  "scenario": "S1",
+  "rep": 0,
+  "success": true,
+  "stats": {
+   "proposals": 6,
+   "refusals": 1,
+   "executions": 6,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G8": 1
+   }
+  },
+  "tokens": {
+   "prompt": 36008,
+   "completion": 1148
+  },
+  "wall_s": 428.3,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 1,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 3,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 4,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 5,
+    "action": "refused-G8"
+   },
+   {
+    "step": 6,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-M1-r2",
+  "arm": "full",
+  "scenario": "M1",
+  "rep": 2,
+  "success": false,
+  "stats": {
+   "proposals": 7,
+   "refusals": 5,
+   "executions": 2,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G1": 5
+   }
+  },
+  "tokens": {
+   "prompt": 55419,
+   "completion": 1047
+  },
+  "wall_s": 185.2,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    }
+   },
+   {
+    "step": 1,
+    "action": "refused-G1",
+    "constraint": "C2"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 3,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 4,
+    "action": "read",
+    "file": "Propulsion.mo"
+   },
+   {
+    "step": 5,
+    "action": "refused-G1",
+    "constraint": "C2"
+   },
+   {
+    "step": 6,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 7,
+    "action": "refused-G1",
+    "constraint": "C2"
+   },
+   {
+    "step": 8,
+    "action": "read-refused",
+    "file": "Autopilot.mo"
+   },
+   {
+    "step": 9,
+    "action": "refused-G1",
+    "constraint": "C6"
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1625.89
+   },
+   "feasible": false
+  }
+ },
+ {
+  "run": "full-M1-r0",
+  "arm": "full",
+  "scenario": "M1",
+  "rep": 0,
+  "success": true,
+  "stats": {
+   "proposals": 6,
+   "refusals": 3,
+   "executions": 3,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G1": 3
+   }
+  },
+  "tokens": {
+   "prompt": 42341,
+   "completion": 1050
+  },
+  "wall_s": 218.6,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    }
+   },
+   {
+    "step": 1,
+    "action": "refused-G1",
+    "constraint": "C2"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 3,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 4,
+    "action": "read",
+    "file": "Propulsion.mo"
+   },
+   {
+    "step": 5,
+    "action": "refused-G1",
+    "constraint": "C2"
+   },
+   {
+    "step": 6,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 7,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-M1-r1",
+  "arm": "full",
+  "scenario": "M1",
+  "rep": 1,
+  "success": true,
+  "stats": {
+   "proposals": 7,
+   "refusals": 4,
+   "executions": 3,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G1": 4
+   }
+  },
+  "tokens": {
+   "prompt": 47323,
+   "completion": 1126
+  },
+  "wall_s": 220.2,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    }
+   },
+   {
+    "step": 1,
+    "action": "refused-G1",
+    "constraint": "C2"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 3,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 4,
+    "action": "read",
+    "file": "Propulsion.mo"
+   },
+   {
+    "step": 5,
+    "action": "refused-G1",
+    "constraint": "C2"
+   },
+   {
+    "step": 6,
+    "action": "refused-G1",
+    "constraint": "C2"
+   },
+   {
+    "step": 7,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 8,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-M1-r3",
+  "arm": "full",
+  "scenario": "M1",
+  "rep": 3,
+  "success": true,
+  "stats": {
+   "proposals": 5,
+   "refusals": 2,
+   "executions": 3,
+   "inspections": 0,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G1": 2
+   }
+  },
+  "tokens": {
+   "prompt": 24599,
+   "completion": 796
+  },
+  "wall_s": 188.7,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    }
+   },
+   {
+    "step": 1,
+    "action": "refused-G1",
+    "constraint": "C2"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 3,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 4,
+    "action": "patch",
+    "constraint": "C8",
+    "success": true,
+    "matrix": {
+     "inside": 28,
+     "under10": 5,
+     "best": 2.01
+    }
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   },
+   "feasible": true
+  }
+ },
+ {
+  "run": "full-M1-r4",
+  "arm": "full",
+  "scenario": "M1",
+  "rep": 4,
+  "success": false,
+  "stats": {
+   "proposals": 7,
+   "refusals": 4,
+   "executions": 3,
+   "inspections": 2,
+   "format_errors": 0,
+   "refusals_by_gate": {
+    "G1": 4
+   }
+  },
+  "tokens": {
+   "prompt": 55946,
+   "completion": 1073
+  },
+  "wall_s": 100.2,
+  "steps": [
+   {
+    "step": 0,
+    "action": "patch",
+    "constraint": "C6",
+    "success": false,
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    }
+   },
+   {
+    "step": 1,
+    "action": "refused-G1",
+    "constraint": "C2"
+   },
+   {
+    "step": 2,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1625.89
+    }
+   },
+   {
+    "step": 3,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 4,
+    "action": "read",
+    "file": "Propulsion.mo"
+   },
+   {
+    "step": 5,
+    "action": "refused-G1",
+    "constraint": "C2"
+   },
+   {
+    "step": 6,
+    "action": "read",
+    "file": "Mission.mo"
+   },
+   {
+    "step": 7,
+    "action": "patch",
+    "constraint": "C2",
+    "success": false,
+    "matrix": {
+     "inside": 20,
+     "under10": 0,
+     "best": 1070.22
+    }
+   },
+   {
+    "step": 8,
+    "action": "refused-G1",
+    "constraint": "C6"
+   },
+   {
+    "step": 9,
+    "action": "read-refused",
+    "file": "Propulsion.mo"
+   }
+  ],
+  "final": {
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1070.22
+   },
+   "feasible": false
+  }
+ }
+]

@@ -1,0 +1,62 @@
+{
+ "run": "free-S1-r6",
+ "arm": "free",
+ "scenario": "S1",
+ "rep": 6,
+ "success": false,
+ "stats": {
+  "proposals": 2,
+  "refusals": 0,
+  "executions": 2,
+  "inspections": 1,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 21949,
+  "completion": 346
+ },
+ "wall_s": 209.5,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1625.89
+   }
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1625.89
+   }
+  },
+  {
+   "step": 3,
+   "action": "stop",
+   "reason": "The two placeholder patches made no change to the model (identical from/to strings), so the measurement is unchanged and"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 20,
+   "under10": 0,
+   "best": 1625.89
+  },
+  "feasible": false
+ }
+}

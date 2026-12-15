@@ -1,5 +1,20 @@
 # Release notes
 
+## v1.2 (2026-12-15)
+
+Revision accompanying the third-round response.
+
+- `code/exp/battery/runs/` now holds the expanded main battery: eight runs per cell
+  (128 runs for the four arms) instead of five. The five attempts of the reflection
+  baseline and the three runs per cell of the aligned cross-model set are unchanged.
+- `docs/CONDITIONS_28.json`: the 28-condition matrix.
+- `docs/E3_SEEDS.json`: the 24 E3 seed indices and multipliers.
+- `docs/FAULT_DEFINITIONS.md`: the deterministic E2 mutations.
+- `docs/MODEL_VERSIONS.json` and `docs/PROVENANCE.md`: model identifiers, prompt-file
+  hashes and provenance notes; no immutable provider snapshot ID is claimed.
+- `docs/RUN_FINGERPRINTS.tsv`: record and action-sequence SHA-256 for every run.
+- `docs/REFERENCE_CHECK.md`: retrieval check of the 18 arXiv items.
+- `docs/LOG_SCHEMA.md` (from v1.1.1) remains the log schema.
 ## v1.1 (2026-12-15)
 
 Revision accompanying the second-round response. The v1.0 content is retained; the
