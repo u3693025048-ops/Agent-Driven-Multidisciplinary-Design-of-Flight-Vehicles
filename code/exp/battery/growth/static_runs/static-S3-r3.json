@@ -1,0 +1,54 @@
+{
+ "run": "static-S3-r3",
+ "arm": "static",
+ "scenario": "S3",
+ "rep": 3,
+ "success": true,
+ "stats": {
+  "proposals": 1,
+  "refusals": 0,
+  "executions": 1,
+  "inspections": 0,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 3792,
+  "completion": 122
+ },
+ "wall_s": 87.1,
+ "steps": [
+  {
+   "step": 0,
+   "action": "patch",
+   "constraint": "C6",
+   "unit": "propulsion",
+   "layer": "L1",
+   "revisions": [
+    {
+     "file": "Propulsion.mo",
+     "from": [
+      "parameter Real eps_z = 0.010;"
+     ],
+     "to": [
+      "parameter Real eps_z = 0;"
+     ]
+    }
+   ],
+   "success": true,
+   "matrix": {
+    "inside": 28,
+    "under10": 9,
+    "best": 1.0
+   }
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 28,
+   "under10": 9,
+   "best": 1.0
+  },
+  "feasible": true
+ }
+}

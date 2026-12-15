@@ -1,0 +1,59 @@
+{
+ "run": "grow-S4-r2",
+ "arm": "grow",
+ "scenario": "S4",
+ "rep": 2,
+ "success": false,
+ "stats": {
+  "proposals": 1,
+  "refusals": 0,
+  "executions": 1,
+  "inspections": 0,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 8122,
+  "completion": 200
+ },
+ "wall_s": 60.6,
+ "steps": [
+  {
+   "step": 0,
+   "action": "patch",
+   "constraint": "C6",
+   "unit": "propulsion",
+   "layer": "L1",
+   "revisions": [
+    {
+     "file": "Propulsion.mo",
+     "from": [
+      "parameter Real eps_z = 0.010;"
+     ],
+     "to": [
+      "parameter Real eps_z = 0;"
+     ]
+    }
+   ],
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 2134.31
+   }
+  },
+  {
+   "step": 1,
+   "action": "stop",
+   "reason": "The repair library contains only one entry (C6, propulsion, eps_z misalignment), which has already been applied. C6 impr"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 18,
+   "under10": 0,
+   "best": 2134.31
+  },
+  "feasible": false
+ }
+}

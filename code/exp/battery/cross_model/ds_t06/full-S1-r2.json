@@ -1,0 +1,83 @@
+{
+ "run": "full-S1-r2",
+ "arm": "full",
+ "scenario": "S1",
+ "rep": 2,
+ "model": "deepseek-v4.1-flash",
+ "provider": "dashscope",
+ "temperature": 0.6,
+ "success": true,
+ "stats": {
+  "proposals": 4,
+  "refusals": 1,
+  "executions": 4,
+  "inspections": 0,
+  "format_errors": 0,
+  "refusals_by_gate": {
+   "G8": 1
+  }
+ },
+ "tokens": {
+  "prompt": 24777,
+  "completion": 862
+ },
+ "wall_s": 377.7,
+ "steps": [
+  {
+   "step": 0,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1625.89
+   }
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1625.89
+   }
+  },
+  {
+   "step": 2,
+   "action": "refused-G8"
+  },
+  {
+   "step": 3,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1625.89
+   }
+  },
+  {
+   "step": 4,
+   "action": "patch",
+   "constraint": "C8",
+   "success": true,
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   }
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 28,
+   "under10": 5,
+   "best": 2.01
+  },
+  "feasible": true
+ }
+}

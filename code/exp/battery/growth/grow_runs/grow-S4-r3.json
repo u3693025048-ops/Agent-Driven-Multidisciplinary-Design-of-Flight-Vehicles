@@ -1,0 +1,59 @@
+{
+ "run": "grow-S4-r3",
+ "arm": "grow",
+ "scenario": "S4",
+ "rep": 3,
+ "success": false,
+ "stats": {
+  "proposals": 1,
+  "refusals": 0,
+  "executions": 1,
+  "inspections": 0,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 8123,
+  "completion": 212
+ },
+ "wall_s": 52.8,
+ "steps": [
+  {
+   "step": 0,
+   "action": "patch",
+   "constraint": "C6",
+   "unit": "propulsion",
+   "layer": "L1",
+   "revisions": [
+    {
+     "file": "Propulsion.mo",
+     "from": [
+      "parameter Real eps_z = 0.010;"
+     ],
+     "to": [
+      "parameter Real eps_z = 0;"
+     ]
+    }
+   ],
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 2134.31
+   }
+  },
+  {
+   "step": 1,
+   "action": "stop",
+   "reason": "The only available repair-library entry is C6 (remove thrust-line misalignment), which has already been applied; C6 impr"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 18,
+   "under10": 0,
+   "best": 2134.31
+  },
+  "feasible": false
+ }
+}

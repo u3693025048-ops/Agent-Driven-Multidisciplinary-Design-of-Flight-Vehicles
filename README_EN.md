@@ -1,8 +1,7 @@
-# SCI2 release: experience library, design gates and layer-bound skill authority
+# SCI2 release: typed repair table and design-gate contract
 
-Code, models, data and raw logs for the manuscript *An Experience Library together with
-Design Gates and Layer-Bound Skill Authority for Agent-Driven Multidisciplinary Design of
-Flight Vehicles*. Release v1.0, 15 December 2026.
+Code, models, data and raw logs for the manuscript *A Typed Repair Table and Design-Gate
+Contract for Agent-Driven Multidisciplinary Design of Flight Vehicles*. Release v1.1, 15 December 2026.
 
 ## What is in this release
 
@@ -10,10 +9,12 @@ Flight Vehicles*. Release v1.0, 15 December 2026.
 |---|---|
 | `code/missile-mdo/` | DeepSeek Harness bundle: nine disciplinary capability units, the two-state orchestration controller, `mdo_*` tools and the panel. |
 | `code/exp/` | Experiment drivers E1-E19, the decision-level library/gate simulation, the growth and layer ablations, and the figure scripts. |
-| `code/exp/battery/` | Four-arm FMU battery (Section 4.2.3): harness, 80 raw run records, the as-run group files. |
+| `code/exp/battery/` | Four-arm FMU battery (Section 4.2.3): harness, 80 raw run records, the as-run group files; `cross_model/` holds the aligned three-model set (144 records at temperature 0.6); `growth/` holds the empty-store and matched-static runs; `shadow/` holds the gate counterfactual. |
 | `code/exp/reflection_baseline/` | Reflexion-style prompt-memory baseline (Section 4.2.3): runner, 20 raw run records, the reflection memories. |
+| `code/exp/m7/` | D = 0.203 m chain optimisation, CEP sweep, start-point and finite-difference checks, and the propellant-CEP scan (Section 4.2.2). |
+| `code/exp/wing_repair/` | The measured SU2 wing repair point (Section 5). |
 | `code/groups/` | Repair-domain runtime: `ctl.mjs` (record/decide/apply/verify), `evidence.mjs`, `repair-grammar.mjs`, `measure.py`, `setup.py`, `fmu.py`, plus two demo groups. |
-| `code/crm/` | Wing domain: geometry, mesh, SU2, DoE, optimisation, four-arm wing runs and the Figure 18/19 scripts. |
+| `code/crm/` | Wing domain: geometry, mesh, SU2, DoE, optimisation, four-arm wing runs and the wing figure scripts. |
 | `code/openmdao_opt_study/` | Four optimiser baselines (SLSQP, L-BFGS-B, Nelder-Mead, DE), Figure 13. |
 | `code/sysml/`, `code/matlab_model/`, `code/jsbsim/`, `code/structure/` | Requirement model, 6-DOF model and structural data. |
 | `models/` | AIM7 Modelica package and the prebuilt `arm.fmu`. |
@@ -29,7 +30,7 @@ python verify_env.py
 node code/exp/library_sim.mjs          # decision-level library/gate simulation (seconds)
 python code/exp/evolution_ablation.py  # growth and layer ablations (seconds)
 node code/exp/e1_conditions.mjs        # conditions
-node code/exp/e2_optimize.mjs          # chain-level optimisation (Figure 14 data)
+node code/exp/e2_optimize.mjs          # chain-level optimisation (Figure 13 data)
 node code/exp/e3_arms.mjs              # orchestration comparison
 node code/exp/e4_ablation.mjs          # ablations
 ```

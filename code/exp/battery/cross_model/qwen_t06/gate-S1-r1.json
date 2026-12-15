@@ -1,0 +1,75 @@
+{
+ "run": "gate-S1-r1",
+ "arm": "gate",
+ "scenario": "S1",
+ "rep": 1,
+ "model": "qwen3.8-flash",
+ "provider": "dashscope",
+ "temperature": 0.6,
+ "success": false,
+ "stats": {
+  "proposals": 6,
+  "refusals": 0,
+  "executions": 6,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {
+   "G9": 6
+  }
+ },
+ "tokens": {
+  "prompt": 43207,
+  "completion": 1361
+ },
+ "wall_s": 1005.0,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "read",
+   "file": "Propulsion.mo"
+  },
+  {
+   "step": 2,
+   "action": "rolled-back",
+   "constraint": "C6"
+  },
+  {
+   "step": 3,
+   "action": "rolled-back",
+   "constraint": "C6"
+  },
+  {
+   "step": 4,
+   "action": "rolled-back",
+   "constraint": "C6"
+  },
+  {
+   "step": 5,
+   "action": "rolled-back",
+   "constraint": "C6"
+  },
+  {
+   "step": 6,
+   "action": "rolled-back",
+   "constraint": "C6"
+  },
+  {
+   "step": 7,
+   "action": "rolled-back",
+   "constraint": "C6"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 20,
+   "under10": 0,
+   "best": 1625.89
+  },
+  "feasible": false
+ }
+}

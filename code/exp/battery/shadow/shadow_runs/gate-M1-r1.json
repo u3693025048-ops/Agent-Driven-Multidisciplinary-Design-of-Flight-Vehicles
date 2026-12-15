@@ -1,0 +1,323 @@
+{
+ "run": "gate-M1-r1",
+ "arm": "gate",
+ "scenario": "M1",
+ "rep": 1,
+ "success": false,
+ "stats": {
+  "proposals": 6,
+  "refusals": 0,
+  "executions": 6,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {
+   "G9": 3
+  }
+ },
+ "tokens": {
+  "prompt": 43469,
+  "completion": 905
+ },
+ "wall_s": 402.5,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "read",
+   "file": "Autopilot.mo"
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 3,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 4,
+   "action": "rolled-back",
+   "constraint": "C6"
+  },
+  {
+   "step": 5,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 337.68
+   }
+  },
+  {
+   "step": 6,
+   "action": "rolled-back",
+   "constraint": "C6"
+  },
+  {
+   "step": 7,
+   "action": "rolled-back",
+   "constraint": "C6"
+  }
+ ],
+ "shadow": [
+  {
+   "step": 4,
+   "gate": "G9",
+   "applicable": true,
+   "outcome": "worse",
+   "constraint": "C6",
+   "before": {
+    "constraints": [
+     {
+      "id": "C2",
+      "g": -0.022,
+      "phiD": 0.0,
+      "phiZ": 0.696014437268054
+     },
+     {
+      "id": "C6",
+      "g": 3.003,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C8",
+      "g": 1.0,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C9",
+      "g": 0.5,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     }
+    ],
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    },
+    "requirement": "28/28 inside the envelope, at least 5 below 10 m, best <= 3.0 m",
+    "feasible": false
+   },
+   "after": {
+    "constraints": [
+     {
+      "id": "C2",
+      "g": -0.022,
+      "phiD": 0.0,
+      "phiZ": 0.696014437268054
+     },
+     {
+      "id": "C6",
+      "g": 3.003,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C8",
+      "g": 1.0,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C9",
+      "g": 0.5,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     }
+    ],
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    },
+    "requirement": "28/28 inside the envelope, at least 5 below 10 m, best <= 3.0 m",
+    "feasible": false
+   }
+  },
+  {
+   "step": 6,
+   "gate": "G9",
+   "applicable": true,
+   "outcome": "worse",
+   "constraint": "C6",
+   "before": {
+    "constraints": [
+     {
+      "id": "C2",
+      "g": 0.548,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C6",
+      "g": 2.306,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C8",
+      "g": 1.0,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C9",
+      "g": 0.5,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     }
+    ],
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 337.68
+    },
+    "requirement": "28/28 inside the envelope, at least 5 below 10 m, best <= 3.0 m",
+    "feasible": false
+   },
+   "after": {
+    "constraints": [
+     {
+      "id": "C2",
+      "g": 0.548,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C6",
+      "g": 2.306,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C8",
+      "g": 1.0,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C9",
+      "g": 0.5,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     }
+    ],
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 337.68
+    },
+    "requirement": "28/28 inside the envelope, at least 5 below 10 m, best <= 3.0 m",
+    "feasible": false
+   }
+  },
+  {
+   "step": 7,
+   "gate": "G9",
+   "applicable": true,
+   "outcome": "worse",
+   "constraint": "C6",
+   "before": {
+    "constraints": [
+     {
+      "id": "C2",
+      "g": 0.548,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C6",
+      "g": 2.306,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C8",
+      "g": 1.0,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C9",
+      "g": 0.5,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     }
+    ],
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 337.68
+    },
+    "requirement": "28/28 inside the envelope, at least 5 below 10 m, best <= 3.0 m",
+    "feasible": false
+   },
+   "after": {
+    "constraints": [
+     {
+      "id": "C2",
+      "g": 0.548,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C6",
+      "g": 2.306,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C8",
+      "g": 1.0,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C9",
+      "g": 0.5,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     }
+    ],
+    "matrix": {
+     "inside": 18,
+     "under10": 0,
+     "best": 337.68
+    },
+    "requirement": "28/28 inside the envelope, at least 5 below 10 m, best <= 3.0 m",
+    "feasible": false
+   }
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 18,
+   "under10": 0,
+   "best": 337.68
+  },
+  "feasible": false
+ }
+}

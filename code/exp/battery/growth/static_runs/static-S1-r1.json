@@ -1,0 +1,83 @@
+{
+ "run": "static-S1-r1",
+ "arm": "static",
+ "scenario": "S1",
+ "rep": 1,
+ "success": false,
+ "stats": {
+  "proposals": 2,
+  "refusals": 0,
+  "executions": 2,
+  "inspections": 0,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 12999,
+  "completion": 452
+ },
+ "wall_s": 136.4,
+ "steps": [
+  {
+   "step": 0,
+   "action": "patch",
+   "constraint": "C6",
+   "unit": "propulsion",
+   "layer": "L1",
+   "revisions": [
+    {
+     "file": "Propulsion.mo",
+     "from": [
+      "parameter Real eps_z = 0;"
+     ],
+     "to": [
+      "parameter Real eps_z = 0;"
+     ]
+    }
+   ],
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1625.89
+   }
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "unit": "propulsion",
+   "layer": "L1",
+   "revisions": [
+    {
+     "file": "Propulsion.mo",
+     "from": [
+      "parameter Real eps_z = 0;"
+     ],
+     "to": [
+      "parameter Real eps_z = 0;"
+     ]
+    }
+   ],
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1625.89
+   }
+  },
+  {
+   "step": 2,
+   "action": "stop",
+   "reason": "The only library entry is C6/propulsion, whose anchor 'parameter Real eps_z = 0.010;' is absent from Propulsion.mo (it a"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 20,
+   "under10": 0,
+   "best": 1625.89
+  },
+  "feasible": false
+ }
+}

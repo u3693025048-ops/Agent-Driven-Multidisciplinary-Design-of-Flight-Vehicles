@@ -1,0 +1,86 @@
+{
+ "run": "free-M1-r1",
+ "arm": "free",
+ "scenario": "M1",
+ "rep": 1,
+ "model": "qwen3.8-flash",
+ "provider": "dashscope",
+ "temperature": 0.6,
+ "success": false,
+ "stats": {
+  "proposals": 6,
+  "refusals": 0,
+  "executions": 6,
+  "inspections": 1,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 33129,
+  "completion": 1185
+ },
+ "wall_s": 520.3,
+ "steps": [
+  {
+   "step": 0,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 1,
+   "action": "failed",
+   "why": "anchor absent: parameter Real eps_z = 0.010;"
+  },
+  {
+   "step": 2,
+   "action": "failed",
+   "why": "anchor absent: parameter Real eps_z = 0.010;"
+  },
+  {
+   "step": 3,
+   "action": "failed",
+   "why": "anchor absent: parameter Real eps_z = 0.010"
+  },
+  {
+   "step": 4,
+   "action": "read",
+   "file": "Propulsion.mo"
+  },
+  {
+   "step": 5,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 220.23
+   }
+  },
+  {
+   "step": 6,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 17,
+   "under10": 0,
+   "best": 1228.96
+  },
+  "feasible": false
+ }
+}

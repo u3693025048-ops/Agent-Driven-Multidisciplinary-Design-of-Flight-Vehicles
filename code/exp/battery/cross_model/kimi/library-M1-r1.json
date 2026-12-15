@@ -1,0 +1,73 @@
+{
+ "run": "library-M1-r1",
+ "arm": "library",
+ "scenario": "M1",
+ "rep": 1,
+ "model": "kimi-k3.1-pro",
+ "success": false,
+ "stats": {
+  "proposals": 6,
+  "refusals": 0,
+  "executions": 6,
+  "inspections": 0,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 29154,
+  "completion": 836
+ },
+ "wall_s": 137.8,
+ "steps": [
+  {
+   "step": 0,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C8",
+   "success": false,
+   "matrix": {
+    "inside": 26,
+    "under10": 1,
+    "best": 8.52
+   }
+  },
+  {
+   "step": 2,
+   "action": "failed",
+   "why": "anchor absent: parameter Real Kq = 6.0"
+  },
+  {
+   "step": 3,
+   "action": "failed",
+   "why": "anchor absent: parameter Real tauServo = 0.165"
+  },
+  {
+   "step": 4,
+   "action": "failed",
+   "why": "anchor absent: parameter Real eps_z = 0.010"
+  },
+  {
+   "step": 5,
+   "action": "failed",
+   "why": "anchor absent: autopilot.a_cmd = {0, a_cmd_b[2], -a_cmd_b[3]};"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 26,
+   "under10": 1,
+   "best": 8.52
+  },
+  "feasible": false
+ }
+}

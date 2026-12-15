@@ -1,0 +1,102 @@
+{
+ "run": "free-M1-r2",
+ "arm": "free",
+ "scenario": "M1",
+ "rep": 2,
+ "model": "qwen3.8-flash",
+ "provider": "dashscope",
+ "temperature": 0.6,
+ "success": false,
+ "stats": {
+  "proposals": 6,
+  "refusals": 0,
+  "executions": 6,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 48532,
+  "completion": 1130
+ },
+ "wall_s": 490.8,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 19,
+    "under10": 0,
+    "best": 1350.56
+   }
+  },
+  {
+   "step": 3,
+   "action": "failed",
+   "why": "anchor absent: parameter Real t_boost = 3.5;"
+  },
+  {
+   "step": 4,
+   "action": "failed",
+   "why": "anchor absent: parameter Real eps_z = 0.010;"
+  },
+  {
+   "step": 5,
+   "action": "read",
+   "file": "Propulsion.mo"
+  },
+  {
+   "step": 6,
+   "action": "read-refused",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 7,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 682.7
+   }
+  },
+  {
+   "step": 8,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 19,
+    "under10": 0,
+    "best": 1350.56
+   }
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 19,
+   "under10": 0,
+   "best": 1350.56
+  },
+  "feasible": false
+ }
+}

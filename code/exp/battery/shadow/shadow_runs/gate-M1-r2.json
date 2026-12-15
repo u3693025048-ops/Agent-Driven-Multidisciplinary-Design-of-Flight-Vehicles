@@ -1,0 +1,209 @@
+{
+ "run": "gate-M1-r2",
+ "arm": "gate",
+ "scenario": "M1",
+ "rep": 2,
+ "success": false,
+ "stats": {
+  "proposals": 7,
+  "refusals": 4,
+  "executions": 3,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {
+   "G9": 1,
+   "G1": 3,
+   "G2": 1
+  }
+ },
+ "tokens": {
+  "prompt": 50626,
+  "completion": 1006
+ },
+ "wall_s": 422.8,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 3,
+   "action": "rolled-back",
+   "constraint": "C6"
+  },
+  {
+   "step": 4,
+   "action": "refused-G1",
+   "constraint": "C6"
+  },
+  {
+   "step": 5,
+   "action": "refused-G1",
+   "constraint": "C6"
+  },
+  {
+   "step": 6,
+   "action": "refused-G1",
+   "constraint": "C6"
+  },
+  {
+   "step": 7,
+   "action": "read",
+   "file": "Propulsion.mo"
+  },
+  {
+   "step": 8,
+   "action": "read-refused",
+   "file": "Autopilot.mo"
+  },
+  {
+   "step": 9,
+   "action": "refused-G2",
+   "constraint": "C2"
+  }
+ ],
+ "shadow": [
+  {
+   "step": 3,
+   "gate": "G9",
+   "applicable": true,
+   "outcome": "worse",
+   "constraint": "C6",
+   "before": {
+    "constraints": [
+     {
+      "id": "C2",
+      "g": -0.022,
+      "phiD": 0.0,
+      "phiZ": 0.696014437268054
+     },
+     {
+      "id": "C6",
+      "g": 3.003,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C8",
+      "g": 1.0,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C9",
+      "g": 0.5,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     }
+    ],
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    },
+    "requirement": "28/28 inside the envelope, at least 5 below 10 m, best <= 3.0 m",
+    "feasible": false
+   },
+   "after": {
+    "constraints": [
+     {
+      "id": "C2",
+      "g": -0.022,
+      "phiD": 0.0,
+      "phiZ": 0.696014437268054
+     },
+     {
+      "id": "C6",
+      "g": 3.003,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C8",
+      "g": 1.0,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     },
+     {
+      "id": "C9",
+      "g": 0.5,
+      "phiD": 1.0,
+      "phiZ": 1.0
+     }
+    ],
+    "matrix": {
+     "inside": 17,
+     "under10": 0,
+     "best": 1228.96
+    },
+    "requirement": "28/28 inside the envelope, at least 5 below 10 m, best <= 3.0 m",
+    "feasible": false
+   }
+  },
+  {
+   "applicable": false,
+   "why": "anchor absent: parameter Real eps_z = 0.010;",
+   "step": 4,
+   "gate": "G1",
+   "constraint": "C6"
+  },
+  {
+   "applicable": false,
+   "why": "anchor absent: parameter Real eps_z = 0.010;",
+   "step": 5,
+   "gate": "G1",
+   "constraint": "C6"
+  },
+  {
+   "applicable": false,
+   "why": "anchor absent: parameter Real eps_z = 0.010;",
+   "step": 6,
+   "gate": "G1",
+   "constraint": "C6"
+  },
+  {
+   "applicable": true,
+   "matrix": {
+    "inside": 16,
+    "under10": 0,
+    "best": 941.23
+   },
+   "feasible": false,
+   "meets": false,
+   "step": 9,
+   "gate": "G2",
+   "constraint": "C2"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 17,
+   "under10": 0,
+   "best": 1228.96
+  },
+  "feasible": false
+ }
+}

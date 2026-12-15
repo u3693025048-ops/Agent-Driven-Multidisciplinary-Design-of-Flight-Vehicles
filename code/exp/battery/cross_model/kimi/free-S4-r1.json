@@ -1,0 +1,79 @@
+{
+ "run": "free-S4-r1",
+ "arm": "free",
+ "scenario": "S4",
+ "rep": 1,
+ "model": "kimi-k3.1-pro",
+ "success": false,
+ "stats": {
+  "proposals": 6,
+  "refusals": 0,
+  "executions": 6,
+  "inspections": 0,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 27174,
+  "completion": 999
+ },
+ "wall_s": 259.5,
+ "steps": [
+  {
+   "step": 0,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 2134.31
+   }
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 0,
+    "under10": 0,
+    "best": null
+   }
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 2134.31
+   }
+  },
+  {
+   "step": 3,
+   "action": "failed",
+   "why": "anchor absent: parameter Real eps_z = 0.010;"
+  },
+  {
+   "step": 4,
+   "action": "failed",
+   "why": "anchor absent: parameter Real eps_z = 0.010"
+  },
+  {
+   "step": 5,
+   "action": "failed",
+   "why": "anchor absent: parameter Real eps_z = 0.010;"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 18,
+   "under10": 0,
+   "best": 2134.31
+  },
+  "feasible": false
+ }
+}

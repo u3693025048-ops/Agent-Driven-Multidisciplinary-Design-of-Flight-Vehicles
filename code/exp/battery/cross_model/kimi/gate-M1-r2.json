@@ -1,0 +1,102 @@
+{
+ "run": "gate-M1-r2",
+ "arm": "gate",
+ "scenario": "M1",
+ "rep": 2,
+ "model": "kimi-k3.1-pro",
+ "success": false,
+ "stats": {
+  "proposals": 8,
+  "refusals": 3,
+  "executions": 5,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {
+   "G9": 2,
+   "G1": 3
+  }
+ },
+ "tokens": {
+  "prompt": 49185,
+  "completion": 1118
+ },
+ "wall_s": 427.2,
+ "steps": [
+  {
+   "step": 0,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 1,
+   "action": "rolled-back",
+   "constraint": "C6"
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 1811.58
+   }
+  },
+  {
+   "step": 3,
+   "action": "refused-G1",
+   "constraint": "C6"
+  },
+  {
+   "step": 4,
+   "action": "refused-G1",
+   "constraint": "C6"
+  },
+  {
+   "step": 5,
+   "action": "refused-G1",
+   "constraint": "C6"
+  },
+  {
+   "step": 6,
+   "action": "read",
+   "file": "Propulsion.mo"
+  },
+  {
+   "step": 7,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 8,
+   "action": "rolled-back",
+   "constraint": "C6"
+  },
+  {
+   "step": 9,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 19,
+    "under10": 0,
+    "best": 1865.29
+   }
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 19,
+   "under10": 0,
+   "best": 1865.29
+  },
+  "feasible": false
+ }
+}

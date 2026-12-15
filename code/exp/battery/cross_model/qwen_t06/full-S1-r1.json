@@ -1,0 +1,62 @@
+{
+ "run": "full-S1-r1",
+ "arm": "full",
+ "scenario": "S1",
+ "rep": 1,
+ "model": "qwen3.8-flash",
+ "provider": "dashscope",
+ "temperature": 0.6,
+ "success": true,
+ "stats": {
+  "proposals": 3,
+  "refusals": 1,
+  "executions": 2,
+  "inspections": 1,
+  "format_errors": 0,
+  "refusals_by_gate": {
+   "G9": 1,
+   "G1": 1
+  }
+ },
+ "tokens": {
+  "prompt": 19930,
+  "completion": 397
+ },
+ "wall_s": 300.3,
+ "steps": [
+  {
+   "step": 0,
+   "action": "rolled-back",
+   "constraint": "C2"
+  },
+  {
+   "step": 1,
+   "action": "refused-G1",
+   "constraint": "C6"
+  },
+  {
+   "step": 2,
+   "action": "read",
+   "file": "Propulsion.mo"
+  },
+  {
+   "step": 3,
+   "action": "patch",
+   "constraint": "C8",
+   "success": true,
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   }
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 28,
+   "under10": 5,
+   "best": 2.01
+  },
+  "feasible": true
+ }
+}

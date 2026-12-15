@@ -1,0 +1,69 @@
+{
+ "condition": "A-15km",
+ "report": [
+  {
+   "variable": "ln",
+   "step": 0.01,
+   "df_h": 0,
+   "df_h2": 0,
+   "rel_f": 0,
+   "max_rel_g": 0.0018390783290782229
+  },
+  {
+   "variable": "D",
+   "step": 0.002,
+   "df_h": 0,
+   "df_h2": 0,
+   "rel_f": 0,
+   "max_rel_g": 0
+  },
+  {
+   "variable": "Sf",
+   "step": 0.004,
+   "df_h": 0,
+   "df_h2": 0,
+   "rel_f": 0,
+   "max_rel_g": 0.0027615377342963816
+  },
+  {
+   "variable": "xf",
+   "step": 0.01,
+   "df_h": 0,
+   "df_h2": 0,
+   "rel_f": 0,
+   "max_rel_g": 0.0011118377012834255
+  },
+  {
+   "variable": "lg",
+   "step": 0.02,
+   "df_h": 55.05522400000013,
+   "df_h2": 55.05522400000013,
+   "rel_f": 0,
+   "max_rel_g": 0.002368404344621346
+  },
+  {
+   "variable": "dt",
+   "step": 0.001,
+   "df_h": 0,
+   "df_h2": 0,
+   "rel_f": 0,
+   "max_rel_g": 0.003322259136219764
+  },
+  {
+   "variable": "wc",
+   "step": 0.25,
+   "df_h": 0,
+   "df_h2": 0,
+   "rel_f": 0,
+   "max_rel_g": 0.00947268999465201
+  },
+  {
+   "variable": "kg",
+   "step": 0.1,
+   "df_h": 0,
+   "df_h2": 0,
+   "rel_f": 0,
+   "max_rel_g": 0.003077010744652676
+  }
+ ]
+}

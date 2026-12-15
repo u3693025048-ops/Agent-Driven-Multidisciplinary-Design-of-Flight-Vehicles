@@ -1,0 +1,59 @@
+{
+ "run": "grow-M1-r3",
+ "arm": "grow",
+ "scenario": "M1",
+ "rep": 3,
+ "success": false,
+ "stats": {
+  "proposals": 1,
+  "refusals": 0,
+  "executions": 1,
+  "inspections": 0,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 8120,
+  "completion": 267
+ },
+ "wall_s": 52.8,
+ "steps": [
+  {
+   "step": 0,
+   "action": "patch",
+   "constraint": "C6",
+   "unit": "propulsion",
+   "layer": "L1",
+   "revisions": [
+    {
+     "file": "Propulsion.mo",
+     "from": [
+      "parameter Real eps_z = 0.010;"
+     ],
+     "to": [
+      "parameter Real eps_z = 0;"
+     ]
+    }
+   ],
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 1,
+   "action": "stop",
+   "reason": "C6 improved from 3.72 to 3.003 with the only library entry available (eps_z misalignment removal), but the remaining vio"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 17,
+   "under10": 0,
+   "best": 1228.96
+  },
+  "feasible": false
+ }
+}

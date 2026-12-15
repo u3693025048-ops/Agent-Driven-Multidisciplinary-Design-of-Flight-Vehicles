@@ -1,0 +1,74 @@
+{
+ "run": "full-S1-r1",
+ "arm": "full",
+ "scenario": "S1",
+ "rep": 1,
+ "success": true,
+ "stats": {
+  "proposals": 3,
+  "refusals": 2,
+  "executions": 1,
+  "inspections": 1,
+  "format_errors": 0,
+  "refusals_by_gate": {
+   "G1": 2
+  }
+ },
+ "tokens": {
+  "prompt": 20278,
+  "completion": 628
+ },
+ "wall_s": 99.6,
+ "steps": [
+  {
+   "step": 0,
+   "action": "refused-G1",
+   "constraint": "C6"
+  },
+  {
+   "step": 1,
+   "action": "refused-G1",
+   "constraint": "C2"
+  },
+  {
+   "step": 2,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 3,
+   "action": "patch",
+   "constraint": "C8",
+   "success": true,
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   }
+  }
+ ],
+ "shadow": [
+  {
+   "applicable": false,
+   "why": "anchor absent: parameter Real eps_z = 0.010",
+   "step": 0,
+   "gate": "G1",
+   "constraint": "C6"
+  },
+  {
+   "applicable": false,
+   "why": "anchor absent: parameter Real tauServo = 0.165",
+   "step": 1,
+   "gate": "G1",
+   "constraint": "C2"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 28,
+   "under10": 5,
+   "best": 2.01
+  },
+  "feasible": true
+ }
+}

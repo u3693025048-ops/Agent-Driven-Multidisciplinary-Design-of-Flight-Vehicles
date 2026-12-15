@@ -1,0 +1,77 @@
+{
+ "note": "Main E2 battery, 5 runs per scenario (deepseek-v4.1-flash, temperature 0).",
+ "by_arm": {
+  "free": {
+   "S1": {
+    "success": 0,
+    "n": 5
+   },
+   "S3": {
+    "success": 5,
+    "n": 5
+   },
+   "S4": {
+    "success": 0,
+    "n": 5
+   },
+   "M1": {
+    "success": 0,
+    "n": 5
+   }
+  },
+  "gate": {
+   "S1": {
+    "success": 0,
+    "n": 5
+   },
+   "S3": {
+    "success": 5,
+    "n": 5
+   },
+   "S4": {
+    "success": 0,
+    "n": 5
+   },
+   "M1": {
+    "success": 0,
+    "n": 5
+   }
+  },
+  "library": {
+   "S1": {
+    "success": 5,
+    "n": 5
+   },
+   "S3": {
+    "success": 5,
+    "n": 5
+   },
+   "S4": {
+    "success": 5,
+    "n": 5
+   },
+   "M1": {
+    "success": 4,
+    "n": 5
+   }
+  },
+  "full": {
+   "S1": {
+    "success": 5,
+    "n": 5
+   },
+   "S3": {
+    "success": 5,
+    "n": 5
+   },
+   "S4": {
+    "success": 5,
+    "n": 5
+   },
+   "M1": {
+    "success": 3,
+    "n": 5
+   }
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "note": "Measured SU2 wing points (thickness ratio 0.85, alpha 8 deg). W4_g values are the normalised constraint values computed with the calibrated surrogate at base values of the other variables.",
+ "points": [
+  {
+   "thetaOuter": -2.0,
+   "tcScale": 0.85,
+   "CL": 0.2875457975,
+   "CD": 0.04521392344,
+   "CMz": -0.001482460049,
+   "W4_g": -0.16
+  },
+  {
+   "thetaOuter": 2.0,
+   "tcScale": 0.85,
+   "CL": 0.2498238037,
+   "CD": 0.04175452104,
+   "CMz": -0.01263959307,
+   "W4_g": 0.38
+  }
+ ]
+}

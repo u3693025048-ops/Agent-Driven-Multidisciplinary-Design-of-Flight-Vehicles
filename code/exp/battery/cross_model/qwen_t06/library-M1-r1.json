@@ -1,0 +1,60 @@
+{
+ "run": "library-M1-r1",
+ "arm": "library",
+ "scenario": "M1",
+ "rep": 1,
+ "model": "qwen3.8-flash",
+ "provider": "dashscope",
+ "temperature": 0.6,
+ "success": true,
+ "stats": {
+  "proposals": 3,
+  "refusals": 0,
+  "executions": 3,
+  "inspections": 0,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 14335,
+  "completion": 375
+ },
+ "wall_s": 222.1,
+ "steps": [
+  {
+   "step": 0,
+   "action": "failed",
+   "why": "anchor absent: parameter Real Kq = 6.0"
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1625.89
+   }
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C8",
+   "success": true,
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   }
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 28,
+   "under10": 5,
+   "best": 2.01
+  },
+  "feasible": true
+ }
+}

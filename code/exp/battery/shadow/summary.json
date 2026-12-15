@@ -1,0 +1,24 @@
+{
+ "runs": 40,
+ "success": {
+  "full": 18,
+  "gate": 5
+ },
+ "n": {
+  "full": 20,
+  "gate": 20
+ },
+ "refusals_by_gate": {
+  "G1": 43,
+  "G9": 48,
+  "G2": 5,
+  "G8": 6
+ },
+ "shadow_outcomes": {
+  "G1_unapplicable": 43,
+  "G9_would_worsen": 48,
+  "G2_would_fail": 5,
+  "G8_would_stop": 6
+ },
+ "note": "Shadow of refused proposals, premature stops and G9 rollbacks; counts differ slightly from the original 80-run battery."
+}

@@ -1,5 +1,25 @@
 # Release notes
 
+## v1.1 (2026-12-15)
+
+Revision accompanying the second-round response. The v1.0 content is retained; the
+following are added.
+
+- `code/exp/battery/growth/`: empty-store growth and matched static arms (20 + 20 runs),
+  the learned store (one C6 row), the two runners and a summary. The grow arm clears
+  5 of 20 and learns only the C6 row; the static arm with that row also clears 5 of 20.
+- `code/exp/battery/shadow/`: gate counterfactual (shadow) runs of the gate and full arms
+  (40 records) and their summary. Refused proposals, premature stops and G9 rollbacks are
+  applied to a copy and measured.
+- `code/exp/m7/`: the D = 0.203 m chain optimisation, the CEP sweep, start-point runs,
+  finite-difference consistency check, the propellant-CEP scan, and the scripts.
+- `code/exp/battery/per_scenario_summary.json`: main-battery per-scenario counts.
+- `code/exp/wing_repair/`: the measured SU2 wing repair point against the W4 constraint.
+- Updated README/README_EN figure numbers; `checksums.sha256` regenerated.
+
+The five-layer skill vocabulary is reported in this revision as a design convention, not
+as a tested authority mechanism; the release retains the controller and the simulation
+code used to define it.
 ## v1.0 (2026-12-15)
 
 First archival release accompanying the revised manuscript.

@@ -1,0 +1,87 @@
+{
+ "run": "gate-S4-r0",
+ "arm": "gate",
+ "scenario": "S4",
+ "rep": 0,
+ "model": "kimi-k3.1-pro",
+ "success": false,
+ "stats": {
+  "proposals": 7,
+  "refusals": 1,
+  "executions": 6,
+  "inspections": 0,
+  "format_errors": 1,
+  "refusals_by_gate": {
+   "G2": 1,
+   "G9": 3
+  }
+ },
+ "tokens": {
+  "prompt": 36544,
+  "completion": 4312
+ },
+ "wall_s": 511.9,
+ "steps": [
+  {
+   "step": 0,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 2134.31
+   }
+  },
+  {
+   "step": 1,
+   "action": "refused-G2",
+   "constraint": "C6"
+  },
+  {
+   "step": 2,
+   "action": "rolled-back",
+   "constraint": "C6"
+  },
+  {
+   "step": 4,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 19,
+    "under10": 0,
+    "best": 1191.52
+   }
+  },
+  {
+   "step": 5,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 19,
+    "under10": 0,
+    "best": 630.21
+   }
+  },
+  {
+   "step": 6,
+   "action": "rolled-back",
+   "constraint": "C6"
+  },
+  {
+   "step": 7,
+   "action": "rolled-back",
+   "constraint": "C2"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 19,
+   "under10": 0,
+   "best": 630.21
+  },
+  "feasible": false
+ }
+}

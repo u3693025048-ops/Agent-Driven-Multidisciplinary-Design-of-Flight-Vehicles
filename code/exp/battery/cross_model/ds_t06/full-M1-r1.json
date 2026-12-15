@@ -1,0 +1,104 @@
+{
+ "run": "full-M1-r1",
+ "arm": "full",
+ "scenario": "M1",
+ "rep": 1,
+ "model": "deepseek-v4.1-flash",
+ "provider": "dashscope",
+ "temperature": 0.6,
+ "success": false,
+ "stats": {
+  "proposals": 8,
+  "refusals": 4,
+  "executions": 4,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {
+   "G1": 4,
+   "G9": 1
+  }
+ },
+ "tokens": {
+  "prompt": 54694,
+  "completion": 1275
+ },
+ "wall_s": 212.5,
+ "steps": [
+  {
+   "step": 0,
+   "action": "refused-G1",
+   "constraint": "C2"
+  },
+  {
+   "step": 1,
+   "action": "rolled-back",
+   "constraint": "C2"
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 3,
+   "action": "refused-G1",
+   "constraint": "C2"
+  },
+  {
+   "step": 4,
+   "action": "refused-G1",
+   "constraint": "C2"
+  },
+  {
+   "step": 5,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 6,
+   "action": "refused-G1",
+   "constraint": "C6"
+  },
+  {
+   "step": 7,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1625.89
+   }
+  },
+  {
+   "step": 8,
+   "action": "read",
+   "file": "Propulsion.mo"
+  },
+  {
+   "step": 9,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1070.22
+   }
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 20,
+   "under10": 0,
+   "best": 1070.22
+  },
+  "feasible": false
+ }
+}

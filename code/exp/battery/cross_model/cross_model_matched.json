@@ -1,0 +1,515 @@
+{
+ "deepseek-v4.1-flash": {
+  "runs": 48,
+  "arms": {
+   "free": {
+    "n": 12,
+    "success": 3,
+    "rate": 0.25,
+    "exec_mean": 4.333333333333333,
+    "exec_sd": 2.1033883198882757,
+    "ref_mean": 0.0,
+    "ref_sd": 0.0,
+    "tok_mean": 36385.333333333336,
+    "wall_mean": 643.5583333333333,
+    "by_scenario": {
+     "S1": {
+      "n": 3,
+      "succ": 0,
+      "exec": 5.0
+     },
+     "S3": {
+      "n": 3,
+      "succ": 3,
+      "exec": 1.0
+     },
+     "M1": {
+      "n": 3,
+      "succ": 0,
+      "exec": 5.666666666666667
+     },
+     "S4": {
+      "n": 3,
+      "succ": 0,
+      "exec": 5.666666666666667
+     }
+    },
+    "errors": 0,
+    "temperatures": [
+     0.6
+    ],
+    "providers": [
+     "dashscope"
+    ]
+   },
+   "gate": {
+    "n": 12,
+    "success": 3,
+    "rate": 0.25,
+    "exec_mean": 3.9166666666666665,
+    "exec_sd": 1.8319554050414562,
+    "ref_mean": 1.5833333333333333,
+    "ref_sd": 1.5642792899510294,
+    "tok_mean": 42390.25,
+    "wall_mean": 542.3666666666667,
+    "by_scenario": {
+     "S1": {
+      "n": 3,
+      "succ": 0,
+      "exec": 5.333333333333333
+     },
+     "S3": {
+      "n": 3,
+      "succ": 3,
+      "exec": 1.3333333333333333
+     },
+     "M1": {
+      "n": 3,
+      "succ": 0,
+      "exec": 4.666666666666667
+     },
+     "S4": {
+      "n": 3,
+      "succ": 0,
+      "exec": 4.333333333333333
+     }
+    },
+    "errors": 0,
+    "temperatures": [
+     0.6
+    ],
+    "providers": [
+     "dashscope"
+    ]
+   },
+   "library": {
+    "n": 12,
+    "success": 12,
+    "rate": 1.0,
+    "exec_mean": 3.0,
+    "exec_sd": 1.4142135623730951,
+    "ref_mean": 0.0,
+    "ref_sd": 0.0,
+    "tok_mean": 17053.833333333332,
+    "wall_mean": 215.54999999999995,
+    "by_scenario": {
+     "S1": {
+      "n": 3,
+      "succ": 3,
+      "exec": 3.3333333333333335
+     },
+     "S3": {
+      "n": 3,
+      "succ": 3,
+      "exec": 1.0
+     },
+     "M1": {
+      "n": 3,
+      "succ": 3,
+      "exec": 4.666666666666667
+     },
+     "S4": {
+      "n": 3,
+      "succ": 3,
+      "exec": 3.0
+     }
+    },
+    "errors": 0,
+    "temperatures": [
+     0.6
+    ],
+    "providers": [
+     "dashscope"
+    ]
+   },
+   "full": {
+    "n": 12,
+    "success": 10,
+    "rate": 0.8333333333333334,
+    "exec_mean": 3.0,
+    "exec_sd": 1.4770978917519928,
+    "ref_mean": 1.0833333333333333,
+    "ref_sd": 1.378954368902449,
+    "tok_mean": 23352.416666666668,
+    "wall_mean": 265.225,
+    "by_scenario": {
+     "S1": {
+      "n": 3,
+      "succ": 2,
+      "exec": 4.666666666666667
+     },
+     "S3": {
+      "n": 3,
+      "succ": 3,
+      "exec": 1.0
+     },
+     "M1": {
+      "n": 3,
+      "succ": 2,
+      "exec": 3.3333333333333335
+     },
+     "S4": {
+      "n": 3,
+      "succ": 3,
+      "exec": 3.0
+     }
+    },
+    "errors": 0,
+    "temperatures": [
+     0.6
+    ],
+    "providers": [
+     "dashscope"
+    ]
+   }
+  },
+  "rank_by_rate": [
+   "library",
+   "full",
+   "free",
+   "gate"
+  ]
+ },
+ "qwen3.8-flash": {
+  "runs": 48,
+  "arms": {
+   "free": {
+    "n": 12,
+    "success": 3,
+    "rate": 0.25,
+    "exec_mean": 4.666666666666667,
+    "exec_sd": 2.229281716090851,
+    "ref_mean": 0.0,
+    "ref_sd": 0.0,
+    "tok_mean": 36423.75,
+    "wall_mean": 588.7833333333334,
+    "by_scenario": {
+     "S1": {
+      "n": 3,
+      "succ": 0,
+      "exec": 6.0
+     },
+     "S3": {
+      "n": 3,
+      "succ": 3,
+      "exec": 1.0
+     },
+     "M1": {
+      "n": 3,
+      "succ": 0,
+      "exec": 6.0
+     },
+     "S4": {
+      "n": 3,
+      "succ": 0,
+      "exec": 5.666666666666667
+     }
+    },
+    "errors": 0,
+    "temperatures": [
+     0.6
+    ],
+    "providers": [
+     "dashscope"
+    ]
+   },
+   "gate": {
+    "n": 12,
+    "success": 3,
+    "rate": 0.25,
+    "exec_mean": 3.6666666666666665,
+    "exec_sd": 2.1461734799546393,
+    "ref_mean": 2.1666666666666665,
+    "ref_sd": 2.1248885888797826,
+    "tok_mean": 42517.25,
+    "wall_mean": 557.2583333333333,
+    "by_scenario": {
+     "S1": {
+      "n": 3,
+      "succ": 0,
+      "exec": 5.666666666666667
+     },
+     "S3": {
+      "n": 3,
+      "succ": 3,
+      "exec": 1.0
+     },
+     "M1": {
+      "n": 3,
+      "succ": 0,
+      "exec": 3.3333333333333335
+     },
+     "S4": {
+      "n": 3,
+      "succ": 0,
+      "exec": 4.666666666666667
+     }
+    },
+    "errors": 0,
+    "temperatures": [
+     0.6
+    ],
+    "providers": [
+     "dashscope"
+    ]
+   },
+   "library": {
+    "n": 12,
+    "success": 12,
+    "rate": 1.0,
+    "exec_mean": 2.8333333333333335,
+    "exec_sd": 0.5773502691896257,
+    "ref_mean": 0.0,
+    "ref_sd": 0.0,
+    "tok_mean": 15214.416666666666,
+    "wall_mean": 219.70833333333334,
+    "by_scenario": {
+     "S1": {
+      "n": 3,
+      "succ": 3,
+      "exec": 3.3333333333333335
+     },
+     "S3": {
+      "n": 3,
+      "succ": 3,
+      "exec": 2.0
+     },
+     "M1": {
+      "n": 3,
+      "succ": 3,
+      "exec": 3.0
+     },
+     "S4": {
+      "n": 3,
+      "succ": 3,
+      "exec": 3.0
+     }
+    },
+    "errors": 0,
+    "temperatures": [
+     0.6
+    ],
+    "providers": [
+     "dashscope"
+    ]
+   },
+   "full": {
+    "n": 12,
+    "success": 12,
+    "rate": 1.0,
+    "exec_mean": 2.3333333333333335,
+    "exec_sd": 1.1547005383792515,
+    "ref_mean": 0.9166666666666666,
+    "ref_sd": 0.90033663737852,
+    "tok_mean": 18322.5,
+    "wall_mean": 271.8333333333333,
+    "by_scenario": {
+     "S1": {
+      "n": 3,
+      "succ": 3,
+      "exec": 1.6666666666666667
+     },
+     "S3": {
+      "n": 3,
+      "succ": 3,
+      "exec": 1.0
+     },
+     "M1": {
+      "n": 3,
+      "succ": 3,
+      "exec": 3.0
+     },
+     "S4": {
+      "n": 3,
+      "succ": 3,
+      "exec": 3.6666666666666665
+     }
+    },
+    "errors": 0,
+    "temperatures": [
+     0.6
+    ],
+    "providers": [
+     "dashscope"
+    ]
+   }
+  },
+  "rank_by_rate": [
+   "library",
+   "full",
+   "free",
+   "gate"
+  ]
+ },
+ "kimi-k3.1-pro": {
+  "runs": 48,
+  "arms": {
+   "free": {
+    "n": 12,
+    "success": 3,
+    "rate": 0.25,
+    "exec_mean": 4.666666666666667,
+    "exec_sd": 2.229281716090851,
+    "ref_mean": 0.0,
+    "ref_sd": 0.0,
+    "tok_mean": 26935.5,
+    "wall_mean": 418.46666666666664,
+    "by_scenario": {
+     "S1": {
+      "n": 3,
+      "succ": 0,
+      "exec": 6.0
+     },
+     "S3": {
+      "n": 3,
+      "succ": 3,
+      "exec": 1.0
+     },
+     "M1": {
+      "n": 3,
+      "succ": 0,
+      "exec": 5.666666666666667
+     },
+     "S4": {
+      "n": 3,
+      "succ": 0,
+      "exec": 6.0
+     }
+    },
+    "errors": 0,
+    "temperatures": [
+     "not-recorded"
+    ],
+    "providers": [
+     "kimi-batch"
+    ]
+   },
+   "gate": {
+    "n": 12,
+    "success": 3,
+    "rate": 0.25,
+    "exec_mean": 4.166666666666667,
+    "exec_sd": 2.3677121037112188,
+    "ref_mean": 1.5833333333333333,
+    "ref_sd": 1.781640374554423,
+    "tok_mean": 34254.166666666664,
+    "wall_mean": 468.8166666666666,
+    "by_scenario": {
+     "S1": {
+      "n": 3,
+      "succ": 0,
+      "exec": 6.0
+     },
+     "S3": {
+      "n": 3,
+      "succ": 3,
+      "exec": 1.0
+     },
+     "M1": {
+      "n": 3,
+      "succ": 0,
+      "exec": 5.333333333333333
+     },
+     "S4": {
+      "n": 3,
+      "succ": 0,
+      "exec": 4.333333333333333
+     }
+    },
+    "errors": 0,
+    "temperatures": [
+     "not-recorded"
+    ],
+    "providers": [
+     "kimi-batch"
+    ]
+   },
+   "library": {
+    "n": 12,
+    "success": 11,
+    "rate": 0.9166666666666666,
+    "exec_mean": 2.6666666666666665,
+    "exec_sd": 1.3706888336846839,
+    "ref_mean": 0.0,
+    "ref_sd": 0.0,
+    "tok_mean": 12447.083333333334,
+    "wall_mean": 136.98333333333332,
+    "by_scenario": {
+     "S1": {
+      "n": 3,
+      "succ": 3,
+      "exec": 1.6666666666666667
+     },
+     "S3": {
+      "n": 3,
+      "succ": 3,
+      "exec": 2.0
+     },
+     "M1": {
+      "n": 3,
+      "succ": 2,
+      "exec": 4.0
+     },
+     "S4": {
+      "n": 3,
+      "succ": 3,
+      "exec": 3.0
+     }
+    },
+    "errors": 0,
+    "temperatures": [
+     "not-recorded"
+    ],
+    "providers": [
+     "kimi-batch"
+    ]
+   },
+   "full": {
+    "n": 12,
+    "success": 12,
+    "rate": 1.0,
+    "exec_mean": 2.1666666666666665,
+    "exec_sd": 1.2673044646258473,
+    "ref_mean": 0.9166666666666666,
+    "ref_sd": 0.7929614610987591,
+    "tok_mean": 14850.75,
+    "wall_mean": 120.34166666666668,
+    "by_scenario": {
+     "S1": {
+      "n": 3,
+      "succ": 3,
+      "exec": 1.0
+     },
+     "S3": {
+      "n": 3,
+      "succ": 3,
+      "exec": 1.0
+     },
+     "M1": {
+      "n": 3,
+      "succ": 3,
+      "exec": 3.3333333333333335
+     },
+     "S4": {
+      "n": 3,
+      "succ": 3,
+      "exec": 3.3333333333333335
+     }
+    },
+    "errors": 0,
+    "temperatures": [
+     "not-recorded"
+    ],
+    "providers": [
+     "kimi-batch"
+    ]
+   }
+  },
+  "rank_by_rate": [
+   "full",
+   "library",
+   "free",
+   "gate"
+  ]
+ }
+}

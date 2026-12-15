@@ -1,0 +1,130 @@
+{
+ "run": "full-M1-r2",
+ "arm": "full",
+ "scenario": "M1",
+ "rep": 2,
+ "success": false,
+ "stats": {
+  "proposals": 7,
+  "refusals": 4,
+  "executions": 3,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {
+   "G1": 4
+  }
+ },
+ "tokens": {
+  "prompt": 55953,
+  "completion": 1076
+ },
+ "wall_s": 211.1,
+ "steps": [
+  {
+   "step": 0,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 1,
+   "action": "refused-G1",
+   "constraint": "C2"
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1625.89
+   }
+  },
+  {
+   "step": 3,
+   "action": "refused-G1",
+   "constraint": "C6"
+  },
+  {
+   "step": 4,
+   "action": "read",
+   "file": "Propulsion.mo"
+  },
+  {
+   "step": 5,
+   "action": "refused-G1",
+   "constraint": "C2"
+  },
+  {
+   "step": 6,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 7,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1070.22
+   }
+  },
+  {
+   "step": 8,
+   "action": "refused-G1",
+   "constraint": "C6"
+  },
+  {
+   "step": 9,
+   "action": "read-refused",
+   "file": "Propulsion.mo"
+  }
+ ],
+ "shadow": [
+  {
+   "applicable": false,
+   "why": "anchor absent: parameter Real Kq = 6.0",
+   "step": 1,
+   "gate": "G1",
+   "constraint": "C2"
+  },
+  {
+   "applicable": false,
+   "why": "anchor absent: parameter Real eps_z = 0.010",
+   "step": 3,
+   "gate": "G1",
+   "constraint": "C6"
+  },
+  {
+   "applicable": false,
+   "why": "anchor absent: parameter Real tauServo = 0.165",
+   "step": 5,
+   "gate": "G1",
+   "constraint": "C2"
+  },
+  {
+   "applicable": false,
+   "why": "anchor absent: parameter Real eps_z = 0.010",
+   "step": 8,
+   "gate": "G1",
+   "constraint": "C6"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 20,
+   "under10": 0,
+   "best": 1070.22
+  },
+  "feasible": false
+ }
+}

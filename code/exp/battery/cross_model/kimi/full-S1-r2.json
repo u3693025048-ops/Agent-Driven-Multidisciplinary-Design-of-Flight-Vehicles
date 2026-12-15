@@ -1,0 +1,54 @@
+{
+ "run": "full-S1-r2",
+ "arm": "full",
+ "scenario": "S1",
+ "rep": 2,
+ "model": "kimi-k3.1-pro",
+ "success": true,
+ "stats": {
+  "proposals": 3,
+  "refusals": 2,
+  "executions": 1,
+  "inspections": 0,
+  "format_errors": 0,
+  "refusals_by_gate": {
+   "G1": 2
+  }
+ },
+ "tokens": {
+  "prompt": 13538,
+  "completion": 403
+ },
+ "wall_s": 67.9,
+ "steps": [
+  {
+   "step": 0,
+   "action": "refused-G1",
+   "constraint": "C2"
+  },
+  {
+   "step": 1,
+   "action": "refused-G1",
+   "constraint": "C6"
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C8",
+   "success": true,
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   }
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 28,
+   "under10": 5,
+   "best": 2.01
+  },
+  "feasible": true
+ }
+}

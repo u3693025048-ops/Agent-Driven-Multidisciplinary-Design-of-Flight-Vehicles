@@ -1,0 +1,97 @@
+{
+ "run": "free-S4-r2",
+ "arm": "free",
+ "scenario": "S4",
+ "rep": 2,
+ "model": "deepseek-v4.1-flash",
+ "provider": "dashscope",
+ "temperature": 0.6,
+ "success": false,
+ "stats": {
+  "proposals": 5,
+  "refusals": 0,
+  "executions": 5,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 42607,
+  "completion": 1084
+ },
+ "wall_s": 861.6,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 2134.31
+   }
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 2232.84
+   }
+  },
+  {
+   "step": 3,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 4,
+   "action": "failed",
+   "why": "anchor absent: parameter Real Kq = 6.0 \"rate loop gain at q_ref; the linear"
+  },
+  {
+   "step": 5,
+   "action": "read",
+   "file": "Autopilot.mo"
+  },
+  {
+   "step": 6,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 799.84
+   }
+  },
+  {
+   "step": 7,
+   "action": "stop",
+   "reason": "One patch left; remaining violations (C6 g=3.0, C2 miss distance, 0/28 inside) cannot be closed by a single anchor edit,"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 17,
+   "under10": 0,
+   "best": 799.84
+  },
+  "feasible": false
+ }
+}

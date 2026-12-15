@@ -1,0 +1,31 @@
+== deepseek-v4.1-flash  (runs=48) ==
+arm         n    succ   rate     exec    refus     tokens   wall_s
+free       12     3/12   0.25     4.33     0.00      36385    643.6
+gate       12     3/12   0.25     3.92     1.58      42390    542.4
+library    12    12/12   1.00     3.00     0.00      17054    215.5
+full       12    10/12   0.83     3.00     1.08      23352    265.2
+rank by success rate: library > full > free > gate
+temperatures seen: {"free": [0.6], "gate": [0.6], "library": [0.6], "full": [0.6]}
+
+== qwen3.8-flash  (runs=48) ==
+arm         n    succ   rate     exec    refus     tokens   wall_s
+free       12     3/12   0.25     4.67     0.00      36424    588.8
+gate       12     3/12   0.25     3.67     2.17      42517    557.3
+library    12    12/12   1.00     2.83     0.00      15214    219.7
+full       12    12/12   1.00     2.33     0.92      18322    271.8
+rank by success rate: library > full > free > gate
+temperatures seen: {"free": [0.6], "gate": [0.6], "library": [0.6], "full": [0.6]}
+
+== kimi-k3.1-pro  (runs=48) ==
+arm         n    succ   rate     exec    refus     tokens   wall_s
+free       12     3/12   0.25     4.67     0.00      26936    418.5
+gate       12     3/12   0.25     4.17     1.58      34254    468.8
+library    12    11/12   0.92     2.67     0.00      12447    137.0
+full       12    12/12   1.00     2.17     0.92      14851    120.3
+rank by success rate: full > library > free > gate
+temperatures seen: {"free": ["not-recorded"], "gate": ["not-recorded"], "library": ["not-recorded"], "full": ["not-recorded"]}
+
+pairwise Spearman rho (4-arm success rates):
+  deepseek-v4.1-flash    vs qwen3.8-flash          rho=+0.94
+  deepseek-v4.1-flash    vs kimi-k3.1-pro          rho=+0.78
+  qwen3.8-flash          vs kimi-k3.1-pro          rho=+0.94

@@ -1,0 +1,49 @@
+{
+ "run": "library-S3-r1",
+ "arm": "library",
+ "scenario": "S3",
+ "rep": 1,
+ "model": "qwen3.8-flash",
+ "provider": "dashscope",
+ "temperature": 0.6,
+ "success": true,
+ "stats": {
+  "proposals": 2,
+  "refusals": 0,
+  "executions": 2,
+  "inspections": 0,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 9162,
+  "completion": 221
+ },
+ "wall_s": 150.6,
+ "steps": [
+  {
+   "step": 0,
+   "action": "failed",
+   "why": "anchor absent: parameter Real tauServo = 0.165"
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "success": true,
+   "matrix": {
+    "inside": 28,
+    "under10": 9,
+    "best": 1.0
+   }
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 28,
+   "under10": 9,
+   "best": 1.0
+  },
+  "feasible": true
+ }
+}

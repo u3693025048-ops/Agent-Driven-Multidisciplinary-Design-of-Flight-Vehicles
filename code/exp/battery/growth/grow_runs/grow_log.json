@@ -1,0 +1,124 @@
+[
+ {
+  "run": "grow-S1-r0",
+  "success": false,
+  "store_size": 0,
+  "learned": []
+ },
+ {
+  "run": "grow-S3-r0",
+  "success": true,
+  "store_size": 1,
+  "learned": [
+   "C6"
+  ]
+ },
+ {
+  "run": "grow-S4-r0",
+  "success": false,
+  "store_size": 1,
+  "learned": []
+ },
+ {
+  "run": "grow-M1-r0",
+  "success": false,
+  "store_size": 1,
+  "learned": []
+ },
+ {
+  "run": "grow-S1-r1",
+  "success": false,
+  "store_size": 1,
+  "learned": []
+ },
+ {
+  "run": "grow-S3-r1",
+  "success": true,
+  "store_size": 1,
+  "learned": []
+ },
+ {
+  "run": "grow-S4-r1",
+  "success": false,
+  "store_size": 1,
+  "learned": []
+ },
+ {
+  "run": "grow-M1-r1",
+  "success": false,
+  "store_size": 1,
+  "learned": []
+ },
+ {
+  "run": "grow-S1-r2",
+  "success": false,
+  "store_size": 1,
+  "learned": []
+ },
+ {
+  "run": "grow-S3-r2",
+  "success": true,
+  "store_size": 1,
+  "learned": []
+ },
+ {
+  "run": "grow-S4-r2",
+  "success": false,
+  "store_size": 1,
+  "learned": []
+ },
+ {
+  "run": "grow-M1-r2",
+  "success": false,
+  "store_size": 1,
+  "learned": []
+ },
+ {
+  "run": "grow-S1-r3",
+  "success": false,
+  "store_size": 1,
+  "learned": []
+ },
+ {
+  "run": "grow-S3-r3",
+  "success": true,
+  "store_size": 1,
+  "learned": []
+ },
+ {
+  "run": "grow-S4-r3",
+  "success": false,
+  "store_size": 1,
+  "learned": []
+ },
+ {
+  "run": "grow-M1-r3",
+  "success": false,
+  "store_size": 1,
+  "learned": []
+ },
+ {
+  "run": "grow-S1-r4",
+  "success": false,
+  "store_size": 1,
+  "learned": []
+ },
+ {
+  "run": "grow-S3-r4",
+  "success": true,
+  "store_size": 1,
+  "learned": []
+ },
+ {
+  "run": "grow-S4-r4",
+  "success": false,
+  "store_size": 1,
+  "learned": []
+ },
+ {
+  "run": "grow-M1-r4",
+  "success": false,
+  "store_size": 1,
+  "learned": []
+ }
+]

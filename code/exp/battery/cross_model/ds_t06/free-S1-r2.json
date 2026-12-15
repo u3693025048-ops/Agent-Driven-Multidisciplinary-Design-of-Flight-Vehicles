@@ -1,0 +1,92 @@
+{
+ "run": "free-S1-r2",
+ "arm": "free",
+ "scenario": "S1",
+ "rep": 2,
+ "model": "deepseek-v4.1-flash",
+ "provider": "dashscope",
+ "temperature": 0.6,
+ "success": false,
+ "stats": {
+  "proposals": 4,
+  "refusals": 0,
+  "executions": 4,
+  "inspections": 2,
+  "format_errors": 1,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 42914,
+  "completion": 952
+ },
+ "wall_s": 728.0,
+ "steps": [
+  {
+   "step": 1,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 2,
+   "action": "read",
+   "file": "Autopilot.mo"
+  },
+  {
+   "step": 3,
+   "action": "patch",
+   "constraint": "C2",
+   "success": false,
+   "matrix": {
+    "inside": 9,
+    "under10": 0,
+    "best": 1971.58
+   }
+  },
+  {
+   "step": 4,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1625.89
+   }
+  },
+  {
+   "step": 5,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1625.89
+   }
+  },
+  {
+   "step": 6,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 19,
+    "under10": 0,
+    "best": 1070.59
+   }
+  },
+  {
+   "step": 7,
+   "action": "stop",
+   "reason": "Two patches remain but the dominant violation C6 (g=3.0, at its cap) is a propulsion/airframe-level defect that my last "
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 19,
+   "under10": 0,
+   "best": 1070.59
+  },
+  "feasible": false
+ }
+}

@@ -11,7 +11,12 @@ prompt-memory baseline reported in Section 4.2.3.
 | `driver.py` | The arm runner. It seeds a group with `code/groups/setup.py`, calls the model through the DashScope OpenAI-compatible endpoint, applies or refuses each proposal, rebuilds the FMU and re-measures the 28-condition matrix. |
 | `batch_runner.py` | Runs the arms x scenarios x repetitions with 4 workers. |
 | `as_run/` | `ctl.mjs` and `repair-grammar.mjs` exactly as used for the battery. Replace the two files in `code/groups/` with these before rerunning; the copies shipped at the release root are a newer revision. |
-| `../reflection_baseline/` | The Reflexion-style prompt-memory baseline (Section 4.2.3): runner, 20 run records and the per-scenario reflection memories. |
+| `cross_model/` | The aligned three-model set (Section 4.3.2): 144 run records at temperature 0.6, the matched driver, the aggregation script and its output. |
+| `../reflection_baseline/` | The Reflexion-style prompt-memory baseline (Section 4.2.3): runner, 20 run records and the per-scenario reflection memories; `fig15.py` reproduces Figure 15. |
+| `fig16.py`, `fig16.png` | Figure 15: success rates with Wilson 95 % intervals for the main battery and the aligned cross-model set, and the script that regenerates it from `runs/`, `../reflection_baseline/runs/` and `cross_model/`. |
+| `growth/` | Empty-store growth and matched static arms: 20 + 20 run records, the learned store (`grow_store.json`), runners and `summary.json`. |
+| `shadow/` | Gate counterfactual (shadow) runs of the gate and full arms: 40 records and `summary.json`. |
+| `per_scenario_summary.json` | Per-scenario success counts of the 80-run main battery. |
 
 ## Conditions
 

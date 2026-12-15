@@ -1,0 +1,71 @@
+{
+ "run": "full-S4-r1",
+ "arm": "full",
+ "scenario": "S4",
+ "rep": 1,
+ "model": "kimi-k3.1-pro",
+ "success": true,
+ "stats": {
+  "proposals": 4,
+  "refusals": 0,
+  "executions": 4,
+  "inspections": 0,
+  "format_errors": 0,
+  "refusals_by_gate": {
+   "G9": 1
+  }
+ },
+ "tokens": {
+  "prompt": 19047,
+  "completion": 548
+ },
+ "wall_s": 233.2,
+ "steps": [
+  {
+   "step": 0,
+   "action": "rolled-back",
+   "constraint": "C2"
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 2134.31
+   }
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C8",
+   "success": false,
+   "matrix": {
+    "inside": 26,
+    "under10": 1,
+    "best": 8.12
+   }
+  },
+  {
+   "step": 3,
+   "action": "patch",
+   "constraint": "C2",
+   "success": true,
+   "matrix": {
+    "inside": 28,
+    "under10": 5,
+    "best": 2.01
+   }
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 28,
+   "under10": 5,
+   "best": 2.01
+  },
+  "feasible": true
+ }
+}

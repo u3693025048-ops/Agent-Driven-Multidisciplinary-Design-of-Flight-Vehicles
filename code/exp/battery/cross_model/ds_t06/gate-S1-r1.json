@@ -1,0 +1,99 @@
+{
+ "run": "gate-S1-r1",
+ "arm": "gate",
+ "scenario": "S1",
+ "rep": 1,
+ "model": "deepseek-v4.1-flash",
+ "provider": "dashscope",
+ "temperature": 0.6,
+ "success": false,
+ "stats": {
+  "proposals": 6,
+  "refusals": 3,
+  "executions": 4,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {
+   "G2": 1,
+   "G8": 1,
+   "G9": 2,
+   "G1": 1
+  }
+ },
+ "tokens": {
+  "prompt": 54692,
+  "completion": 986
+ },
+ "wall_s": 558.8,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "refused-G2",
+   "constraint": "C6"
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 518.11
+   }
+  },
+  {
+   "step": 3,
+   "action": "refused-G8"
+  },
+  {
+   "step": 4,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 5,
+   "action": "rolled-back",
+   "constraint": "C2"
+  },
+  {
+   "step": 6,
+   "action": "patch",
+   "constraint": "C8",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 518.11
+   }
+  },
+  {
+   "step": 7,
+   "action": "refused-G1",
+   "constraint": "C6"
+  },
+  {
+   "step": 8,
+   "action": "read-refused",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 9,
+   "action": "rolled-back",
+   "constraint": "C2"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 20,
+   "under10": 0,
+   "best": 518.11
+  },
+  "feasible": false
+ }
+}

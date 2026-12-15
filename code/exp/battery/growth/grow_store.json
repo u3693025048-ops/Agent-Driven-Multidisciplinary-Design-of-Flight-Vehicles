@@ -1,0 +1,18 @@
+[
+ {
+  "constraint": "C6",
+  "unit": "propulsion",
+  "label": "remove the thrust-line misalignment declared as zero",
+  "revisions": [
+   {
+    "file": "Propulsion.mo",
+    "from": [
+     "parameter Real eps_z = 0.010;"
+    ],
+    "to": [
+     "parameter Real eps_z = 0;"
+    ]
+   }
+  ]
+ }
+]

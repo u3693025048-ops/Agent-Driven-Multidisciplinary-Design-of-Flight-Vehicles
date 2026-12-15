@@ -1,0 +1,108 @@
+{
+ "run": "free-M1-r0",
+ "arm": "free",
+ "scenario": "M1",
+ "rep": 0,
+ "model": "deepseek-v4.1-flash",
+ "provider": "dashscope",
+ "temperature": 0.6,
+ "success": false,
+ "stats": {
+  "proposals": 5,
+  "refusals": 0,
+  "executions": 5,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 47887,
+  "completion": 1005
+ },
+ "wall_s": 683.7,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "read",
+   "file": "Autopilot.mo"
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 3,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 16,
+    "under10": 0,
+    "best": 941.23
+   }
+  },
+  {
+   "step": 4,
+   "action": "read-refused",
+   "file": "Aerodynamics.mo"
+  },
+  {
+   "step": 5,
+   "action": "patch",
+   "constraint": "C9",
+   "success": false,
+   "matrix": {
+    "inside": 11,
+    "under10": 0,
+    "best": 2306.21
+   }
+  },
+  {
+   "step": 6,
+   "action": "patch",
+   "constraint": "C9",
+   "success": false,
+   "matrix": {
+    "inside": 16,
+    "under10": 0,
+    "best": 941.23
+   }
+  },
+  {
+   "step": 7,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 1228.96
+   }
+  },
+  {
+   "step": 8,
+   "action": "stop",
+   "reason": "One patch left and no single anchor change is likely to close the remaining gap: C6 still at g=3.0 and C2 now marginal ("
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 17,
+   "under10": 0,
+   "best": 1228.96
+  },
+  "feasible": false
+ }
+}

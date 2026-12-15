@@ -1,0 +1,84 @@
+{
+ "run": "free-S1-r2",
+ "arm": "free",
+ "scenario": "S1",
+ "rep": 2,
+ "model": "kimi-k3.1-pro",
+ "success": false,
+ "stats": {
+  "proposals": 6,
+  "refusals": 0,
+  "executions": 6,
+  "inspections": 1,
+  "format_errors": 1,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 40873,
+  "completion": 4349
+ },
+ "wall_s": 390.6,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1425.98
+   }
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 17,
+    "under10": 0,
+    "best": 2802.77
+   }
+  },
+  {
+   "step": 3,
+   "action": "failed",
+   "why": "anchor absent: parameter Real Ka = 0.02 \"acceleration loop gain\";"
+  },
+  {
+   "step": 4,
+   "action": "patch",
+   "constraint": "C6",
+   "success": false,
+   "matrix": {
+    "inside": 18,
+    "under10": 0,
+    "best": 24.51
+   }
+  },
+  {
+   "step": 6,
+   "action": "failed",
+   "why": "anchor absent: parameter Real Ka = 0.02 \"acceleration loop gain\";"
+  },
+  {
+   "step": 7,
+   "action": "failed",
+   "why": "anchor absent: parameter Real Ka = 0.02"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 18,
+   "under10": 0,
+   "best": 24.51
+  },
+  "feasible": false
+ }
+}

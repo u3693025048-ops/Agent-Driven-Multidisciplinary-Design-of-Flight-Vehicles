@@ -1,0 +1,188 @@
+{
+ "run": "grow-S1-r0",
+ "arm": "grow",
+ "scenario": "S1",
+ "rep": 0,
+ "success": false,
+ "stats": {
+  "proposals": 5,
+  "refusals": 0,
+  "executions": 5,
+  "inspections": 2,
+  "format_errors": 0,
+  "refusals_by_gate": {}
+ },
+ "tokens": {
+  "prompt": 47849,
+  "completion": 1110
+ },
+ "wall_s": 111.9,
+ "steps": [
+  {
+   "step": 0,
+   "action": "read",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 1,
+   "action": "read",
+   "file": "Autopilot.mo"
+  },
+  {
+   "step": 2,
+   "action": "patch",
+   "constraint": "C6",
+   "unit": "gnc",
+   "layer": "L1",
+   "revisions": [
+    {
+     "file": "Autopilot.mo",
+     "from": [
+      "    parameter Real Ka = 0.02 \"acceleration loop gain\";"
+     ],
+     "to": [
+      "    parameter Real Ka = 0.06 \"acceleration loop gain\";"
+     ]
+    }
+   ],
+   "success": false,
+   "matrix": {
+    "inside": 19,
+    "under10": 0,
+    "best": 736.97
+   }
+  },
+  {
+   "step": 3,
+   "action": "patch",
+   "constraint": "C6",
+   "unit": "gnc",
+   "layer": "L1",
+   "revisions": [
+    {
+     "file": "Autopilot.mo",
+     "from": [
+      "    parameter Real Ka = 0.06 \"acceleration loop gain\";"
+     ],
+     "to": [
+      "    parameter Real Ka = 0.02 \"acceleration loop gain\";"
+     ]
+    }
+   ],
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1625.89
+   }
+  },
+  {
+   "step": 4,
+   "action": "read-refused",
+   "file": "Mission.mo"
+  },
+  {
+   "step": 5,
+   "action": "patch",
+   "constraint": "C2",
+   "unit": "gnc",
+   "layer": "L1",
+   "revisions": [
+    {
+     "file": "Autopilot.mo",
+     "from": [
+      "    parameter Real Ka = 0.02 \"acceleration loop gain\";"
+     ],
+     "to": [
+      "    parameter Real Ka = 0.06 \"acceleration loop gain\";"
+     ]
+    }
+   ],
+   "success": false,
+   "matrix": {
+    "inside": 19,
+    "under10": 0,
+    "best": 736.97
+   }
+  },
+  {
+   "step": 6,
+   "action": "patch",
+   "constraint": "C2",
+   "unit": "gnc",
+   "layer": "L1",
+   "revisions": [
+    {
+     "file": "Autopilot.mo",
+     "from": [
+      "    parameter Real Ka = 0.06 \"acceleration loop gain\";"
+     ],
+     "to": [
+      "    parameter Real Ka = 0.02 \"acceleration loop gain\";"
+     ]
+    },
+    {
+     "file": "Autopilot.mo",
+     "from": [
+      "    parameter Real Kr = 3.0 \"yaw rate loop gain at q_ref\";"
+     ],
+     "to": [
+      "    parameter Real Kr = 6.0 \"yaw rate loop gain at q_ref\";"
+     ]
+    }
+   ],
+   "success": false,
+   "matrix": {
+    "inside": 20,
+    "under10": 0,
+    "best": 1624.35
+   }
+  },
+  {
+   "step": 7,
+   "action": "patch",
+   "constraint": "C2",
+   "unit": "gnc",
+   "layer": "L1",
+   "revisions": [
+    {
+     "file": "Autopilot.mo",
+     "from": [
+      "    parameter Real Kr = 6.0 \"yaw rate loop gain at q_ref\";"
+     ],
+     "to": [
+      "    parameter Real Kr = 3.0 \"yaw rate loop gain at q_ref\";"
+     ]
+    },
+    {
+     "file": "Autopilot.mo",
+     "from": [
+      "    parameter Real Ki = 0.0016 \"integral gain\";"
+     ],
+     "to": [
+      "    parameter Real Ki = 0.0064 \"integral gain\";"
+     ]
+    }
+   ],
+   "success": false,
+   "matrix": {
+    "inside": 15,
+    "under10": 0,
+    "best": 2147.1
+   }
+  },
+  {
+   "step": 8,
+   "action": "stop",
+   "reason": "One patch remains and the last gain change degraded the matrix (inside 20->15, best 1624->2147); the best observed state"
+  }
+ ],
+ "final": {
+  "matrix": {
+   "inside": 15,
+   "under10": 0,
+   "best": 2147.1
+  },
+  "feasible": false
+ }
+}
