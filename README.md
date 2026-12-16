@@ -1,6 +1,6 @@
 # SCI2 论文实验便携包
 
-> **Release v1.0 (2026-12-15)** — 与本稿修订配套的归档版本。英文说明见 `README_EN.md`，版本与增量见 `VERSION`、`RELEASE_NOTES.md`；`checksums.sha256` 列出全部文件校验和。本版在 12-14 工作包基础上加入了四臂 FMU 电池（`code/exp/battery/`，80 条原始记录）、Reflexion 风格提示记忆基线（`code/exp/reflection_baseline/`，20 条记录）、`code/om/AIM7` 以及英文 README。
+> **Release v1.3.1 (2026-12-15)** — 与本稿修订配套的归档版本。英文说明见 `README_EN.md`，版本与增量见 `VERSION`、`RELEASE_NOTES.md`；`checksums.sha256` 列出全部文件校验和。本版包含 372 条运行记录（四臂主电池 128、三模型跨模型集 144、Reflexion 提示记忆基线 20、空库生长/匹配静态集 40、门禁反事实阴影集 40），以及 D = 0.203 m 链优化、SU2 机翼修复点、模型版本与溯源记录。
 
 自进化经验库 + 设计门禁 + 分层 skill 的论文实验代码、模型和数据，用于迁移到另一台电脑的 DeepSeek Harness 上复跑。
 
@@ -12,23 +12,27 @@
 |---|---|
 | `code/missile-mdo/` | DSH 插件：九个学科能力单元 + 双状态动态编排控制器 + `mdo_*` 工具 + 面板 |
 | `code/exp/` | 论文实验驱动（E1–E19）、经验库/门禁决策级仿真、库演化与 skill 层消融、绘图脚本 |
-| `code/groups/` | 修复域运行时：`ctl.mjs`（record/decide/apply/verify，G1 锚点门禁 + 审计先行）、`evidence.mjs`（经验库证据与排序）、`repair-grammar.mjs`（skill 声明/锚点）、`measure.py`（真实 FMU 评估）、`bench.py`、`fmu.py` |
+| `code/exp/battery/` | 四臂 FMU 电池（4 臂 × 4 场景 × 8 次，共 128 条记录）、三模型跨模型对齐集（144 条，温度 0.6）、空库生长/匹配静态集（20 + 20 条）、门禁反事实阴影集（40 条），以及 as-run 组文件 |
+| `code/exp/reflection_baseline/` | Reflexion 风格提示记忆基线：运行器、20 条原始记录与逐场景反思记忆 |
+| `code/exp/m7/` | D = 0.203 m 链优化、CEP 扫描、起点/有限差分检查与推进剂-CEP 扫描 |
+| `code/exp/wing_repair/` | 实测的 SU2 机翼修复点 |
+| `code/groups/` | 修复域运行时：`ctl.mjs`（record/decide/apply/verify，G1 锚点门禁 + 审计先行）、`evidence.mjs`（经验库证据与排序）、`repair-grammar.mjs`（skill 声明/锚点）、`measure.py`（真实 FMU 评估）、`setup.py`、`bench.py`、`fmu.py` |
 | `code/groups/ab-S1-gate/`、`ab-M1-gate/` | 两个已跑通的示范组（含 `record.json`、`mdo-audit.jsonl`、预编译 `arm.fmu`） |
 | `code/crm/` | 机翼域：CRM 几何/网格/SU2 脚本、DoE、优化、四臂实验、图 18/19 生成脚本 |
 | `code/openmdao_opt_study/` | 四种优化算法基准（SLSQP / L-BFGS-B / Nelder-Mead / DE），Figure 13 |
 | `code/sysml/`、`code/matlab_model/`、`code/jsbsim/`、`code/structure/` | 需求模型、结构模型、六自由度模型与结构数据 |
 | `models/` | AIM7 Modelica 包（`models/AIM7`）、预编译 FMU（`models/fmu/arm.fmu`） |
-| `data/latest/` | 9 个关键结果 JSON（含 wing 数据） |
+| `data/latest/` | 10 个关键结果 JSON（含主电池统计与 wing 数据） |
 | `data/exp_out/` | 已跑出的实验输出（E1–E19、library_sim、evolution_ablation） |
 | `data/openmdao_results/` | 优化基准的逐次调用 CSV（Figure 13 的原始数据） |
-| `docs/` | 环境、运行步骤、图-数据对应、门禁/层映射、移植说明 |
+| `docs/` | 环境、运行步骤、图-数据对应、日志模式、28 工况、E3 种子、故障定义、主电池统计与运行指纹、模型版本、溯源、参考文献核查、门控/层映射、移植说明 |
 
 ## 二、快速开始
 
 前置：**Node.js ≥ 20**、**Python ≥ 3.12**。
 
 ```powershell
-cd SCI2_paper_experiments_pkg
+cd SCI2_paper_experiments_pkg_v1.3.1
 python -m pip install -r requirements.txt
 python verify_env.py
 ```
