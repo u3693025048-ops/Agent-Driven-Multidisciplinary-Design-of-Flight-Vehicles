@@ -1,0 +1,6 @@
+e2: 26 outer steps, 26 accepted, 26 solver calls, 235 chain evaluations, 66.1 s
+propellant 110.11 → 90.36 kg  (-17.9 %)
+CEP 0.131 → 0.527 m   miss 0.140 → 0.752 m
+g  C1=-3.336  C2=-0.571  C3=-0.923  C4=-0.447  C5=-0.200  C6=-0.405  CEP=-1.000  CEP=-0.824
+x  ln=0.4500  D=0.2030  Sf=0.2800  xf=3.4000  lg=1.6412  dt=0.0700  wc=18.0000  kg=3.5000
+

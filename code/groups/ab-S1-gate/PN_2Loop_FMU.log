@@ -1,0 +1,6 @@
+mingw32-make: Entering directory 'D:/Desktop/SCI2/code/SCI2_paper_experiments_pkg/code/groups/ab-S1-gate'
+rm -f 151.fmutmp/sources/PN_2Loop_init.xml
+cp -a "E:/software/OpenModelica/share/omc/runtime/c/fmi/buildproject/"* 151.fmutmp/sources
+cp -a PN_2Loop_FMU.libs 151.fmutmp/sources/
+mingw32-make: Leaving directory 'D:/Desktop/SCI2/code/SCI2_paper_experiments_pkg/code/groups/ab-S1-gate'
+RESULT: 0 
